@@ -5,10 +5,13 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **156** 篇。
+累计收录 **159** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Anatomy of a Data Pipeline in Deep Learning Training](../../papers/arxiv-2611.37532/) | 2026-11-30 | 42 |
+| [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](../../papers/arxiv-2611.37140/) | 2026-11-30 | 39 |
+| [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](../../papers/arxiv-2611.35966/) | 2026-11-30 | 38 |
 | [Randomized Forward Mode of Automatic Differentiation For Optimization Algorithms](../../papers/arxiv-2310.14168/) | 2026-11-25 | 38 |
 | [Muon Sublates the Edge of Stability in LLM Pretraining: What Persists and What Changes](../../papers/arxiv-2609.34915/) | 2026-11-24 | 39 |
 | [TokenJoule: Energy Modeling for Distributed Training and Inference of LLMs](../../papers/arxiv-2611.31509/) | 2026-11-23 | 44 |

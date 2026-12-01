@@ -39,7 +39,7 @@ Long-horizon LLM agents accumulate sessions of up to millions of tokens, far mor
 ## 元数据
 
 - 作者：Suman Chatterjee
-- 发布：2026-11-10；更新：2026-11-10
+- 发布：2026-11-10；更新：2026-11-30
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

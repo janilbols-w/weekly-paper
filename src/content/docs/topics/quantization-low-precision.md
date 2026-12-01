@@ -5,10 +5,15 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **479** 篇。
+累计收录 **484** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](../../papers/arxiv-2611.36893/) | 2026-11-30 | 49 |
+| [Diff4Diff: Differential Activation Quantization for Diffusion Transformers](../../papers/arxiv-2611.36272/) | 2026-11-30 | 46 |
+| [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](../../papers/arxiv-2611.37751/) | 2026-11-30 | 45 |
+| [LoRAP: Low-Rank Aggregation Prompting for Quantized Graph Neural Networks Training](../../papers/arxiv-2601.15079/) | 2026-11-30 | 44 |
+| [Nexus: Empowering Every Device with Safe On-Device AI](../../papers/arxiv-2611.36245/) | 2026-11-30 | 39 |
 | [Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes](../../papers/arxiv-2611.34402/) | 2026-11-25 | 46 |
 | [REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering](../../papers/arxiv-2506.08359/) | 2026-11-25 | 45 |
 | [FLIPS: Instance-Fingerprinting for LLMs via Pseudo-random Sequences](../../papers/arxiv-2606.03330/) | 2026-11-25 | 42 |

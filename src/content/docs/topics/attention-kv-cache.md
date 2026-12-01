@@ -5,10 +5,20 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **315** 篇。
+累计收录 **324** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG](../../papers/arxiv-2611.36349/) | 2026-11-30 | 46 |
+| [Prompting Is All You Need: Multi-view Prompting Large Language Models for Aspect-Based Sentiment Analysis](../../papers/arxiv-2605.28058/) | 2026-11-30 | 43 |
+| [EviCastKV: Query-Conditioned Multimodal KV Cache Compression](../../papers/arxiv-2611.36649/) | 2026-11-30 | 42 |
+| [When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents](../../papers/arxiv-2611.35172/) | 2026-11-30 | 41 |
+| [Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B](../../papers/arxiv-2611.37273/) | 2026-11-30 | 41 |
+| [Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven Training-Rollout Co-Orchestration](../../papers/arxiv-2611.37166/) | 2026-11-30 | 40 |
+| [Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning](../../papers/arxiv-2611.37419/) | 2026-11-30 | 40 |
+| [A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal](../../papers/arxiv-2611.36044/) | 2026-11-30 | 40 |
+| [RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment](../../papers/arxiv-2611.35764/) | 2026-11-30 | 39 |
+| [Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models](../../papers/arxiv-2611.37247/) | 2026-11-30 | 39 |
 | [Attention Routing Stabilizes Early: Working-Set Inference for Recurrent Language Models](../../papers/arxiv-2609.27373/) | 2026-11-26 | 53 |
 | [SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference](../../papers/arxiv-2606.04511/) | 2026-11-26 | 52 |
 | [State Space Attention: Learning Context-Dependent Memory Retention](../../papers/arxiv-2611.33625/) | 2026-11-25 | 51 |
@@ -253,7 +263,6 @@ description: "Attention & KV Cache"
 | [ShallowStream: Index Shallow then Answer Deep for Streaming Video Understanding](../../papers/arxiv-2609.02780/) | 2026-09-02 | 44 |
 | [Latent Recurrent Transformer: Architecture Exploration, Training Strategies, and Scaling Behavior](../../papers/arxiv-2605.26797/) | 2026-09-02 | 40 |
 | [Enabling KV Caching of Shared Prefix for Diffusion Language Models](../../papers/arxiv-2606.07571/) | 2026-09-02 | 40 |
-| [Multi-Turn LLM Conversations under the Least-Recently-Used Policy: Mean-Field Asymptotics and Hit Ratio Approximation](../../papers/arxiv-2609.02027/) | 2026-09-02 | 38 |
 | [DIP: Dynamic In-Context Planner For Diffusion Language Models](../../papers/arxiv-2601.03199/) | 2026-09-01 | 52 |
 | [GRKV: Global Regression for Training-Free KV Cache Compression in Long-Context LLMs](../../papers/arxiv-2605.31105/) | 2026-09-01 | 48 |
 | [Prefilling-dLLM: Predictive Prefilling for Long-Context Inference in Diffusion Language Models](../../papers/arxiv-2606.10537/) | 2026-09-01 | 43 |

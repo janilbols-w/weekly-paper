@@ -5,10 +5,11 @@ description: "Compiler & Graph Optimization"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化**
 
-累计收录 **155** 篇。
+累计收录 **156** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Dataset-Level Metrics Mask Non-Determinism: A Fine-Grained Non-Determinism Evaluation in Diffusion Language Models](../../papers/arxiv-2604.13413/) | 2026-11-30 | 39 |
 | [Fast and Scalable Abstract Interpretation for Deep Neural Networks](../../papers/arxiv-2611.33259/) | 2026-11-26 | 52 |
 | [ML-Tool-Bench: Tool-Augmented Planning for ML Tasks](../../papers/arxiv-2512.00672/) | 2026-11-26 | 42 |
 | [SWE-Proof: Can Language Models Resolve Real-World Issues with Machine-Checked Proofs?](../../papers/arxiv-2609.21190/) | 2026-11-25 | 41 |

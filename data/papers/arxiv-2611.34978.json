@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2611.34978",
+  "title": "ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems",
+  "abstract": "Modern large language model (LLM) serving systems expose a large and evolving design space spanning parallelism strategies, scheduling policies, and resource budgets, making system-level simulation a cost-effective tool for evaluating these choices. Existing simulators rely on either simulator-side abstractions or full-runtime replay, sacrificing either fidelity or efficiency. We trace this to a \\emph{computation--control asymmetry}: model execution is compute-intensive yet predictable, whereas serving control is lightweight but highly state-dependent. ROSS decouples these concerns into two planes. A \\emph{data plane} predicts per-iteration latency via a stage-wise regression model that captures the resolved effects of asynchronous CPU--GPU overlap without reconstructing fine-grained dependencies. A \\emph{control plane} invokes the serving framework's load-balancing, scheduling, and memory-management modules over simulated state without simulator-side re-implementation or full-runtime replay. Evaluated across NVIDIA H200/B200, seven models (up to 671B parameters) and two serving frameworks (vLLM, SGLang), ROSS achieves below 6\\% median error for workload end-to-end duration and time per output token (TPOT), and over $11\\times$ single-instance speedup over real execution. In two case studies, ROSS conducts a 228-candidate configuration search in 70 minutes on a CPU server, avoiding 262.4 B200 GPU-hours of exhaustive hardware evaluation, and identifies an SGLang post-generation bottleneck whose fix reduces workload end-to-end duration by 35.8\\% at high concurrency.",
+  "url": "https://arxiv.org/abs/2611.34978",
+  "pdf_url": "https://arxiv.org/pdf/2611.34978",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "authors": [
+    "Ye Cao",
+    "Bohan Zhao",
+    "Yongchao He"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.NI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 50,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 13,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Modern large language model (LLM) serving systems expose a large and evolving design space spanning parallelism strategies, scheduling policies, and resource budgets, making system-level simulation a cost-effective tool for evaluating these choices.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-01T04:43:53+00:00",
+  "last_seen": "2026-12-01T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.34978",
+      "url": "https://arxiv.org/abs/2611.34978"
+    }
+  ]
+}

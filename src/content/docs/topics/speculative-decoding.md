@@ -5,10 +5,12 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **163** 篇。
+累计收录 **165** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](../../papers/arxiv-2611.36634/) | 2026-11-30 | 41 |
+| [Understanding Evaluation Illusion in Diffusion Large Language Models](../../papers/arxiv-2606.29228/) | 2026-11-30 | 38 |
 | [Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding](../../papers/arxiv-2611.31256/) | 2026-11-25 | 48 |
 | [Asymmetric Speculative Decoding: Unlocking In-Context Learning in Draft Models](../../papers/arxiv-2611.34010/) | 2026-11-25 | 46 |
 | [How Much Dependency Can a Marginal Rule See? Total Correlation in Diffusion LM Parallel Decoding](../../papers/arxiv-2611.31990/) | 2026-11-25 | 43 |

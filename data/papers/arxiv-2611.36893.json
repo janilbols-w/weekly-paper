@@ -1,0 +1,77 @@
+{
+  "id": "arxiv:2611.36893",
+  "title": "WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs",
+  "abstract": "A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states. Yet agent serving must retain many of these states as checkpoints for prefix reuse across turns and branches, creating substantial GPU-memory pressure and costly prefix recomputation under load. We present WEAVE, a training-free approach that encodes state changes from a shared anchor and efficiently constructs these compact representations from the model's native updates. WEAVE combines shared-anchor residuals, recurrence-driven encoding from native model updates, and periodic compaction with fused GPU kernels for efficient online serving. We evaluate WEAVE on Qwen3.5-35B-A3B and Kimi-Linear-48B across reasoning, long-context, and agentic workloads. WEAVE compresses recurrent checkpoints by up to 4.26x while maintaining task quality and outperforming INT8 and INT4 quantization on all six benchmarks. Integrated into vLLM's native prefix-cache path, the reduced state footprint lowers prefix eviction and recomputation under memory pressure, yielding up to 6.96x lower TTFT and 3.14x higher token goodput under SLO constraints.",
+  "url": "https://arxiv.org/abs/2611.36893",
+  "pdf_url": "https://arxiv.org/pdf/2611.36893",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "authors": [
+    "Zedong Liu",
+    "Xinyang Ma",
+    "Man Liu",
+    "Bing Lu",
+    "Chen Yuhan",
+    "Dingwen Tao",
+    "Guangming Tan"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "int4",
+    "int8",
+    "quantization"
+  ],
+  "score": 49,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: int4, int8, quantization",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "A new generation of hybrid linear-attention models replaces much of the growing KV cache with fixed-size recurrent states.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-01T04:43:53+00:00",
+  "last_seen": "2026-12-01T04:43:53+00:00",
+  "featured_weeks": [
+    "2026-W49"
+  ],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.36893",
+      "url": "https://arxiv.org/abs/2611.36893"
+    }
+  ]
+}

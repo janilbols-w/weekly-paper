@@ -5,10 +5,17 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **155** 篇。
+累计收录 **163** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers](../../papers/arxiv-2611.35270/) | 2026-11-30 | 60 |
+| [ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks](../../papers/arxiv-2611.37708/) | 2026-11-30 | 50 |
+| [ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems](../../papers/arxiv-2611.34978/) | 2026-11-30 | 50 |
+| [TokenSimV3: Full-Stack Simulation for Agentic LLM Serving and Hardware-Software Co-Design](../../papers/arxiv-2611.35704/) | 2026-11-30 | 49 |
+| [Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving](../../papers/arxiv-2611.36722/) | 2026-11-30 | 45 |
+| [Barter: Trading KV Retention for Workflow Progress in Tool-Interleaved LLM Serving](../../papers/arxiv-2611.36233/) | 2026-11-30 | 44 |
+| [AsterMind V1: Exploring Space Intelligence](../../papers/arxiv-2611.35599/) | 2026-11-30 | 42 |
 | [VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?](../../papers/arxiv-2605.06068/) | 2026-11-26 | 50 |
 | [PipeAxes: Decoupling Compute and Communication Granularities for Pipeline-Parallel LLM Serving](../../papers/arxiv-2611.34615/) | 2026-11-25 | 46 |
 | [Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge Fleets](../../papers/arxiv-2611.32881/) | 2026-11-24 | 42 |
@@ -125,6 +132,7 @@ description: "Serving Engines & Runtimes"
 | [Deadline-Aware Adaptive Prefill Chunking for Efficient Large Language Model Serving](../../papers/arxiv-2609.07883/) | 2026-09-07 | 50 |
 | [Adaptive Context Parallelism for Production LLM Serving](../../papers/arxiv-2609.04774/) | 2026-09-07 | 48 |
 | [RW-TTT: Batched Serving for Request-Owned Test-Time Training State](../../papers/arxiv-2605.28053/) | 2026-09-04 | 39 |
+| [Improving Hit Ratios in LLM Serving: From Descriptive Characterization to Prescriptive Optimization](../../papers/arxiv-2609.02027/) | 2026-09-02 | 43 |
 | [Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference](../../papers/arxiv-2603.22774/) | 2026-08-28 | 44 |
 | [TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving](../../papers/arxiv-2608.25523/) | 2026-08-26 | 44 |
 | [Simthesizer: An Agent-Driven Simulation Framework for LLM Serving Systems](../../papers/arxiv-2608.24650/) | 2026-08-25 | 45 |

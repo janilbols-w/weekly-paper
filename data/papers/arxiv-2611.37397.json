@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2611.37397",
+  "title": "BudgetGT: Distributed Full-Graph Transformer on Large Graphs with Budgeted Attention and Memory",
+  "abstract": "Graph Transformers have attracted increasing attention for their ability to capture nonlocal dependencies. However, pairwise attention makes training on large graphs costly. Although sparse attention reduces this burden, computational and memory demands can remain prohibitively high on a single GPU. An existing distributed system extends training capacity, but its sparse execution depends on graph connectivity conditions, which real-world large graphs often fail to satisfy. We present \\textsc{BudgetGT}, a distributed full-graph training system that reduces attention cost and memory pressure without imposing graph connectivity conditions. To bound attention computation, we combine graph neighbors with random-walk candidates under a per-node budget, retaining local and multi-hop information without full neighborhood enumeration. A probe-guided controller adapts the budget split during training, eliminating the need for costly exhaustive searches on each dataset. To keep construction buffers and activations within GPU memory, we model phase-specific memory peaks and construction--computation overlap. A cost-based planner uses these estimates to select efficient edge-construction and activation-retention strategies for each workload and memory budget. On five graphs, \\textsc{BudgetGT} achieves comparable or up to $30.4$ percentage points higher accuracy than the state-of-the-art system, and trains $2.2$--$5.6\\times$ faster per epoch with up to an order of magnitude less GPU memory. Further experiments demonstrate the system's strong generality across backbones and effective memory scaling with additional GPUs, and confirm the controller's high allocation accuracy and the planner's effectiveness under diverse configurations.",
+  "url": "https://arxiv.org/abs/2611.37397",
+  "pdf_url": "https://arxiv.org/pdf/2611.37397",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "authors": [
+    "Chu Zhao",
+    "Yuan Fang",
+    "Yuhai Zhao",
+    "Zhengkui Wang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Graph Transformers have attracted increasing attention for their ability to capture nonlocal dependencies.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-01T04:43:53+00:00",
+  "last_seen": "2026-12-01T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.37397",
+      "url": "https://arxiv.org/abs/2611.37397"
+    }
+  ]
+}

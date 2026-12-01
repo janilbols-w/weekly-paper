@@ -5,10 +5,11 @@ description: "Multi-tenancy, SLO & Reliability"
 
 三级分类：**AI 基础设施 > 服务平台 > 多租户、SLO 与可靠性**
 
-累计收录 **43** 篇。
+累计收录 **44** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services](../../papers/arxiv-2611.37527/) | 2026-11-30 | 39 |
 | [Contexture: Runtime Context Eviction for High-Throughput Agent Serving](../../papers/arxiv-2611.26980/) | 2026-11-23 | 42 |
 | [CascadeRec: Deployed Adaptive LLM Compute Allocation for Multi-Tenant Content Recommendation](../../papers/arxiv-2611.08566/) | 2026-11-09 | 46 |
 | [InfiniLoRA: Disaggregated Multi-LoRA Serving for Large Language Models](../../papers/arxiv-2604.07173/) | 2026-11-04 | 42 |

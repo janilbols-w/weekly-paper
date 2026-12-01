@@ -39,7 +39,7 @@ Speculative decoding addresses Large Language Model (LLM) inference latency by f
 ## 元数据
 
 - 作者：Guang Huang, Zeyi Wen
-- 发布：2026-11-25；更新：2026-11-26
+- 发布：2026-11-25；更新：2026-11-30
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

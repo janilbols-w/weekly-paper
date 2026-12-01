@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2611.37532",
+  "title": "Anatomy of a Data Pipeline in Deep Learning Training",
+  "abstract": "Modern Deep Learning (DL) training runs on deeply layered software stacks that make the journey of data from storage to an accelerator hard to understand. Performance problems are therefore often attributed to data movement, and mitigation strategies are designed for it without analyzing where time actually goes. To better characterize the end-to-end performance and resource utilization of diverse modern DL pipelines, we study these pipelines across four domains of Natural Language Processing (NLP), Computer Vision, Medical Imaging, and Speech, using 11 open-weight models of varying size and type. We base our study on widely used open-source frameworks centered on PyTorch as the runtime, using high-performance NVIDIA H100 GPUs and NVMe SSDs. Our findings show that storage is not the bottleneck. It accounts for at most 7% of per-batch latency, and raw NVMe throughput exceeds end-to-end training throughput by 30-203$\\times$ outside NLP and orders of magnitude in NLP. Bottlenecks instead depend on the domain. NLP training is compute-bound with Llama-3.2-3B reading under 50 KiB/s of training data from disk while keeping an H100 busy. By contrast, in Medical Imaging, decoding takes up to 83% of per-batch latency. We also find inefficiencies across the open-source deep learning software ecosystem. For example, multiprocessing dataloaders grow host (CPU) memory by 137 GiB at 48 workers and epoch boundaries stall training for up to 65 seconds. Furthermore, on NVMe SSDs, small checkpoints such as SegResNet's and 3D-UNet's (0.05 GiB) can be written every step at under 9% throughput cost, while Llama-3.2-3B's 18 GiB checkpoint written every 100 steps keeps 89% of throughput asynchronously but only 70% synchronously. We distill these results into domain-specific guidance for deploying and improving resource-efficient DL systems.",
+  "url": "https://arxiv.org/abs/2611.37532",
+  "pdf_url": "https://arxiv.org/pdf/2611.37532",
+  "published": "2026-11-30",
+  "updated": "2026-11-30",
+  "authors": [
+    "Jens Birk Andersen",
+    "Vivek Shah",
+    "Javier Gonz\\'alez",
+    "Pinar T\\\"oz\\\"un"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 15,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Modern Deep Learning (DL) training runs on deeply layered software stacks that make the journey of data from storage to an accelerator hard to understand.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-01T04:43:53+00:00",
+  "last_seen": "2026-12-01T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.37532",
+      "url": "https://arxiv.org/abs/2611.37532"
+    }
+  ]
+}

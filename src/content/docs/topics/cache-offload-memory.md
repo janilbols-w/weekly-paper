@@ -5,10 +5,16 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **167** 篇。
+累计收录 **173** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Ambar: Memory Management for Agentic AI Sandboxes at Scale](../../papers/arxiv-2611.35212/) | 2026-11-30 | 52 |
+| [MoSAIC-X: Architecture-Aware Scheduling of Tiled Neural-Network Kernels on GPUs via Solver-Calibrated Priority Search](../../papers/arxiv-2611.35215/) | 2026-11-30 | 45 |
+| [Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G](../../papers/arxiv-2611.37337/) | 2026-11-30 | 44 |
+| [BudgetGT: Distributed Full-Graph Transformer on Large Graphs with Budgeted Attention and Memory](../../papers/arxiv-2611.37397/) | 2026-11-30 | 42 |
+| [MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution](../../papers/arxiv-2611.36706/) | 2026-11-30 | 40 |
+| [PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090](../../papers/arxiv-2611.37942/) | 2026-11-30 | 39 |
 | [ViTrail: Transmission-Inference Co-Design for Vision Transformer-Based Mobile Video Analytics](../../papers/arxiv-2601.21362/) | 2026-11-25 | 41 |
 | [RePrism: Joint Request and Representation Scheduling for LLM Agent Serving](../../papers/arxiv-2611.32545/) | 2026-11-24 | 42 |
 | [Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s](../../papers/arxiv-2611.32057/) | 2026-11-24 | 42 |
