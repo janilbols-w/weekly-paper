@@ -1,0 +1,77 @@
+{
+  "id": "arxiv:2611.41045",
+  "title": "AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays",
+  "abstract": "Growing demand for LLM inference increases GPU energy consumption and serving costs. The most energy-efficient GPU frequency varies with the serving load, and a frequency change can take effect after the workload has shifted again. We present Adaptshift, an iteration-level GPU frequency controller that selects energy-efficient operating points under latency service-level objectives (SLOs) and accounts for the time needed to reach them. The Iteration Latency Predictor composes reusable kernel performance models to predict latency across frequencies. The Dual-objective Frequency Selector uses these predictions and GPU power models to choose the lowest-energy frequency within the iteration's latency budget. The Adjustment Decision Maker combines the expected workload duration with a measured distribution of downshift effective times to estimate whether a downshift will take effect early enough to save energy. We implement Adaptshift in SGLang and evaluate it on three GPU types using two production traces, covering dense models, mixture-of-experts models, colocated serving, and prefill--decode disaggregation. Adaptshift saves up to 40.2% GPU energy and achieves up to 1.67$\\times$ output tokens per joule (TPJ) relative to NVIDIA's default frequency management. Compared with throttLL'eM and GreenLLM, it achieves up to 1.41$\\times$ TPJ while reducing time-to-first-token (TTFT) and time-per-output-token (TPOT) SLO violation rates by up to 2.67$\\times$ and 22.5$\\times$, respectively.",
+  "url": "https://arxiv.org/abs/2611.41045",
+  "pdf_url": "https://arxiv.org/pdf/2611.41045",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Yunfan Cui",
+    "Kaixuan Zhang",
+    "Shuhao Zhang",
+    "Jiaqi Shi",
+    "Shiyou Qian",
+    "Luping Wang",
+    "Jian Cao",
+    "Guangtao Xue",
+    "Cheng Huang",
+    "Guodong Yang",
+    "Liping Zhang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 47,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Growing demand for LLM inference increases GPU energy consumption and serving costs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.41045",
+      "url": "https://arxiv.org/abs/2611.41045"
+    }
+  ]
+}

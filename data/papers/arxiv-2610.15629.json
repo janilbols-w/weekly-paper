@@ -1,17 +1,17 @@
 {
   "id": "arxiv:2610.15629",
   "title": "The Price of Precision: A Calibrated Cost Model for Mixed-Precision LLM Serving",
-  "abstract": "Choosing a mixed-precision configuration for large language model (LLM) serving trades speed against accuracy. Allocators that use average bit-width or a memory budget as a speed proxy can miss changes in the resource that limits execution. We argue that served speed can be limited by compute, weight loading, or key-value (KV) cache access, depending on the phase, batch size, and context length. A byte-based proxy does not capture all of these costs, so fewer bits do not always mean faster serving. To address this gap, we build a cost model that accounts for the binding resource and use it in two ways. First, as a predictor: given a configuration and operating point, it estimates serving latency using constants calibrated for the model, GPU, and serving stack. We evaluate its accuracy across three hardware classes. Second, as an allocator: we combine modeled time costs with measured per-tensor accuracy costs and use a dynamic program to select a configuration under a latency or accuracy budget. We compare its configurations against byte-aware and sensitivity-only allocation.",
-  "url": "http://arxiv.org/abs/2610.15629v1",
-  "pdf_url": "https://arxiv.org/pdf/2610.15629v1",
+  "abstract": "When serving a large language model (LLM), it is standard practice to quantize the model to improve speed and reduce memory use. Mixed precision assigns different precisions to different layers, because some layers are more sensitive to quantization than others, and is usually chosen to preserve accuracy within a memory budget. But quantizing a layer also changes how fast it runs, so every layer has both an \"accuracy impact\" and a \"speed impact,\" and the goal is to choose, for each layer, the precision that best balances the two, often within a memory, speed, or accuracy budget. Many existing allocators estimate the accuracy impact of each layer well, but for the speed impact they rely on proxies such as the layer's size. We argue that the speed impact is more nuanced: it can be limited by compute, weight loading, or key-value (KV) cache access, depending on the phase, batch size, and context length, and it also depends on the hardware and on the kernel that runs each format. Across three hardware classes, we find that 375 of 1,242 measured pairs of configurations ran slower with fewer bytes. To address this, we build a cost model, calibrated once per model, device, and serving stack, that predicts the latency of any configuration across operating points and anticipates these slowdowns, which byte-based estimates cannot. We then use it in place of the byte-based time cost inside existing allocators, keeping their accuracy measurements unchanged. Where bytes misjudge speed, the allocators select configurations with up to 52% lower latency. Finally, because the cost model's latency estimates change with the operating point, the allocators choose different configurations at different operating points, and we measure how much is gained by changing precision as the device, batch size, phase, and context change.",
+  "url": "https://arxiv.org/abs/2610.15629",
+  "pdf_url": "https://arxiv.org/pdf/2610.15629",
   "published": "2026-10-11",
-  "updated": "2026-10-11",
+  "updated": "2026-12-01",
   "authors": [
     "Mukund Athmaram",
     "Manoj Rao",
     "Liang Ma"
   ],
-  "source": "arXiv",
+  "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
     "cs.LG"
@@ -32,15 +32,17 @@
     "leaf": "Serving Engines & Runtimes",
     "leaf_zh": "Serving Engine 与 Runtime"
   },
-  "secondary_tags": [],
+  "secondary_tags": [
+    "quantization-low-precision"
+  ],
   "keyword_evidence": [
     "llm serving"
   ],
-  "score": 45,
+  "score": 42,
   "score_components": {
     "relevance": 16,
-    "novelty": 6,
-    "rigor": 7,
+    "novelty": 5,
+    "rigor": 5,
     "practical_impact": 11,
     "reproducibility": 2,
     "credibility": 3
@@ -50,19 +52,24 @@
     "no quantitative claim in metadata",
     "no code link detected in metadata"
   ],
-  "summary_en": "Choosing a mixed-precision configuration for large language model (LLM) serving trades speed against accuracy.",
+  "summary_en": "When serving a large language model (LLM), it is standard practice to quantize the model to improve speed and reduce memory use.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-10-16T04:43:54+00:00",
-  "last_seen": "2026-12-01T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
   "featured_weeks": [],
   "source_records": [
     {
       "source": "arXiv",
       "id": "http://arxiv.org/abs/2610.15629v1",
       "url": "http://arxiv.org/abs/2610.15629v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2610.15629",
+      "url": "https://arxiv.org/abs/2610.15629"
     }
   ]
 }

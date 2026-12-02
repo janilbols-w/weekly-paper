@@ -5,10 +5,24 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **484** 篇。
+累计收录 **497** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](../../papers/arxiv-2611.39201/) | 2026-12-01 | 51 |
+| [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](../../papers/arxiv-2611.39144/) | 2026-12-01 | 50 |
+| [QuantiBias: Benchmarking Quantization-Induced Bias in LLMs](../../papers/arxiv-2607.21063/) | 2026-12-01 | 44 |
+| [FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language](../../papers/arxiv-2611.38479/) | 2026-12-01 | 44 |
+| [Reducing Memory Traffic in FP4 LLM Training](../../papers/arxiv-2611.39032/) | 2026-12-01 | 42 |
+| [Inner Product Aware Quantization: Provably Fast, Accurate, and Adaptive Algorithms](../../papers/arxiv-2606.00289/) | 2026-12-01 | 42 |
+| [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](../../papers/arxiv-2611.40349/) | 2026-12-01 | 42 |
+| [Signed Symmetric Quantization for Few-Bit Integers](../../papers/arxiv-2607.08779/) | 2026-12-01 | 41 |
+| [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](../../papers/arxiv-2611.39190/) | 2026-12-01 | 41 |
+| [Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs](../../papers/arxiv-2611.38224/) | 2026-12-01 | 40 |
+| [Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis](../../papers/arxiv-2609.30115/) | 2026-12-01 | 39 |
+| [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](../../papers/arxiv-2611.41578/) | 2026-12-01 | 39 |
+| [jVMC 2.0: A modular and scalable library for neural quantum states](../../papers/arxiv-2611.41541/) | 2026-12-01 | 38 |
+| [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](../../papers/arxiv-2611.38614/) | 2026-12-01 | 38 |
 | [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](../../papers/arxiv-2611.36893/) | 2026-11-30 | 49 |
 | [Diff4Diff: Differential Activation Quantization for Diffusion Transformers](../../papers/arxiv-2611.36272/) | 2026-11-30 | 46 |
 | [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](../../papers/arxiv-2611.37751/) | 2026-11-30 | 45 |
@@ -197,7 +211,7 @@ description: "Quantization & Low Precision"
 | [Fast Quantized Johnson$-$Lindenstrauss Transforms](../../papers/arxiv-2610.16289/) | 2026-10-12 | 42 |
 | [Algebraic Integer Quantization for Machine Learning Applications](../../papers/arxiv-2610.12494/) | 2026-10-12 | 42 |
 | [TTS-Q: Perception-Guided Post-Training Quantization of Text-to-Speech Diffusion Transformers](../../papers/arxiv-2610.12474/) | 2026-10-12 | 41 |
-| [Context-Aware Precision Scheduling for Small Language Models](../../papers/arxiv-2610.15640/) | 2026-10-11 | 44 |
+| [Context-Aware Precision Scheduling for Small Language Models](../../papers/arxiv-2610.15640/) | 2026-10-11 | 42 |
 | [Riemannian Graph Tokenizer for Structural Knowledge Transfer](../../papers/arxiv-2610.15427/) | 2026-10-11 | 41 |
 | [VLCQ: Post-training quantization for deep neural networks using variable length coding](../../papers/arxiv-2610.15092/) | 2026-10-10 | 53 |
 | [FidelityQ: Preserving Predictive Fidelity in Ultra-Low-Bit Language Model Quantization](../../papers/arxiv-2610.14934/) | 2026-10-10 | 45 |
@@ -252,7 +266,6 @@ description: "Quantization & Low Precision"
 | [The Devil Is in the Reconstruction Loss Scale: Rethinking Optimization in LLM Quantization](../../papers/arxiv-2610.00983/) | 2026-10-01 | 45 |
 | [FedFit: Federated Fine-Tuning of LLMs via Vector-Bank Parameterization and Quantization](../../papers/arxiv-2610.01537/) | 2026-10-01 | 44 |
 | [DualCast: A Dual-Path Language Model for Bimodal Financial Time-Series Forecasting](../../papers/arxiv-2609.38197/) | 2026-10-01 | 43 |
-| [TACO: Ternary Absolute-max Column-wise One-sparse Optimizer for LLM Fine-Tuning](../../papers/arxiv-2610.02199/) | 2026-10-01 | 41 |
 | [Cross-Layer Discrete Concept Discovery for Interpreting Language Models](../../papers/arxiv-2506.20040/) | 2026-10-01 | 41 |
 | [PowerStep: Memory-Efficient Adaptive Optimization via $\ell_p$-Norm Steepest Descent](../../papers/arxiv-2605.10335/) | 2026-10-01 | 40 |
 | [PRISM: A Geometric Risk Bound for Decomposing Drift into Scale, Shape, and Head](../../papers/arxiv-2605.11608/) | 2026-10-01 | 38 |

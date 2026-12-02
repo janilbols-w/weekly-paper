@@ -5,10 +5,17 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **173** 篇。
+累计收录 **180** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning](../../papers/arxiv-2507.03305/) | 2026-12-01 | 50 |
+| [The Model Parking Tax: Configuration-Induced Idle Power in GPU LLM Inference Serving](../../papers/arxiv-2605.23918/) | 2026-12-01 | 46 |
+| [Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management](../../papers/arxiv-2611.38943/) | 2026-12-01 | 46 |
+| [A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with PrismLLM](../../papers/arxiv-2605.15617/) | 2026-12-01 | 46 |
+| [The Vibe-Check Protocol: Quantifying Cognitive Offloading in AI Programming](../../papers/arxiv-2601.02410/) | 2026-12-01 | 41 |
+| [TesseraKV: KV Paging via Co-retrieval](../../papers/arxiv-2611.38220/) | 2026-12-01 | 39 |
+| [Klein Neural Networks++](../../papers/arxiv-2611.40824/) | 2026-12-01 | 38 |
 | [Ambar: Memory Management for Agentic AI Sandboxes at Scale](../../papers/arxiv-2611.35212/) | 2026-11-30 | 52 |
 | [MoSAIC-X: Architecture-Aware Scheduling of Tiled Neural-Network Kernels on GPUs via Solver-Calibrated Priority Search](../../papers/arxiv-2611.35215/) | 2026-11-30 | 45 |
 | [Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G](../../papers/arxiv-2611.37337/) | 2026-11-30 | 44 |

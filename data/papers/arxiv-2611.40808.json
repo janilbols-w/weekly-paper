@@ -1,0 +1,80 @@
+{
+  "id": "arxiv:2611.40808",
+  "title": "Cost-Aware cHBM-Array Accelerator for LLM Decoding",
+  "abstract": "Autoregressive decoding of mixture-of-experts (MoE) large language models is predominantly memory-bound due to low arithmetic intensity of attention and MoE layers. Conventional GPU$\\unicode{x2013}$HBM architectures face a GPU shoreline bottleneck limiting aggregate memory bandwidth scaling with more HBM stacks. While 3D-stacked near-memory architectures can overcome this bottleneck by vertically integrating compute logic with DRAM, existing designs often incur prohibitive area, power, and packaging overheads from overprovisioning compute and die-to-die (D2D) resources. Resolving these tradeoffs requires an architecture that jointly optimizes performance, physical feasibility, and manufacturing cost. We propose CASCADE, a cost-aware memory-centric accelerator that executes the entire decode phase on an array of low-power, compute-enabled custom HBM (cHBM) chiplets. Through workload-driven design space exploration (DSE), CASCADE co-optimizes compute throughput, D2D bandwidth, and HBM stack height against physical layout and cost constraints, enabling low-cost standard organic-substrate packaging. To efficiently utilize its distributed resources, CASCADE employs two-dimensional parallelism strategies. Because the optimal strategy for CASCADE varies with workload characteristics, we identify the optimal one for each workload through DSE. CASCADE achieves up to 4.65$\\times$ higher decode throughput and 8.26$\\times$ higher energy efficiency than state-of-the-art accelerators, with an estimated 38.4% lower per-package manufacturing cost than a prior chiplet-array architecture.",
+  "url": "https://arxiv.org/abs/2611.40808",
+  "pdf_url": "https://arxiv.org/pdf/2611.40808",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Daegun Yoon",
+    "Yunki Han",
+    "Jinlin Wu",
+    "Soohong Ahn",
+    "Jiwan Kim",
+    "Nameun Kang",
+    "Myunghyun Rhee",
+    "Donghyeon Yi",
+    "Mingoo Kang",
+    "Joohyung Kim",
+    "Ieryung Park",
+    "Minxuan Zhou",
+    "Youngpyo Joo",
+    "Hoshik Kim",
+    "Joonseop Sim"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "hardware-edge",
+    "leaf": "Hardware-aware & Edge Inference",
+    "leaf_zh": "硬件感知与边缘推理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "accelerator"
+  ],
+  "score": 47,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 13,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: accelerator",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Autoregressive decoding of mixture-of-experts (MoE) large language models is predominantly memory-bound due to low arithmetic intensity of attention and MoE layers.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.40808",
+      "url": "https://arxiv.org/abs/2611.40808"
+    }
+  ]
+}

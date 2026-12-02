@@ -1,0 +1,75 @@
+{
+  "id": "arxiv:2611.41127",
+  "title": "IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving",
+  "abstract": "Sparse attention reduces attention computation by attending to only a small subset of historical tokens. However, the indexer introduced to score all historical tokens still requires HBM storage that grows linearly with sequence length. In long-context serving scenarios, we find that the index state's growing memory demand exhausts HBM at low request concurrency, limiting the batch sizes and leading to low serving throughput. We present IndexServe, an indexer-as-a-service system that disaggregates the indexer's HBM storage and selection computation from its original serving engine. Our key insight is that index selection requires no model weights, allowing a separate index service to pool index memory and computation across multiple inference instances. Disaggregating the indexer is challenging because remote selection lies on the critical path of every sparse-attention layer, while the shared service must handle dynamically growing indexes of varying lengths. To tackle these challenges, IndexServe leverages direct device-to-device communication and builds a graph-compatible runtime to minimize remote selection overhead, while introducing PagedIndex and length-aware dynamic scheduling to enable efficient index allocation and scheduling across the shared service. As a result, IndexServe removes the last context-growing state from the serving engine's HBM, enabling larger batches and higher throughput. Evaluated on Ascend A3 with DeepSeek-V3.2 and GLM-5.1, IndexServe's peak output throughput is 2.46-10.35 times that of vLLM, SGLang, and ECHO.",
+  "url": "https://arxiv.org/abs/2611.41127",
+  "pdf_url": "https://arxiv.org/pdf/2611.41127",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Yuzheng Wang",
+    "Yilong Luo",
+    "Junhao Hu",
+    "Tiancheng Hu",
+    "Wenbo Wu",
+    "Wenpin Jiao",
+    "Zhongzhe Hu",
+    "Tao Xie"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Sparse attention reduces attention computation by attending to only a small subset of historical tokens.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.41127",
+      "url": "https://arxiv.org/abs/2611.41127"
+    }
+  ]
+}

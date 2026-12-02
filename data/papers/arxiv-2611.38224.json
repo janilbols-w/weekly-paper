@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2611.38224",
+  "title": "Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs",
+  "abstract": "Constrained-Hamming Quantization is a fixed-point quantization framework designed to reduce energy consumption in power-constrained edge devices, particularly for neural networks dominated by multiply-accumulate operations. Constrained-Hamming Quantization bounds the number of active bits within the fixed-point representation of neural network weights to a predefined maximum, while retaining the original word width and fixed-point scaling, preserving numerical granularity near zero and preventing small-magnitude coefficients from collapsing to zero. This active-bit bound enables a positional encoding strategy in which the locations of the active bits are stored explicitly. To exploit the resulting representation efficiently in hardware, this work introduces a dedicated arithmetic architecture that replaces conventional multipliers with a shift-and-add arithmetic structure, lowering switching activity and dynamic power dissipation. To facilitate deployment, we also introduce an automated RTL design flow that trains, quantizes, and maps Constrained-Hamming Quantization models directly onto FPGAs. While the methodology is applicable across diverse network architectures, the proposed approach is evaluated on embedded LSTM models through both hardware-level and system-level experiments, including comparisons against a conventional hardware implementation and a representative mobile edge device. Experimental results show that the proposed arithmetic architecture achieves a 25% energy reduction compared with the baseline hardware implementation, maintaining this efficiency advantage across varying model complexities while ensuring the quantization error satisfies the target requirements.",
+  "url": "https://arxiv.org/abs/2611.38224",
+  "pdf_url": "https://arxiv.org/pdf/2611.38224",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "F\\'elix Tena",
+    "Oscar Garnica",
+    "Juan Lanchares",
+    "J. Ignacio Hidalgo"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "quantization"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: quantization",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Constrained-Hamming Quantization is a fixed-point quantization framework designed to reduce energy consumption in power-constrained edge devices, particularly for neural networks dominated by multiply-accumulate operations.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.38224",
+      "url": "https://arxiv.org/abs/2611.38224"
+    }
+  ]
+}

@@ -39,7 +39,7 @@ Large transformer-based models increasingly depend on multi-GPU execution, which
 ## 元数据
 
 - 作者：Keyvan Dadashzadeh, Yuehong Zhou, Minyu Cui, Miquel Pericas
-- 发布：2026-10-07；更新：2026-10-07
+- 发布：2026-10-07；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

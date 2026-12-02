@@ -39,7 +39,7 @@ On-policy distillation (OPD) trains a student on the responses it generates. Exi
 ## 元数据
 
 - 作者：Zhengyu Fang, Seoyeon Hong, Jie Yang, Muyang Li, Koyoshi Shindo, Brandon Joseph Lwowski, Jing Li
-- 发布：2026-10-05；更新：2026-10-05
+- 发布：2026-10-05；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

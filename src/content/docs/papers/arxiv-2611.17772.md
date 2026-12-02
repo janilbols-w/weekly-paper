@@ -39,7 +39,7 @@ Knowledge distillation (KD) is a highly effective paradigm for transferring capa
 ## 元数据
 
 - 作者：Anh Tu Ngo, Anupam Chattopadhyay
-- 发布：2026-11-16；更新：2026-11-25
+- 发布：2026-11-16；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/anhtu96/distill-resist](https://github.com/anhtu96/distill-resist)
 - 阅读深度：metadata

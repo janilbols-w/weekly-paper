@@ -1,0 +1,76 @@
+{
+  "id": "arxiv:2605.15617",
+  "title": "A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with PrismLLM",
+  "abstract": "Large language model (LLM) training today runs on clusters spanning thousands of GPUs. While this scale enables rapid model advances, developing, debugging, and performance-tuning the training infrastructure inevitably become complex and costly. This is because engineers often need to reproduce production behaviors or evaluate optimizations, thereby demanding frequent and even exclusive access to production-scale clusters---which becomes increasingly hard given that the majority of GPUs are already committed to production workloads. Simulation relies on complex performance models that are difficult to maintain, and downscaled experiments often fail to capture scale-dependent behaviors. We present PrismLLM, a system that decouples large-scale execution from large physical clusters, enabling engineers to run and observe ranks of interest with faithful at-scale behavior using only a few GPUs. PrismLLM constructs a high-fidelity execution representation by capturing computation, communication, and dependencies via context switching, while measuring and aligning timings across ranks via a slicing-based approach. Using this representation, PrismLLM performs hybrid emulation in which selected ranks execute the original program while the remaining ranks are replayed as virtual participants. Experiments on large-scale LLM training workloads show that PrismLLM accurately emulates performance and memory behavior, achieving only 0.58% average error in iteration time, 0.65% under straggler effects, and less than 0.01% error in peak GPU memory usage. PrismLLM can emulate clusters of up to 8192 GPUs using fewer than 1% of the physical GPUs required by the original deployment. In production, we build a training configuration tuning loop driven by PrismLLM, reducing evaluation GPU hours by 87.5% and outperforming expert-tuned baselines by up to 3.10% for online training tasks.",
+  "url": "https://arxiv.org/abs/2605.15617",
+  "pdf_url": "https://arxiv.org/pdf/2605.15617",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Boyi Jia",
+    "Shaoke Xi",
+    "ChonLam Lao",
+    "Jiaqi Gao",
+    "Chenlin Xie",
+    "Wenting Shen",
+    "Jiamin Cao",
+    "Erci Xu",
+    "Ang Wang",
+    "Ennan Zhai"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 15,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large language model (LLM) training today runs on clusters spanning thousands of GPUs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2605.15617",
+      "url": "https://arxiv.org/abs/2605.15617"
+    }
+  ]
+}

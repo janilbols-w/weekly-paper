@@ -5,10 +5,12 @@ description: "MoE Efficiency"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化**
 
-累计收录 **40** 篇。
+累计收录 **42** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](../../papers/arxiv-2611.41732/) | 2026-12-01 | 45 |
+| [Partial Gating Improves Language Modeling in MoE Transformers](../../papers/arxiv-2611.20663/) | 2026-12-01 | 41 |
 | [MobileMoE: Scaling On-Device Mixture of Experts](../../papers/arxiv-2605.27358/) | 2026-11-25 | 48 |
 | [RankCast: Phase-Aware Rank Balancing in MoE Serving](../../papers/arxiv-2611.33542/) | 2026-11-24 | 40 |
 | [Training-Free Dynamic Upcycling of Expert Language Models](../../papers/arxiv-2603.29765/) | 2026-11-19 | 42 |

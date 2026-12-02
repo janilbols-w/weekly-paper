@@ -5,10 +5,16 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **125** 篇。
+累计收录 **131** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Cost-Aware cHBM-Array Accelerator for LLM Decoding](../../papers/arxiv-2611.40808/) | 2026-12-01 | 47 |
+| [VeSGA: Microsecond, Microjoule Hyperdimensional Graph Classification through Algorithm-Hardware Co-Design](../../papers/arxiv-2611.38453/) | 2026-12-01 | 43 |
+| [VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](../../papers/arxiv-2611.38811/) | 2026-12-01 | 41 |
+| [Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration](../../papers/arxiv-2611.40175/) | 2026-12-01 | 40 |
+| [Efficient Scheduling Exploration for Secure DNN Accelerators](../../papers/arxiv-2611.39711/) | 2026-12-01 | 40 |
+| [A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators](../../papers/arxiv-2611.38777/) | 2026-12-01 | 38 |
 | [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory](../../papers/arxiv-2611.37679/) | 2026-11-30 | 42 |
 | [Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints](../../papers/arxiv-2611.37400/) | 2026-11-30 | 38 |
 | [OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator](../../papers/arxiv-2611.32662/) | 2026-11-24 | 51 |

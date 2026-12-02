@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2604.19503",
+  "title": "ReaLB: Real-Time Load Balancing for Multimodal MoE Inference without Expert Replication",
+  "abstract": "Mixture-of-Experts (MoE) architectures are widely used in modern large language models and multimodal models. Multimodal MoE (MMoE) services process interleaved text-only and image-text requests. This input pattern induces highly dynamic routing distributions, with abrupt shifts in expert demand at modality transition boundaries. Under expert parallelism (EP), uneven token loads across ranks create MoE compute stragglers during prefill with large batch size. These routing shifts challenge existing load-balancing approaches, which typically rely on expert replication and placement updates: prediction-based methods can lag behind current demand, whereas real-time methods incur substantial expert-migration overhead from frequent rebalancing. Multimodal prefill often contains large numbers of vision tokens with redundant information, creating an opportunity for load compression. We propose ReaLB, a real-time load balancing method for MMoE inference with near-zero exposed scheduling overhead. ReaLB dynamically adjusts MoE computation precision on a EP-rank basis, using FP4 Tensor Cores to accelerate overloaded ranks dominated by vision tokens. It requires neither expert replication nor token rerouting. To minimize overhead, ReaLB performs layer-wise expert precision transformation on the fly and overlaps the associated preparation stage with token dispatch. Experiments on representative MMoE models show that ReaLB achieves 1.79$\\times$ MoE compute speedup while limiting average accuracy degradation to within 1%.",
+  "url": "https://arxiv.org/abs/2604.19503",
+  "pdf_url": "https://arxiv.org/pdf/2604.19503",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Yingping Wang",
+    "Yi Wu",
+    "Xiangyu Wu",
+    "Junwei Cui",
+    "Weilin Cai",
+    "Zhijiang Guo",
+    "Jiayi Huang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "gateway-routing-autoscaling",
+    "leaf": "Gateway, Routing & Autoscaling",
+    "leaf_zh": "Gateway、路由与弹性"
+  },
+  "secondary_tags": [
+    "moe-efficiency"
+  ],
+  "keyword_evidence": [
+    "load balancing"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: load balancing",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Mixture-of-Experts (MoE) architectures are widely used in modern large language models and multimodal models.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2604.19503",
+      "url": "https://arxiv.org/abs/2604.19503"
+    }
+  ]
+}

@@ -5,10 +5,22 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **324** 篇。
+累计收录 **336** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training](../../papers/arxiv-2604.26256/) | 2026-12-01 | 46 |
+| [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](../../papers/arxiv-2611.39694/) | 2026-12-01 | 45 |
+| [RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression](../../papers/arxiv-2611.39925/) | 2026-12-01 | 44 |
+| [PrefixChain: Compact Prefix Caching for Hybrid LLMs](../../papers/arxiv-2611.40264/) | 2026-12-01 | 43 |
+| [Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs](../../papers/arxiv-2611.38968/) | 2026-12-01 | 43 |
+| [Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware](../../papers/arxiv-2611.30027/) | 2026-12-01 | 43 |
+| [ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression](../../papers/arxiv-2611.41446/) | 2026-12-01 | 41 |
+| [MHA2MLA-VLM: Enabling DeepSeek's Economical Multi-Head Latent Attention across Vision-Language Models](../../papers/arxiv-2601.11464/) | 2026-12-01 | 40 |
+| [AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites](../../papers/arxiv-2611.40049/) | 2026-12-01 | 40 |
+| [UpLoop: Upcycling Large Language Models with Gated Loop](../../papers/arxiv-2610.25004/) | 2026-12-01 | 39 |
+| [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](../../papers/arxiv-2611.40469/) | 2026-12-01 | 39 |
+| [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](../../papers/arxiv-2611.39751/) | 2026-12-01 | 38 |
 | [KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG](../../papers/arxiv-2611.36349/) | 2026-11-30 | 46 |
 | [Prompting Is All You Need: Multi-view Prompting Large Language Models for Aspect-Based Sentiment Analysis](../../papers/arxiv-2605.28058/) | 2026-11-30 | 43 |
 | [EviCastKV: Query-Conditioned Multimodal KV Cache Compression](../../papers/arxiv-2611.36649/) | 2026-11-30 | 42 |

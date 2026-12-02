@@ -39,7 +39,7 @@ Training a language model on its own responses can exploit three complementary s
 ## 元数据
 
 - 作者：Zhouyang Yu, Shiqi Liu, Zeyu He, Feihong Zhang, Jing Su, Kai Yu, Yang Guan, Shengbo Eben Li
-- 发布：2026-11-30；更新：2026-11-30
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

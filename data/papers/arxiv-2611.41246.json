@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2611.41246",
+  "title": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
+  "abstract": "Some tasks cannot be solved from the current camera image: a robot that boils an egg has to know how long the egg has been in the water. A vision-language-action (VLA) policy has a vision-language model (VLM) and an action head that outputs the actions. The VLM can keep such history as text, and a written memory reaches the action head as text, like an instruction. It helps only if the head follows that text. We measure this on GR00T N1.7. An instruction that replaces the first one during an episode is mostly ignored. The policy completed the new task in 96 of 2160 episodes, and in 44 of these it finished the old task first. A second VLA policy, pi0.5, completed the new task in 18 of 2160. Our method, Heed, has two parts. One is an obedience reward for online reinforcement learning (RL). It pays for fulfilling the instruction currently in the policy's input, and the instruction is switched within one scene. The other is a memory of notes written by the VLM. GR00T N1.7 is released with a shortened VLM that keeps 16 of the 28 layers of its language model, and writing notes needs a complete one. With a public model of 28 layers in its place, four checkpoints solve 332 of 400 episodes, against 335 with the shortened one. With the best of five prompts, the notes give the state of the task correctly in 34 of 60 frames. Notes make the text input long. A 500-token note with no instruction lowers one released checkpoint from 82 to 33 of 100 episodes. A head fine-tuned with the complete VLM and without notes drops from 86 to 54 under the same note. Fine-tuned with notes of varying length, it solves 88 of 100. Our hypotheses: the obedience reward raises the share of switches the policy follows, and notes raise the success of an obedient head on memory tasks. The full paper's main evaluation uses the benchmark suites LocoManiLab and RobotAgentBench; LIBERO serves only for fast preliminary tests.",
+  "url": "https://arxiv.org/abs/2611.41246",
+  "pdf_url": "https://arxiv.org/pdf/2611.41246",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Mehmet Turan Yard{\\i}mc{\\i}"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.RO",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Some tasks cannot be solved from the current camera image: a robot that boils an egg has to know how long the egg has been in the water.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.41246",
+      "url": "https://arxiv.org/abs/2611.41246"
+    }
+  ]
+}

@@ -5,10 +5,13 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **159** 篇。
+累计收录 **163** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies](../../papers/arxiv-2611.41246/) | 2026-12-01 | 39 |
+| [MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications](../../papers/arxiv-2512.08211/) | 2026-12-01 | 38 |
+| [Injecting Falsehoods: Adversarial Man-in-the-Middle Attacks Undermining Factual Recall in LLMs](../../papers/arxiv-2511.05919/) | 2026-12-01 | 38 |
 | [Anatomy of a Data Pipeline in Deep Learning Training](../../papers/arxiv-2611.37532/) | 2026-11-30 | 42 |
 | [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](../../papers/arxiv-2611.37140/) | 2026-11-30 | 39 |
 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](../../papers/arxiv-2611.35966/) | 2026-11-30 | 38 |
@@ -85,6 +88,7 @@ description: "Distributed Training & Checkpointing"
 | [Fisher-Guided Submodular Data Selection for Continual Pre-Training of Large Language Models](../../papers/arxiv-2610.02593/) | 2026-10-05 | 38 |
 | [Fast Polynomial Transcendentals for LLMs](../../papers/arxiv-2610.00049/) | 2026-10-02 | 44 |
 | [Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning](../../papers/arxiv-2606.07631/) | 2026-10-02 | 40 |
+| [TACO: Ternary Absolute-max Column-wise One-sparse Optimizer for LLM Fine-Tuning](../../papers/arxiv-2610.02199/) | 2026-10-01 | 43 |
 | [Match the Distribution, Not the Compute: Post-Training Multi-Token Prediction Heads](../../papers/arxiv-2610.00888/) | 2026-10-01 | 41 |
 | [dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale](../../papers/arxiv-2609.38767/) | 2026-09-30 | 47 |
 | [The Ongiini-Eval-OW Benchmark: A Concept Paper for the Planned Benchmarking of Machine Translation and Large Language Models on Oshindonga and Oshikwanyama](../../papers/arxiv-2609.31727/) | 2026-09-30 | 40 |

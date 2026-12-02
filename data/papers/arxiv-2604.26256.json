@@ -1,0 +1,85 @@
+{
+  "id": "arxiv:2604.26256",
+  "title": "DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training",
+  "abstract": "Reinforcement learning (RL) has become a critical paradigm for large-scale post-training of LLMs in industrial settings, yet it faces a structural long-tail dilemma: rollout efficiency is bottlenecked by the longest trajectories, which are often the most valuable for RL training. Existing approaches alleviate this dilemma at the cost of either system overhead (e.g., re-prefill in partial-rollout methods) or algorithmic compromises (e.g., discarded long trajectories in replication-based methods). Both approaches implicitly assume that all rollout instances must synchronize around a single policy version, creating an unavoidable batch barrier. We propose DORA (Dynamic ORchestration for Asynchronous Rollout), which breaks this assumption by maintaining multiple policy versions concurrently within the rollout cluster to solve the skewed generation problem without algorithmic compromise. DORA combines three mechanisms: multi-version streaming training that decouples trajectory completion from batch barrier, a centralized load-balancing orchestrator that re-partitions resources across versions, and nearly zero-re-prefill migration that transfers KV-Cache directly across same-version instances. Experiments on open-source benchmarks show that DORA achieves up to 2.12x end-to-end throughput improvement and 8.2x rollout-stage acceleration over synchronous training while preserving convergence parity. In real-world production deployment with thousands of accelerators, DORA achieves up to 6.2x rollout speedup, successfully training an approximately 500B-parameter MoE model (i.e., LongCat-Flash-Thinking) competitive with state-of-the-art open-source LLMs.",
+  "url": "https://arxiv.org/abs/2604.26256",
+  "pdf_url": "https://arxiv.org/pdf/2604.26256",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Tianhao Hu",
+    "Xiangcheng Liu",
+    "Yuchun Miao",
+    "Youshao Xiao",
+    "Hongyu Zang",
+    "Yang Zheng",
+    "Xuan Huang",
+    "Jinrui Ding",
+    "Yufei Zhang",
+    "Yu Yang",
+    "Yi-Kai Zhang",
+    "Yueqing Sun",
+    "Chengcheng Han",
+    "Xiandi Ma",
+    "Qi Gu",
+    "Wei Wang",
+    "Yerui Sun",
+    "Yuchen Xie",
+    "Xunliang Cai"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv-cache"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv-cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Reinforcement learning (RL) has become a critical paradigm for large-scale post-training of LLMs in industrial settings, yet it faces a structural long-tail dilemma: rollout efficiency is bottlenecked by the longest trajectories, which are often the most valuable for RL training.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2604.26256",
+      "url": "https://arxiv.org/abs/2604.26256"
+    }
+  ]
+}

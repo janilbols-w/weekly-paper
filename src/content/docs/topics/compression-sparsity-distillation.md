@@ -5,10 +5,28 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **864** 篇。
+累计收录 **883** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Learning from the Self-future: On-policy Self-distillation for dLLMs](../../papers/arxiv-2606.18195/) | 2026-12-01 | 50 |
+| [Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation](../../papers/arxiv-2605.18740/) | 2026-12-01 | 46 |
+| [FireFly-T: High-Throughput Sparsity Exploitation for Spiking Transformer Acceleration with Dual-Engine Overlay Architecture](../../papers/arxiv-2505.12771/) | 2026-12-01 | 46 |
+| [Explainability-Guided History Distillation for Efficient Sequential Recommendation](../../papers/arxiv-2611.40045/) | 2026-12-01 | 45 |
+| [Uncovering Intra-expert Activation Sparsity for Efficient Mixture-of-Expert Model Execution](../../papers/arxiv-2605.08575/) | 2026-12-01 | 43 |
+| [Skill0.5: Joint Skill Internalization and Utilization for Out-of-Distribution Generalization in Agentic Reinforcement Learning](../../papers/arxiv-2605.28424/) | 2026-12-01 | 42 |
+| [Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation](../../papers/arxiv-2611.40408/) | 2026-12-01 | 42 |
+| [LoSpAttn: Fast Training-Free Hybrid Attention for Vision and Diffusion Transformers](../../papers/arxiv-2611.39521/) | 2026-12-01 | 42 |
+| [Dynamic Hybrid Sparse Pruning via Fine-grained Sensitivity Allocation for Large Language Models](../../papers/arxiv-2611.39240/) | 2026-12-01 | 42 |
+| [MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation](../../papers/arxiv-2611.40814/) | 2026-12-01 | 41 |
+| [CoHiD: Confidence-Aware Hyperbolic Image-to-LiDAR Distillation for LiDAR Representation Learning](../../papers/arxiv-2611.38061/) | 2026-12-01 | 41 |
+| [Towards Robust Adaptation of Graph Foundation Models under Label Noise](../../papers/arxiv-2611.39660/) | 2026-12-01 | 40 |
+| [OOD Generalization using Confidence Aware Multi-Teacher Knowledge Distillation](../../papers/arxiv-2611.41533/) | 2026-12-01 | 39 |
+| [Evaluating Sovereign Enterprise Language Models with Ontology-Guided Distillation and Contextuality Auditing](../../papers/arxiv-2607.11948/) | 2026-12-01 | 39 |
+| [E-SMAD: A Simple yet Effective Ensemble of Student Models for Adversarial Defense](../../papers/arxiv-2611.41272/) | 2026-12-01 | 39 |
+| [Clustering-Friendly Image Representations via Fusion of Global Semantic and Local Relational Embeddings](../../papers/arxiv-2611.41055/) | 2026-12-01 | 39 |
+| [Scaling Mixture-of-Experts Image Generators with Better Representations](../../papers/arxiv-2611.41781/) | 2026-12-01 | 38 |
+| [Matching Rates and Optimal Allocation for Federated Probe-Logit Distillation under Heterogeneous Bandwidth Budgets](../../papers/arxiv-2605.29642/) | 2026-12-01 | 38 |
 | [Spatio-Temporal Pruning for Compressed Spiking Large Language Models](../../papers/arxiv-2508.20122/) | 2026-11-30 | 50 |
 | [Diversity-Aware Reverse Kullback-Leibler Divergence for Large Language Model Distillation](../../papers/arxiv-2604.00223/) | 2026-11-30 | 46 |
 | [Revisiting Observation Reduction for Web Agents: Comprehensive Evaluation with a Lightweight Framework](../../papers/arxiv-2605.29397/) | 2026-11-30 | 45 |
@@ -438,6 +456,7 @@ description: "Compression, Sparsity & Distillation"
 | [Faynt: Scaling and Optimizing Policies for Competitive Melee](../../papers/arxiv-2610.02144/) | 2026-10-01 | 38 |
 | [Fast Generalized Neural Tangent Kernel Statistics via Trace Estimation](../../papers/arxiv-2511.10796/) | 2026-10-01 | 38 |
 | [AdviSD: Learning to Advise Frontier LLMs via Targeted Multi-Turn Self-Distillation](../../papers/arxiv-2609.38142/) | 2026-10-01 | 38 |
+| [SparseEngine: Sparse-First Inference Engine](../../papers/arxiv-2609.39068/) | 2026-09-30 | 56 |
 | [DegreeSpar: Structured Degree Sparsity for Efficient Secure Transformer Inference](../../papers/arxiv-2609.32204/) | 2026-09-30 | 52 |
 | [Codifying the Judge: Scalable Evaluation via Program Distillation](../../papers/arxiv-2607.22561/) | 2026-09-30 | 52 |
 | [When Text Matters: Design Principles for Visual Token Pruning in Vision-Language Model](../../papers/arxiv-2609.34861/) | 2026-09-30 | 50 |

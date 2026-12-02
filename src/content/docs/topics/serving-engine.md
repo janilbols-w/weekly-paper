@@ -5,10 +5,14 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **163** 篇。
+累计收录 **166** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays](../../papers/arxiv-2611.41045/) | 2026-12-01 | 47 |
+| [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](../../papers/arxiv-2611.41127/) | 2026-12-01 | 45 |
+| [Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference](../../papers/arxiv-2605.26099/) | 2026-12-01 | 43 |
+| [TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving](../../papers/arxiv-2611.40457/) | 2026-12-01 | 42 |
 | [How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers](../../papers/arxiv-2611.35270/) | 2026-11-30 | 60 |
 | [ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks](../../papers/arxiv-2611.37708/) | 2026-11-30 | 50 |
 | [ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems](../../papers/arxiv-2611.34978/) | 2026-11-30 | 50 |
@@ -79,7 +83,7 @@ description: "Serving Engines & Runtimes"
 | [Taking Tokenization off the Host for Agentic LLM Serving](../../papers/arxiv-2610.13325/) | 2026-10-12 | 44 |
 | [Lightweight Scheduling Policies for Continuously Batched LLM Serving Across GPU Architectures](../../papers/arxiv-2610.15899/) | 2026-10-11 | 51 |
 | [Native Dual Pools or Shared Paging? Memory Organization for Concurrent Hybrid LLM Serving](../../papers/arxiv-2610.15755/) | 2026-10-11 | 50 |
-| [The Price of Precision: A Calibrated Cost Model for Mixed-Precision LLM Serving](../../papers/arxiv-2610.15629/) | 2026-10-11 | 45 |
+| [The Price of Precision: A Calibrated Cost Model for Mixed-Precision LLM Serving](../../papers/arxiv-2610.15629/) | 2026-10-11 | 42 |
 | [TokenRouter: Efficient Serving System for Token-Level LLM Routing](../../papers/arxiv-2610.12242/) | 2026-10-09 | 46 |
 | [Mooncake: A KVCache-centric Disaggregated Architecture for LLM Serving](../../papers/arxiv-2407.00079/) | 2026-10-09 | 46 |
 | [Long Text to Predictive Features: LLM-Guided Blockwise Feature Engineering via Executable Program Search](../../papers/arxiv-2610.12390/) | 2026-10-09 | 39 |
@@ -91,7 +95,6 @@ description: "Serving Engines & Runtimes"
 | [ePACT: Energy-Performance-Aware Commitment Tracking for LLM Serving](../../papers/arxiv-2610.01784/) | 2026-10-02 | 45 |
 | [MoEless: Efficient MoE LLM Serving with Serverless Experts](../../papers/arxiv-2603.06350/) | 2026-10-01 | 46 |
 | [Working Around the Compute Ceiling: Byte-Exact Memory in Galahad Makes LLM Reading a One-Time Cost LLM Reading a One-Time Cost](../../papers/arxiv-2609.39358/) | 2026-10-01 | 41 |
-| [SparseEngine: Sparse-First Inference Engine](../../papers/arxiv-2609.39068/) | 2026-09-30 | 55 |
 | [Characterizing High Bandwidth Flash for LLM Serving](../../papers/arxiv-2609.39131/) | 2026-09-30 | 49 |
 | [Systematic Exploration of Multi-core Architectures for Efficient LLM Serving using WaferAI-SIM](../../papers/arxiv-2510.05632/) | 2026-09-30 | 48 |
 | [InferScale: GPU-Native KV Injection for Personalized LLM Serving](../../papers/arxiv-2607.27090/) | 2026-09-30 | 47 |

@@ -5,10 +5,12 @@ description: "Gateway, Routing & Autoscaling"
 
 三级分类：**AI 基础设施 > 服务平台 > Gateway、路由与弹性**
 
-累计收录 **52** 篇。
+累计收录 **54** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SAIR: Cost-Efficient Multi-Stage ML Pipeline Autoscaling via In-Context Reinforcement Learning](../../papers/arxiv-2601.22397/) | 2026-12-01 | 44 |
+| [ReaLB: Real-Time Load Balancing for Multimodal MoE Inference without Expert Replication](../../papers/arxiv-2604.19503/) | 2026-12-01 | 41 |
 | [Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration](../../papers/arxiv-2611.34112/) | 2026-11-25 | 38 |
 | [CoordRoute: Coordinated Multi-Model Routing for Maximum Compute-Budget Utility](../../papers/arxiv-2611.34161/) | 2026-11-25 | 38 |
 | [Torcalia.jl: An MPI-based Runtime System for Asynchronous Task Parallelism in Julia](../../papers/arxiv-2611.30776/) | 2026-11-24 | 45 |
@@ -18,7 +20,7 @@ description: "Gateway, Routing & Autoscaling"
 | [SHADOWPREFILL: Keeping Your Next Model Warm for Per-Step Model Routing in Agentic LLM Serving](../../papers/arxiv-2611.13176/) | 2026-11-11 | 51 |
 | [ISER-MoE: Dynamic In-Switch Replication of Hot Experts for Load Balancing in Expert-Parallel](../../papers/arxiv-2611.09008/) | 2026-11-09 | 44 |
 | [TokenScale: Timely and Accurate Autoscaling for Disaggregated LLM Serving with Token Velocity](../../papers/arxiv-2512.03416/) | 2026-11-05 | 50 |
-| [Feeling of Knowing in Large Language Models](../../papers/arxiv-2611.04834/) | 2026-11-04 | 39 |
+| [Feeling of Knowing in Large Language Models](../../papers/arxiv-2611.04834/) | 2026-11-04 | 42 |
 | [RouteBalance: Fused Model Routing and Load Balancing for Heterogeneous LLM Serving](../../papers/arxiv-2606.17949/) | 2026-11-03 | 55 |
 | [DIMWIT: Directly Invoking Models Without Intensive Tuning](../../papers/arxiv-2611.01463/) | 2026-11-03 | 41 |
 | [Do We Need an LLM to Know Why Sources Conflict? Decision Models for Knowledge-Conflict Typing in RAG](../../papers/arxiv-2610.36915/) | 2026-10-28 | 48 |

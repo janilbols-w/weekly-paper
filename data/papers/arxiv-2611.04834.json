@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2611.04834",
   "title": "Feeling of Knowing in Large Language Models",
-  "abstract": "Post-training updates change what large language models (LLMs) can answer, but may leave their answerability judgments misaligned. We study this knowledge-judgment desynchronization through functional feeling of knowing (FoK), which supports selective generation, retrieval triggering, and model routing without implying subjective experience. We propose two trainable channels: a knowledge channel that changes answerability and a FoK channel that judges the current knowledge state. Three stages train them: on-policy supervised fine-tuning (OP-SFT) updates knowledge from corrected on-policy answers; knowledge-delta FoK training (K$\\Delta$-FT) adapts judgments across intermediate knowledge states; and FoK-guided policy optimization (FGPO) trains the subsequent answer or explanation. Factual-QA experiments, cross-dataset evaluation, and three sequential updates show that explicit FoK alignment improves judgment quality on updated knowledge. MMLU and ARC-Easy separately assess capability preservation.",
+  "abstract": "Large language models (LLMs) are frequently updated through post-training techniques to maintain up-to-date knowledge in real-world deployment. Their reliability depends not only on what the LLM knows, but also on whether it knows what it knows---which we study as functional feeling of knowing (FoK). FoK serves as the underlying signal for selective generation, retrieval triggering, and model routing. Miscalibrated FoK makes systems overconfident on unknown questions or unnecessarily refuse questions they could have answered. As LLMs are updated through post-training, however, we discover that what an LLM knows can change without a corresponding update to its FoK. This creates a knowledge--FoK desynchronization challenge, where FoK estimators calibrated to the pre-trained LLM become unreliable as the model's knowledge state evolves. To address this challenge, we propose a two-channel design: a knowledge channel that changes what the LLM knows and a FoK channel that judges whether the current knowledge state supports answering. We train these channels with a three-stage procedure: on-policy supervised fine-tuning (OP-SFT) updates the knowledge channel from corrected on-policy answers, knowledge-delta FoK training (K$\\Delta$-FT) trains the FoK channel over intermediate knowledge states, and FoK-guided policy optimization (FGPO) uses the judgment to generate the corresponding answer or explanation. Experiments on four datasets show that explicit FoK alignment substantially improves judgment quality on updated knowledge. The code is available at https://github.com/Applied-Machine-Learning-Lab/NeurIPS2026_Know-thyself.",
   "url": "https://arxiv.org/abs/2611.04834",
   "pdf_url": "https://arxiv.org/pdf/2611.04834",
   "published": "2026-11-04",
-  "updated": "2026-11-05",
+  "updated": "2026-12-01",
   "authors": [
     "Zichuan Fu",
     "Xian Wu",
@@ -31,7 +31,7 @@
   "venue": "",
   "journal_ref": "",
   "comment": "",
-  "code_url": "",
+  "code_url": "https://github.com/Applied-Machine-Learning-Lab/NeurIPS2026_Know-thyself",
   "primary_category": {
     "domain_id": "ai-infrastructure",
     "domain": "AI Infrastructure",
@@ -47,27 +47,27 @@
   "keyword_evidence": [
     "model routing"
   ],
-  "score": 39,
+  "score": 42,
   "score_components": {
     "relevance": 12,
     "novelty": 6,
-    "rigor": 11,
+    "rigor": 9,
     "practical_impact": 5,
-    "reproducibility": 2,
+    "reproducibility": 7,
     "credibility": 3
   },
   "score_evidence": [
     "taxonomy keywords: model routing",
     "no quantitative claim in metadata",
-    "no code link detected in metadata"
+    "code/artifact link detected"
   ],
-  "summary_en": "Post-training updates change what large language models (LLMs) can answer, but may leave their answerability judgments misaligned.",
+  "summary_en": "Large language models (LLMs) are frequently updated through post-training techniques to maintain up-to-date knowledge in real-world deployment.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-11-05T04:36:09+00:00",
-  "last_seen": "2026-12-01T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
   "featured_weeks": [],
   "source_records": [
     {

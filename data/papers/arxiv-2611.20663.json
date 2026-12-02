@@ -1,0 +1,66 @@
+{
+  "id": "arxiv:2611.20663",
+  "title": "Partial Gating Improves Language Modeling in MoE Transformers",
+  "abstract": "Multiplicative gating improves Transformer feed-forward networks (FFNs), but its additional projection reduces intermediate representation width under a fixed parameter budget. This trade-off is particularly important in Mixture-of-Experts (MoE) Transformers, where model capacity is distributed across individual experts. We introduce Partial Gated Linear Units (ParGLU), a simple expert architecture that combines parallel SwiGLU and squared-ReLU branches without increasing parameters or modifying expert routing. We conduct 100 pretraining runs on two corpora, spanning 30M to 1.03B parameters and approximately 247 billion training tokens. ParGLU outperforms SwiGLU across all three seeds at 75M and 152M and all 11 configurations in the scaling experiments. Controlled ablations reveal the importance of gating ratio, activation choice, expert width, and expert type. ParGLU achieves training throughput comparable to SwiGLU, even surpassing it in several configurations. Full fine-tuning further yields lower perplexity on all three downstream test sets. Token-level analyses reveal pronounced improvements on low-frequency tokens and high-entropy predictions. At 1.03B, ParGLU naturally produces 85.75% exact zero activations in its squared-ReLU branch, enabling a theoretical reduction of 21.44% in expert projection MACs. At nearly identical theoretical computation costs, ParGLU achieves 2.30% lower perplexity than magnitude-pruned SwiGLU. These results establish partial gating as a simple and effective design choice for MoE Transformers.",
+  "url": "https://arxiv.org/abs/2611.20663",
+  "pdf_url": "https://arxiv.org/pdf/2611.20663",
+  "published": "2026-12-01",
+  "updated": "2026-12-01",
+  "authors": [
+    "Yuting Ge"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "moe-efficiency",
+    "leaf": "MoE Efficiency",
+    "leaf_zh": "MoE 路由与专家优化"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "expert routing"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: expert routing",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Multiplicative gating improves Transformer feed-forward networks (FFNs), but its additional projection reduces intermediate representation width under a fixed parameter budget.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-02T04:43:53+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.20663",
+      "url": "https://arxiv.org/abs/2611.20663"
+    }
+  ]
+}

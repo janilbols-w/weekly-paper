@@ -5,10 +5,12 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **165** 篇。
+累计收录 **167** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding](../../papers/arxiv-2611.39994/) | 2026-12-01 | 57 |
+| [AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding](../../papers/arxiv-2611.38572/) | 2026-12-01 | 42 |
 | [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](../../papers/arxiv-2611.36634/) | 2026-11-30 | 41 |
 | [Understanding Evaluation Illusion in Diffusion Large Language Models](../../papers/arxiv-2606.29228/) | 2026-11-30 | 38 |
 | [Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding](../../papers/arxiv-2611.31256/) | 2026-11-25 | 48 |
