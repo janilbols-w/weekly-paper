@@ -5,10 +5,12 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **163** 篇。
+累计收录 **165** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning](../../papers/arxiv-2612.00471/) | 2026-12-02 | 42 |
+| [ReCoVer: Resilient LLM Pre-Training System via Fault-Tolerant Collective and Versatile Workload](../../papers/arxiv-2605.11215/) | 2026-12-02 | 41 |
 | [Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies](../../papers/arxiv-2611.41246/) | 2026-12-01 | 39 |
 | [MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications](../../papers/arxiv-2512.08211/) | 2026-12-01 | 38 |
 | [Injecting Falsehoods: Adversarial Man-in-the-Middle Attacks Undermining Factual Recall in LLMs](../../papers/arxiv-2511.05919/) | 2026-12-01 | 38 |

@@ -5,10 +5,15 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **336** 篇。
+累计收录 **342** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](../../papers/arxiv-2612.02036/) | 2026-12-02 | 53 |
+| [Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference](../../papers/arxiv-2612.02368/) | 2026-12-02 | 42 |
+| [Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt](../../papers/arxiv-2612.00909/) | 2026-12-02 | 42 |
+| [How Do RNNs and Transformers Divide Labor in Hybrid Language Models?](../../papers/arxiv-2612.01267/) | 2026-12-02 | 41 |
+| [CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling](../../papers/arxiv-2612.01288/) | 2026-12-02 | 39 |
 | [DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training](../../papers/arxiv-2604.26256/) | 2026-12-01 | 46 |
 | [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](../../papers/arxiv-2611.39694/) | 2026-12-01 | 45 |
 | [RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression](../../papers/arxiv-2611.39925/) | 2026-12-01 | 44 |
@@ -259,6 +264,7 @@ description: "Attention & KV Cache"
 | [FlexComp: One Model for Every Ratio in Context Compression](../../papers/arxiv-2609.11192/) | 2026-09-10 | 40 |
 | [Revisiting the Shape Convention of Transformer Language Models](../../papers/arxiv-2602.06471/) | 2026-09-10 | 38 |
 | [KVShareArena: KV-Cache Reuse Across Contexts and Model Checkpoints](../../papers/arxiv-2609.10266/) | 2026-09-09 | 63 |
+| [Composable CXL Memory as a Kubernetes-Native Shared Memory for LLM Serving](../../papers/arxiv-2609.10790/) | 2026-09-09 | 47 |
 | [RouteRelay: Event-Triggered Cross-Layer Route Reuse for Efficient Dynamic Sparse Attention](../../papers/arxiv-2609.07306/) | 2026-09-09 | 38 |
 | [FlashBack: Efficient Retrieval-Augmented Language Modeling for Fast Inference](../../papers/arxiv-2405.04065/) | 2026-09-09 | 38 |
 | [Jacap: Robust KV Cache Eviction via Jacobian-Based Nonlinear Information Capacity Preservation](../../papers/arxiv-2609.08131/) | 2026-09-08 | 43 |

@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2609.02684",
-  "title": "H3DNAS: Hardware-Aware ONNX-Native 3D Point Cloud Model Compression",
-  "abstract": "Deploying 3D point cloud models on edge hardware such as the NVIDIA Jetson Orin Nano is severely constrained by compute and memory budgets. Existing compression methods require access to the model's original source code, rendering them inapplicable to the Open Neural Network Exchange (ONNX) binaries commonly distributed by vendors and model repositories. We present \\textbf{H3DNAS}, a hardware-aware model compression framework that operates directly on ONNX computational graphs without requiring original source code, architecture class definition, or gradient access during search. H3DNAS makes three contributions: (1) a \\textbf{Channel Dependency Graph (CDG)} that classifies ONNX operators into four constraint classes and formally establishes that the free parameter fraction $\\rho_f$ is topological invariant, a provable compression ceiling computable in $\\mathcal{O}(|V|+|E|)$; (2) a \\textbf{Two-Stage Hierarchical Search} that prunes candidate architectures by $L_1$-importance channel selection, ranks them by output fidelity as a zero-shot label-free proxy, and applies GhostConv structural mutation to Pareto-optimal candidates; and (3) the \\textbf{first source-code-free compression pipeline for 3D point cloud models}, operating entirely via ONNX graph surgery with no original architecture definition required. On ModelNet40, H3DNAS reduces the number of parameters in PointNet, PointNet++, and PointMLP by $65.5\\%$, $43.2\\%$, and $49.1\\%$, respectively, while achieving $1.99\\times$, $1.29\\times$, and $1.67\\times$ inference speedups with negligible loss in accuracy. The source code is publicly available\\footnote{https://github.com/ClarityLab-Org/h3dnas}.",
+  "title": "SWAN: Source-Code-Free, Hardware-Aware Width Search on ONNX Networks",
+  "abstract": "Structured pruning has long assumed access to training code, framework internals and gradient updates. Deployed models rarely offer any of them: they exist as frozen ONNX graphs. Given such a graph and a device to deploy it on, there is no straightforward way to find the variant that will run best on that hardware. Taksha closes that gap with a hardware-aware architecture search that never leaves the graph. Candidates come from the graph itself. A channel-layout model reads which channels are coupled and where attention heads live, and an evolutionary search gives every coupled group a width under a hard budget on MACs, parameters or a device's own limits. Scoring a candidate costs one forward pass and no gradients; the search therefore runs after training, not inside it. A static verifier then rejects any graph that would fail to load or run, so what the search returns is always a model the target runtime will accept. The budget, the target device and the recovery recipe are all chosen by the user, so the results below are one setting among many, not a ceiling. We run Taksha across convolutional networks, point-cloud networks, vision and language transformers, and a vision--language model, under one configuration per family. Searched models run 2.00$\\times$ faster on a CPU where the best method that needs the source code manages 1.26$\\times$. PointNet++ ends +0.58 points above its original at 57.0\\% fewer MACs; ViT-B/16 gives up 2.29 at 49.7\\%, beating the strongest ONNX-level result at that operating point with a third of its fine-tuning. The generated models are then benchmarked for latency on a range of silicon, not estimated from MAC counts: a Jetson Orin Nano, an Apple M2 and a server CPU, each running the same emitted file unmodified, with speed-ups of up to 3.25$\\times$ on the CPU, 1.79$\\times$ on the M2 and 1.72$\\times$ on the Jetson.",
   "url": "https://arxiv.org/abs/2609.02684",
   "pdf_url": "https://arxiv.org/pdf/2609.02684",
   "published": "2026-09-03",
-  "updated": "2026-09-03",
+  "updated": "2026-12-02",
   "authors": [
     "Anchit Mulye",
     "Rhythm Baghel",
@@ -39,11 +39,11 @@
   "keyword_evidence": [
     "hardware-aware"
   ],
-  "score": 46,
+  "score": 47,
   "score_components": {
     "relevance": 16,
-    "novelty": 6,
-    "rigor": 5,
+    "novelty": 5,
+    "rigor": 7,
     "practical_impact": 9,
     "reproducibility": 7,
     "credibility": 3
@@ -53,13 +53,13 @@
     "no quantitative claim in metadata",
     "code/artifact link detected"
   ],
-  "summary_en": "Deploying 3D point cloud models on edge hardware such as the NVIDIA Jetson Orin Nano is severely constrained by compute and memory budgets.",
+  "summary_en": "Structured pruning has long assumed access to training code, framework internals and gradient updates.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-09-03T05:28:10+00:00",
-  "last_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-03T04:43:41+00:00",
   "featured_weeks": [
     "2026-W36"
   ],

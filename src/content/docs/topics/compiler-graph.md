@@ -98,7 +98,7 @@ description: "Compiler & Graph Optimization"
 | [QASM-Eval: A Dataset to Train and Evaluate LLMs on OpenQASM-3 Beyond Quantum Circuits](../../papers/arxiv-2605.30358/) | 2026-09-28 | 47 |
 | [ReMCTS: Reflection-Enhanced Monte Carlo Tree Search for Code Generation](../../papers/arxiv-2609.34717/) | 2026-09-28 | 44 |
 | [Solving Every Step Is Not Enough: Milestone Oracles Reveal a Composition Gap in LLM Math Reasoning](../../papers/arxiv-2609.32235/) | 2026-09-26 | 42 |
-| [ELF-REG: Scaling Continuous Diffusion Language Models to Reasoning Tasks](../../papers/arxiv-2609.29102/) | 2026-09-24 | 39 |
+| [ELF-R: Extending Continuous Diffusion Language Models to Reasoning](../../papers/arxiv-2609.29102/) | 2026-09-24 | 39 |
 | [BigO(Bench): Can LLMs Generate Code with Controlled Time and Space Complexity?](../../papers/arxiv-2503.15242/) | 2026-09-23 | 42 |
 | [Capable yet Parsimonious: Extracting and Characterizing Hidden Chain-of-Thought in Frontier Models](../../papers/arxiv-2609.26637/) | 2026-09-23 | 39 |
 | [MDForge: Agentic Molecular Dynamics Pipeline Design under Sparse Simulator Feedback](../../papers/arxiv-2606.12916/) | 2026-09-22 | 43 |

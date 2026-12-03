@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2609.01807",
   "title": "SPD: Single Pass Decoding for Generative Reranking",
-  "abstract": "Large language models (LLMs) achieve state-of-the-art generative ranking quality, but the ranking they produce must be decoded, and autoregressive decoding spends one sequential forward pass per emitted token. We observe that the only tokens a ranker must emit are the $N$ ordinal values naming the items in ranked order, and that this narrow, permutation-structured output format admits decoding strategies which are much more efficient than left-to-right generation. We introduce SPD (Single Forward Pass), a format-specialized decoding strategy that decodes all $N$ ordinals in $O(1)$ forward passes. SPD reads an $N \\times K$ item-position score matrix off the LLM's prefill hidden states with a lightweight self-attention head, then decodes the ordinals as the optimal bipartite assignment of that matrix via the Hungarian algorithm, yielding a valid permutation by construction rather than by repair. Through a systematic study of training signals and backbone adaptation, we show that LoRA-based fine-tuning combined with auto-regressive LLM ranking distillation reaches 28 ms end-to-end inference, a speed-up of 64x while maintaining ranking quality on par with the teacher. We provide a complete ablation decomposing the contributions of architecture, training signal, and backbone adaptation. Our framework connects generative ranking to combinatorial optimization, opening a path toward other $O(1)$-decode mechanisms for real-time ranking.",
+  "abstract": "Large language models (LLMs) achieve state-of-the-art generative ranking quality, but the ranking they produce must be decoded, and autoregressive decoding spends one sequential forward pass per emitted token. We observe that the only tokens a ranker must emit are the $N$ ordinal values, corresponding to the number of positions available to rank, naming the items in ranked order, and that this narrow, permutation-structured output format admits decoding strategies which are much more efficient than left-to-right generation. We introduce SPD (Single Pass Decoding), a format-specialized decoding strategy that decodes all $N$ ordinals in $O(1)$ forward passes. SPD reads an $N \\times K$ item-position score matrix off the LLM's prefill hidden states with a lightweight self-attention head, then decodes the ordinals as the optimal bipartite assignment of that matrix via the Hungarian algorithm, yielding a valid permutation by construction rather than by repair, without enumerating candidate prefixes or re-querying the LLM. Through a systematic study of training signals and backbone adaptation, we show that LoRA-based fine-tuning combined with autoregressive LLM ranking distillation reaches 28 ms end-to-end inference, $3.1\\times$ faster than a same-size autoregressive teacher without reasoning ($64\\times$ faster than the teacher with reasoning) while maintaining ranking quality on par. On four public benchmarks, a 0.6B SPD student stays within 4% of its 32B teacher's AUC at $44$-$88\\times$ lower latency. An autoregressive student trained on the same teacher reaches similar quality but is $14$-$41\\times$ slower, so distillation supplies the quality and single-pass decoding supplies the speed. We provide a complete ablation decomposing the contributions of architecture, training signal, and backbone adaptation, and compare against five efficient rerankers.",
   "url": "https://arxiv.org/abs/2609.01807",
   "pdf_url": "https://arxiv.org/pdf/2609.01807",
   "published": "2026-09-07",
-  "updated": "2026-09-07",
+  "updated": "2026-12-02",
   "authors": [
     "Emil Laftchiev",
     "Prachi Agrawal",
@@ -21,9 +21,9 @@
   "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
-    "cs.LG",
     "cs.AI",
-    "cs.IR"
+    "cs.IR",
+    "cs.LG"
   ],
   "doi": "",
   "venue": "",
@@ -45,18 +45,18 @@
   "keyword_evidence": [
     "distillation"
   ],
-  "score": 38,
+  "score": 39,
   "score_components": {
     "relevance": 12,
     "novelty": 6,
-    "rigor": 7,
-    "practical_impact": 8,
+    "rigor": 9,
+    "practical_impact": 7,
     "reproducibility": 2,
     "credibility": 3
   },
   "score_evidence": [
     "taxonomy keywords: distillation",
-    "quantitative claim detected",
+    "no quantitative claim in metadata",
     "no code link detected in metadata"
   ],
   "summary_en": "Large language models (LLMs) achieve state-of-the-art generative ranking quality, but the ranking they produce must be decoded, and autoregressive decoding spends one sequential forward pass per emitted token.",
@@ -65,7 +65,7 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-09-07T04:42:59+00:00",
-  "last_seen": "2026-12-02T04:43:53+00:00",
+  "last_seen": "2026-12-03T04:43:41+00:00",
   "featured_weeks": [],
   "source_records": [
     {

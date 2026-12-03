@@ -5,10 +5,12 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **131** 篇。
+累计收录 **133** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](../../papers/arxiv-2612.01783/) | 2026-12-02 | 44 |
+| [AdaFloor: Adaptive Floor Planning and Rank-Time Reuse for Long-Tail MoE RL Rollouts](../../papers/arxiv-2611.06984/) | 2026-12-02 | 38 |
 | [Cost-Aware cHBM-Array Accelerator for LLM Decoding](../../papers/arxiv-2611.40808/) | 2026-12-01 | 47 |
 | [VeSGA: Microsecond, Microjoule Hyperdimensional Graph Classification through Algorithm-Hardware Co-Design](../../papers/arxiv-2611.38453/) | 2026-12-01 | 43 |
 | [VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](../../papers/arxiv-2611.38811/) | 2026-12-01 | 41 |
@@ -110,7 +112,7 @@ description: "Hardware-aware & Edge Inference"
 | [Proton Irradiation Characterization of an Open-Source ML Accelerator on a Zynq UltraScale+ MPSoC](../../papers/arxiv-2609.05249/) | 2026-09-07 | 42 |
 | [KernelGenBench: Can LLMs and Agents Write Efficient Kernels Across Operator Sources and Hardware Platforms?](../../papers/arxiv-2607.27231/) | 2026-09-07 | 41 |
 | [Hardware-conscious Software Training for Deep Neural Network Inference Accelerator Chips to Recover Accuracy Degradation due to Hardware Variabilities](../../papers/arxiv-2609.04259/) | 2026-09-07 | 39 |
-| [H3DNAS: Hardware-Aware ONNX-Native 3D Point Cloud Model Compression](../../papers/arxiv-2609.02684/) | 2026-09-03 | 46 |
+| [SWAN: Source-Code-Free, Hardware-Aware Width Search on ONNX Networks](../../papers/arxiv-2609.02684/) | 2026-09-03 | 47 |
 | [AI-Assisted Design of a Post-Quantum Cryptographic Accelerator: A Deployed-Silicon Case Study](../../papers/arxiv-2609.04058/) | 2026-09-03 | 43 |
 | [Channel-Adaptive Edge AI: Maximizing Inference Throughput by Adapting Computational Complexity to Channel States](../../papers/arxiv-2603.03146/) | 2026-09-02 | 38 |
 | [Hardware-Software Co-Design for Event-Driven SNN Deployment on Low-Cost Neuromorphic FPGAs](../../papers/arxiv-2604.22179/) | 2026-08-31 | 43 |

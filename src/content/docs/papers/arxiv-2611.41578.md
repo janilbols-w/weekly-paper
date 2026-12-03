@@ -39,7 +39,7 @@ Next Point-of-Interest (POI) recommendation is a fundamental task in location-ba
 ## 元数据
 
 - 作者：Yuxi Huang, Silin Zhou, Wenwen Zhao, Shen Gao, Shuo Shang
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

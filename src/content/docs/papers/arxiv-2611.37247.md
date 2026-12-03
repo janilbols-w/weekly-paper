@@ -39,7 +39,7 @@ Mixture-of-Transformers (MoT) robot policies typically maintain dense expert con
 ## 元数据
 
 - 作者：Songyao Jin, Kun Zhou, Xinyue Wang, Lukun He, Jinglin Cao, Lingjun Mao, Wenpeng Xu, Fan Feng, Biwei Huang
-- 发布：2026-11-30；更新：2026-11-30
+- 发布：2026-11-30；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

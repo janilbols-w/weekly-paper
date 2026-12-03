@@ -5,10 +5,11 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **166** 篇。
+累计收录 **167** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Broadcast, Don't Replicate: Eliminating Weight HBM in Datacenter LLM Serving](../../papers/arxiv-2611.17097/) | 2026-12-02 | 45 |
 | [AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays](../../papers/arxiv-2611.41045/) | 2026-12-01 | 47 |
 | [IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving](../../papers/arxiv-2611.41127/) | 2026-12-01 | 45 |
 | [Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference](../../papers/arxiv-2605.26099/) | 2026-12-01 | 43 |

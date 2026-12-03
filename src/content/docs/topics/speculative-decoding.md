@@ -5,10 +5,13 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **167** 篇。
+累计收录 **170** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference](../../papers/arxiv-2611.38629/) | 2026-12-02 | 53 |
+| [Prompt-Based Speculative Decoding for Grammatical Error Correction](../../papers/arxiv-2612.01605/) | 2026-12-02 | 52 |
+| [RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](../../papers/arxiv-2612.01990/) | 2026-12-02 | 42 |
 | [Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding](../../papers/arxiv-2611.39994/) | 2026-12-01 | 57 |
 | [AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding](../../papers/arxiv-2611.38572/) | 2026-12-01 | 42 |
 | [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](../../papers/arxiv-2611.36634/) | 2026-11-30 | 41 |

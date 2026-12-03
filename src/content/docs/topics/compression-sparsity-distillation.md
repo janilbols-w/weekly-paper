@@ -5,10 +5,25 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **883** 篇。
+累计收录 **898** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation](../../papers/arxiv-2612.01823/) | 2026-12-02 | 50 |
+| [Xing-Audio4.0-ASR Technical Report](../../papers/arxiv-2612.01575/) | 2026-12-02 | 45 |
+| [TriSpark: A Sparse Ternary Spiking Transformer with Event-Driven Acceleration on Edge FPGAs](../../papers/arxiv-2612.01314/) | 2026-12-02 | 45 |
+| [TranscribePsy-250M: Pareto-Optimal Multilingual Speech Recognition for On-Device Use](../../papers/arxiv-2612.01891/) | 2026-12-02 | 45 |
+| [Laying Off Experts: Domain-Conditioned Pruning of Mixture-of-Experts Models](../../papers/arxiv-2612.01722/) | 2026-12-02 | 43 |
+| [FireFly-S: Exploiting Dual-Side Sparsity for Spiking Neural Networks Acceleration with Reconfigurable Spatial Architecture](../../papers/arxiv-2408.15578/) | 2026-12-02 | 43 |
+| [AlignKV: Exact Evidence Recovery via Future-Use Distillation and Block-Aligned KV Selection](../../papers/arxiv-2612.01782/) | 2026-12-02 | 43 |
+| [AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay](../../papers/arxiv-2612.00078/) | 2026-12-02 | 43 |
+| [Zero-Data On-Policy Self-Evolution of Large Language Models](../../papers/arxiv-2612.00577/) | 2026-12-02 | 42 |
+| [Causality-Adjusted Data Augmentation for Domain Continual Medical Image Segmentation](../../papers/arxiv-2612.01293/) | 2026-12-02 | 41 |
+| [CuraView: A Multi-Agent Framework for Medical Hallucination Detection with GraphRAG-Enhanced Knowledge Verification](../../papers/arxiv-2605.03476/) | 2026-12-02 | 40 |
+| [When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities](../../papers/arxiv-2612.00012/) | 2026-12-02 | 39 |
+| [Time-Reversal On-Policy Distillation for Video LLMs](../../papers/arxiv-2612.01875/) | 2026-12-02 | 39 |
+| [STORK: STeps Or Reduced-precision Kernels?](../../papers/arxiv-2612.02199/) | 2026-12-02 | 38 |
+| [Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs](../../papers/arxiv-2612.00074/) | 2026-12-02 | 38 |
 | [Learning from the Self-future: On-policy Self-distillation for dLLMs](../../papers/arxiv-2606.18195/) | 2026-12-01 | 50 |
 | [Vision-OPD: Learning to See Fine Details for Multimodal LLMs via On-Policy Self-Distillation](../../papers/arxiv-2605.18740/) | 2026-12-01 | 46 |
 | [FireFly-T: High-Throughput Sparsity Exploitation for Spiking Transformer Acceleration with Dual-Engine Overlay Architecture](../../papers/arxiv-2505.12771/) | 2026-12-01 | 46 |
@@ -659,8 +674,8 @@ description: "Compression, Sparsity & Distillation"
 | [ConsensusBench: Benchmark of Consensus Nodes for LLM Reasoning via Outcome Reward Densifying](../../papers/arxiv-2609.04648/) | 2026-09-07 | 42 |
 | [Quantum-Assisted Memory-Efficient Training for Parameter-Intensive Wi-Fi-Based Human Activity Recognition](../../papers/arxiv-2609.04271/) | 2026-09-07 | 41 |
 | [Stable-MM-R1: Anchoring Multimodal Reasoning Dynamics via Entropy-Guided Stratification](../../papers/arxiv-2609.07148/) | 2026-09-07 | 39 |
+| [SPD: Single Pass Decoding for Generative Reranking](../../papers/arxiv-2609.01807/) | 2026-09-07 | 39 |
 | [Deep Microcompression: Structured Pruning and Bit-packed Quantization for Microcontrollers](../../papers/arxiv-2609.05081/) | 2026-09-07 | 39 |
-| [SPD: Single Pass Decoding for Generative Reranking](../../papers/arxiv-2609.01807/) | 2026-09-07 | 38 |
 | [Hidden in Plain Sight: The Overlooked Significance of Canonical Elements for Extreme LLM Sparsity](../../papers/arxiv-2609.06557/) | 2026-09-06 | 44 |
 | [Rethinking the Evaluation of Efficiency Methods for Multi-Agent Systems](../../papers/arxiv-2609.05933/) | 2026-09-05 | 41 |
 | [Poseidon: DAG-Guided Parallelism Search for LLM Pre-Training on Heterogeneous Clusters](../../papers/arxiv-2609.06086/) | 2026-09-05 | 39 |

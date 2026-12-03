@@ -5,10 +5,11 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **180** 篇。
+累计收录 **181** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Emotion-Disentangled Memory Management Framework for LLM Agents](../../papers/arxiv-2612.01725/) | 2026-12-02 | 49 |
 | [Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning](../../papers/arxiv-2507.03305/) | 2026-12-01 | 50 |
 | [The Model Parking Tax: Configuration-Induced Idle Power in GPU LLM Inference Serving](../../papers/arxiv-2605.23918/) | 2026-12-01 | 46 |
 | [Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management](../../papers/arxiv-2611.38943/) | 2026-12-01 | 46 |

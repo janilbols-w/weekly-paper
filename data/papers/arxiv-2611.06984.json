@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2611.06984",
+  "title": "AdaFloor: Adaptive Floor Planning and Rank-Time Reuse for Long-Tail MoE RL Rollouts",
+  "abstract": "Reinforcement learning post-training improves the capabilities of large language models, but generating training responses (rollouts) is a major computational bottleneck. In synchronous rollouts for mixture-of-experts models, a few long responses can keep an entire expert-parallel group occupied. Because experts are distributed across accelerators, devices that finish their local rollouts must continue serving expert requests from devices that are still generating. In our measurements, this interval accounts for approximately one-third of total allocated accelerator time during rollouts. We present AdaFloor, a system that shortens these intervals and releases accelerators early during synchronous rollouts. AdaFloor combines an offline planner with a graph-enabled runtime executor. The planner uses historical rollout lengths to form batches and set output-length limits. It coordinates prompt placement so enough accelerators finish early to leave the group together, while selecting group sizes that fit device memory. The executor monitors completion, releases finished accelerators for other tasks while preserving expert availability and communication correctness, and returns them to the group before policy updates. Compared with the verl baseline, AdaFloor improves rank-time resource efficiency by approximately 65.40% and rollout throughput by 52.74%, with little observed variation in rollout reward. By making reinforcement learning post-training more efficient, AdaFloor supports faster development and improvement of large language models and artificial intelligence agents.",
+  "url": "https://arxiv.org/abs/2611.06984",
+  "pdf_url": "https://arxiv.org/pdf/2611.06984",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "authors": [
+    "Jia Wei",
+    "Ziyi Qiu",
+    "Yi Xu",
+    "Xuehai Qian"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "hardware-edge",
+    "leaf": "Hardware-aware & Edge Inference",
+    "leaf_zh": "硬件感知与边缘推理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "accelerator"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: accelerator",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Reinforcement learning post-training improves the capabilities of large language models, but generating training responses (rollouts) is a major computational bottleneck.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-03T04:43:41+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.06984",
+      "url": "https://arxiv.org/abs/2611.06984"
+    }
+  ]
+}

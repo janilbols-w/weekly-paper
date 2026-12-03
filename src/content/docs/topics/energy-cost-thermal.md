@@ -5,10 +5,12 @@ description: "Energy, Cost & Thermal Efficiency"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 能耗、成本与散热**
 
-累计收录 **73** 篇。
+累计收录 **75** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees](../../papers/arxiv-2612.02027/) | 2026-12-02 | 49 |
+| [LASSI-EE: LLM-Based Automated Refactoring of Parallel Scientific Codes for Energy Efficiency](../../papers/arxiv-2505.02184/) | 2026-12-02 | 42 |
 | [An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting](../../papers/arxiv-2611.41213/) | 2026-12-01 | 40 |
 | [FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference](../../papers/arxiv-2611.27701/) | 2026-11-23 | 56 |
 | [Acceleration of Sparse and Irregular Workloads through Energy-Efficient Stream Extensions](../../papers/arxiv-2611.26939/) | 2026-11-23 | 42 |

@@ -39,7 +39,7 @@ Looped Transformers improve parameter efficiency by repeatedly applying the same
 ## 元数据
 
 - 作者：Zixuan Liu, Nan Xue, Rui Bao, Yuhang Xu, Xiaofeng Cao, Jiangchao Yao, Zhiyong Chen
-- 发布：2026-10-15；更新：2026-10-16
+- 发布：2026-10-15；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

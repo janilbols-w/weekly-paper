@@ -5,10 +5,15 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **497** 篇。
+累计收录 **502** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Quantization Everywhere with Rotated Fourier Surrogate](../../papers/arxiv-2612.00568/) | 2026-12-02 | 45 |
+| [NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes](../../papers/arxiv-2612.01198/) | 2026-12-02 | 45 |
+| [MixQuant: Adaptive Mixed-Precision Quantization for Large Language Models](../../papers/arxiv-2607.23047/) | 2026-12-02 | 45 |
+| [Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning](../../papers/arxiv-2612.02058/) | 2026-12-02 | 39 |
+| [Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization](../../papers/arxiv-2612.01389/) | 2026-12-02 | 39 |
 | [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](../../papers/arxiv-2611.39201/) | 2026-12-01 | 51 |
 | [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](../../papers/arxiv-2611.39144/) | 2026-12-01 | 50 |
 | [QuantiBias: Benchmarking Quantization-Induced Bias in LLMs](../../papers/arxiv-2607.21063/) | 2026-12-01 | 44 |
