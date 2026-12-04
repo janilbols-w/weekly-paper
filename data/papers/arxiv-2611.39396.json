@@ -4,7 +4,7 @@
   "abstract": "Pipeline-parallel inference distributes the layers of a neural network over co-located edge devices, and every split point transmits the complete or compressed intermediate activation. In this paper, we introduce a framework for pipeline-distributed inference of Mixer models that transmits one short integer code per token. Motivated by table-lookup inference, the proposed \\method{} places every split point between the token-mixing and the channel-mixing sublayers of a Mixer layer. The sending device computes the token mixing and encodes every row of its output with a learned linear projection and fixed per-dimension thresholds. For short codes, the receiving device reads the channel-mixing output of every row from a table indexed by its code, which also absorbs the computations of a nonlinear decoder. For longer codes, for which the table would not fit in the memory of the receiving device, it decodes every row and computes the channel-mixing sublayer as an ordinary layer. In our experiments with MLP-Mixer-B/16 on image classification tasks and with Tiny Time Mixers on time-series forecasting tasks, we show that \\method{} provides a trade-off between compression and accuracy. With two devices, codes of $48$ bits per token, which transmit $512\\times$ fewer bits than FP32 activations for MLP-Mixer-B/16, reduce the accuracy by at most $1.55\\%$ and increase the forecasting error by at most $2.1\\%$, and stronger compression leads to gradually larger losses.",
   "url": "https://arxiv.org/abs/2611.39396",
   "pdf_url": "https://arxiv.org/pdf/2611.39396",
-  "published": "2026-12-01",
+  "published": "2026-11-29",
   "updated": "2026-12-01",
   "authors": [
     "Alexandros Iosifidis"
@@ -17,7 +17,7 @@
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "9 pages, 2 figures, 7 tables",
   "code_url": "",
   "primary_category": {
     "domain_id": "efficient-inference",
@@ -54,9 +54,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2611.39396v1",
+      "url": "http://arxiv.org/abs/2611.39396v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2611.39396",

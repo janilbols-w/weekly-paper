@@ -39,7 +39,7 @@ Key--value (KV) cache compression reduces the memory cost of long-context large 
 ## 元数据
 
 - 作者：Saim Rehman, Muhammad Shafique
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

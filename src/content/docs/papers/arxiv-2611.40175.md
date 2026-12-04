@@ -38,8 +38,8 @@ Non-linear functions constitute a significant computational cost in modern Trans
 
 ## 元数据
 
-- 作者：Patrick Nepveu-Nelson, Fabiola Jim\'enez-Chac\'on, Roger Morales-Monge, Luis G. Le\'on-Vega, Jorge Castro-God\'inez
-- 发布：2026-12-01；更新：2026-12-01
+- 作者：Patrick Nepveu-Nelson, Fabiola Jiménez-Chacón, Roger Morales-Monge, Luis G. León-Vega, Jorge Castro-Godínez
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

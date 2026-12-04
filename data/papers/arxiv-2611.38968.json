@@ -4,7 +4,7 @@
   "abstract": "Hybrid language models that interleave linear-attention layers with softmax attention keep two inference memories: a KV cache that grows with the context and a fixed-size recurrent state. Post-training quantization has studied each in isolation, but a serving engine must split one budget between them. We present the first joint study of post-training, calibration-free quantization of both memories in Gated DeltaNet hybrids (Qwen3.5, 0.8B to 9B), with a Mamba-2 hybrid (Falcon-H1) as control. The asymmetry is large: 4-bit KV costs at most 0.03 nats, whereas a 4-bit state costs about one nat; in the Mamba-2 hybrid the same 4-bit state costs nothing, pointing to the delta rule. The two errors are only weakly super-additive, so the memories can be allocated almost independently. A noise-matched control shows that round-to-nearest is idempotent, which keeps state error far below a worst-case bound, while per-layer sensitivity is concentrated in the first layer rather than following the decay half-life. The limiting memory is task dependent: retrieval is bounded by the KV cache and reasoning by the state, where an 8-bit state lowers GSM8K accuracy from 0.600 to 0.345 unless error feedback is used. On Qwen3.5-4B, 4-bit KV with a 6-bit state and error feedback uses 32% of the bf16 cache for 0.04 nats and GSM8K 0.555, and 4-bit KV with an 8-bit state and error feedback is lossless at 40%.",
   "url": "https://arxiv.org/abs/2611.38968",
   "pdf_url": "https://arxiv.org/pdf/2611.38968",
-  "published": "2026-12-01",
+  "published": "2026-11-28",
   "updated": "2026-12-01",
   "authors": [
     "Minseok Shin"
@@ -18,8 +18,8 @@
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
-  "code_url": "",
+  "comment": "18 pages, 14 figures. Code: https://github.com/skytinstone/hybridquant",
+  "code_url": "https://github.com/skytinstone/hybridquant",
   "primary_category": {
     "domain_id": "efficient-inference",
     "domain": "LLM Efficient Inference",
@@ -38,19 +38,19 @@
     "kv cache",
     "kv-cache"
   ],
-  "score": 43,
+  "score": 48,
   "score_components": {
     "relevance": 18,
     "novelty": 6,
     "rigor": 5,
     "practical_impact": 9,
-    "reproducibility": 2,
+    "reproducibility": 7,
     "credibility": 3
   },
   "score_evidence": [
     "taxonomy keywords: kv cache, kv-cache",
     "no quantitative claim in metadata",
-    "no code link detected in metadata"
+    "code/artifact link detected"
   ],
   "summary_en": "Hybrid language models that interleave linear-attention layers with softmax attention keep two inference memories: a KV cache that grows with the context and a fixed-size recurrent state.",
   "summary_zh": "",
@@ -58,9 +58,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2611.38968v1",
+      "url": "http://arxiv.org/abs/2611.38968v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2611.38968",

@@ -39,7 +39,7 @@ Recent advances in video diffusion models (VDMs) have enabled high-fidelity vide
 ## 元数据
 
 - 作者：Youjun Zhao, Alex Warren, Gary K. L. Tam, Rynson W. H. Lau
-- 发布：2026-08-10；更新：2026-08-10
+- 发布：2026-08-10；更新：2026-12-03
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

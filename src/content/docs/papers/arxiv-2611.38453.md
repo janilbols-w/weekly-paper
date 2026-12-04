@@ -39,7 +39,7 @@ Deploying graph classification at the edge requires pairing high predictive accu
 ## 元数据
 
 - 作者：Ahmad Tahmasivand, Hamed Poursiami, Guojing Cong, Catherine Schuman, Gina Adam, Thomas Potok, Khaled N. Khasawneh, Maryam Parsa
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-28；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.05204",
+  "title": "GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs",
+  "abstract": "Training graph neural networks (GNNs) on web-scale graphs remains challenging due to both the computational demands of message passing and the structural heterogeneity of large graphs. Existing scalable approaches primarily address computational constraints through neighborhood sampling, propagation precomputation, graph partitioning, or distributed training, while typically optimizing a single model uniformly across structurally diverse regions. To address this limitation, we propose GraphDDR, a modular Divide-Distill-Route framework that integrates structure-aware partitioning, knowledge distillation, and sparse routing for scalable graph learning. In the Divide stage, GraphDDR introduces Structure-Regime Partitioning (SRP), which groups regions with similar connectivity patterns into balanced, locality-preserving partitions for parallel GNN teacher training. In the Distill stage, teachers within each structural regime are consolidated into a student expert through Upper Confidence Bound (UCB)-guided multi-teacher distillation, which adaptively selects informative supervision at low computational cost. Finally, the Route stage uses a lightweight sparse router to select relevant experts based on node features and connectivity information from a compact inter-partition graph, capturing cross-partition context without full-graph message passing. This decoupled design supports evolving real-world graphs by incorporating new experts while updating only the router and task head. Experiments on large-scale node classification and link prediction benchmarks demonstrate that GraphDDR achieves competitive or superior performance while reducing computational cost and memory consumption.",
+  "url": "http://arxiv.org/abs/2612.05204v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.05204v1",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "authors": [
+    "Mohit Meena",
+    "Yash Punjabi",
+    "Mahesh Chandran"
+  ],
+  "source": "arXiv",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "23 pages, 5 Figures and 12 Tables",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distributed training"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distributed training",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Training graph neural networks (GNNs) on web-scale graphs remains challenging due to both the computational demands of message passing and the structural heterogeneity of large graphs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-04T04:36:22+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.05204v1",
+      "url": "http://arxiv.org/abs/2612.05204v1"
+    }
+  ]
+}

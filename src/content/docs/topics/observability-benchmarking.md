@@ -5,14 +5,17 @@ description: "Observability & Benchmarking"
 
 三级分类：**AI 基础设施 > 服务平台 > 可观测性与 Benchmark**
 
-累计收录 **43** 篇。
+累计收录 **46** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis](../../papers/arxiv-2611.39203/) | 2026-12-01 | 49 |
+| [A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement](../../papers/arxiv-2612.05702/) | 2026-12-03 | 44 |
+| [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](../../papers/arxiv-2612.06141/) | 2026-12-03 | 43 |
+| [An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs](../../papers/arxiv-2612.03698/) | 2026-12-02 | 39 |
 | [DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City](../../papers/arxiv-2611.39889/) | 2026-12-01 | 41 |
 | [Adaptive Sequence Modeling for Progressive Emergency Medical Service Protocol Prediction Under Streaming Information](../../papers/arxiv-2611.38357/) | 2026-12-01 | 40 |
-| [Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs](../../papers/arxiv-2611.39217/) | 2026-12-01 | 38 |
+| [Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis](../../papers/arxiv-2611.39203/) | 2026-11-29 | 49 |
+| [Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs](../../papers/arxiv-2611.39217/) | 2026-11-29 | 38 |
 | [Geospatial foundation models and deep learning for climate resilience: a review of transfer, uncertainty and decision readiness](../../papers/arxiv-2611.30198/) | 2026-11-24 | 42 |
 | [WATERFALL: Workflow for Adaptive Training with Evolutionary Reward Formulation and Automated Learning Loops](../../papers/arxiv-2611.22854/) | 2026-11-18 | 42 |
 | [A Survey on RLOps for Large Language Models](../../papers/arxiv-2611.23357/) | 2026-11-17 | 40 |

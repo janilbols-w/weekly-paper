@@ -39,7 +39,7 @@ Test-time scaling (TTS) enhances large language model (LLM) reasoning by spendin
 ## 元数据
 
 - 作者：Shengxuan Qiu, Haochen Huang, Tenghao Zhao, Meng Li
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-28；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

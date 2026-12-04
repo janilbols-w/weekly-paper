@@ -3,7 +3,7 @@ title: "Prompt-Based Speculative Decoding for Grammatical Error Correction"
 description: "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding."
 ---
 
-**评分：52/100** · LLM 高效推理 > 模型与算法效率 > 推测解码
+**评分：57/100** · LLM 高效推理 > 模型与算法效率 > 推测解码
 
 [论文原文](https://arxiv.org/abs/2612.01605) · [PDF](https://arxiv.org/pdf/2612.01605)
 
@@ -27,19 +27,19 @@ Speculative decoding accelerates LLM inference by drafting tokens that the targe
 | novelty | 6 |
 | rigor | 11 |
 | practical impact | 14 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: speculative decoding
 - quantitative claim detected
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
-- 作者：Ryszard Staruch, Filip Grali\'nski
-- 发布：2026-12-02；更新：2026-12-02
+- 作者：Ryszard Staruch, Filip Graliński
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/richardxoldman/gec-speculative-decoding](https://github.com/richardxoldman/gec-speculative-decoding)
 - 阅读深度：metadata

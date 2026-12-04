@@ -5,14 +5,15 @@ description: "Compiler & Graph Optimization"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化**
 
-累计收录 **160** 篇。
+累计收录 **161** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [RTLuminate: Illuminating RTL Code Generation with Assertion Feedback](../../papers/arxiv-2611.41490/) | 2026-12-01 | 43 |
+| [RBioBench: an execution-based benchmark for biomedical R code generation](../../papers/arxiv-2612.02482/) | 2026-12-03 | 41 |
 | [CodeSpecBench: Benchmarking LLMs for Executable Behavioral Specification Generation](../../papers/arxiv-2604.12268/) | 2026-12-01 | 43 |
 | [TIDEmark: Joint Token Watermarking for Diffusion Language Models via Multi-Marginal Optimal Transport](../../papers/arxiv-2611.39168/) | 2026-12-01 | 40 |
-| [SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications](../../papers/arxiv-2611.41210/) | 2026-12-01 | 40 |
+| [RTLuminate: Illuminating RTL Code Generation with Assertion Feedback](../../papers/arxiv-2611.41490/) | 2026-11-30 | 43 |
+| [SciChartAlign: Scientific Chart-Message Aligned Dataset and Applications](../../papers/arxiv-2611.41210/) | 2026-11-30 | 40 |
 | [Dataset-Level Metrics Mask Non-Determinism: A Fine-Grained Non-Determinism Evaluation in Diffusion Language Models](../../papers/arxiv-2604.13413/) | 2026-11-30 | 39 |
 | [Fast and Scalable Abstract Interpretation for Deep Neural Networks](../../papers/arxiv-2611.33259/) | 2026-11-26 | 52 |
 | [ML-Tool-Bench: Tool-Augmented Planning for ML Tasks](../../papers/arxiv-2512.00672/) | 2026-11-26 | 42 |

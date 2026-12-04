@@ -39,7 +39,7 @@ KV cache compression reduces the memory footprint and memory-access overhead of 
 ## 元数据
 
 - 作者：Shanchen Pang, Junyi Li, Chenhao Zhang, Xiaojian Liao, Meng Han
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

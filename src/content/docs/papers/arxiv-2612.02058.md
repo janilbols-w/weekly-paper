@@ -38,8 +38,8 @@ Reinforcement learning for large language models draws its rollouts from an infe
 
 ## 元数据
 
-- 作者：Runguo Li (University of Illinois Urbana-Champaign), Dezhen Lu (University of T\"ubingen), Lingxiang Gao (Swan College, Central South University of Forestry, Technology)
-- 发布：2026-12-02；更新：2026-12-02
+- 作者：Runguo Li, Dezhen Lu, Lingxiang Gao
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -39,7 +39,7 @@ Looped Transformers scale computational depth at a fixed parameter count, yet th
 ## 元数据
 
 - 作者：Dehong Zheng, Tong Zhu, Yunkai Chai, Xiaoyang Chen, Zefeng He, Zhe Xu, Xuyang Hu, Xinyu Zhang, Zongliang Wu, Zhongzhi Zhang, Yafu Li, Yu Cheng
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

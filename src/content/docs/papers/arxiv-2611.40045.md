@@ -39,7 +39,7 @@ Sequential recommendation models, spanning self-attention based Transformer arch
 ## 元数据
 
 - 作者：Akash Pandey, Addrish Roy, Kanisha Shah, Akshat Shreemali, Dwipam Katariya, Swapnil Shinde, Amanda Ding, Kalanand Mishra, Pranab Mohanty
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -4,7 +4,7 @@
   "abstract": "Growing demand for LLM inference increases GPU energy consumption and serving costs. The most energy-efficient GPU frequency varies with the serving load, and a frequency change can take effect after the workload has shifted again. We present Adaptshift, an iteration-level GPU frequency controller that selects energy-efficient operating points under latency service-level objectives (SLOs) and accounts for the time needed to reach them. The Iteration Latency Predictor composes reusable kernel performance models to predict latency across frequencies. The Dual-objective Frequency Selector uses these predictions and GPU power models to choose the lowest-energy frequency within the iteration's latency budget. The Adjustment Decision Maker combines the expected workload duration with a measured distribution of downshift effective times to estimate whether a downshift will take effect early enough to save energy. We implement Adaptshift in SGLang and evaluate it on three GPU types using two production traces, covering dense models, mixture-of-experts models, colocated serving, and prefill--decode disaggregation. Adaptshift saves up to 40.2% GPU energy and achieves up to 1.67$\\times$ output tokens per joule (TPJ) relative to NVIDIA's default frequency management. Compared with throttLL'eM and GreenLLM, it achieves up to 1.41$\\times$ TPJ while reducing time-to-first-token (TTFT) and time-per-output-token (TPOT) SLO violation rates by up to 2.67$\\times$ and 22.5$\\times$, respectively.",
   "url": "https://arxiv.org/abs/2611.41045",
   "pdf_url": "https://arxiv.org/pdf/2611.41045",
-  "published": "2026-12-01",
+  "published": "2026-11-30",
   "updated": "2026-12-01",
   "authors": [
     "Yunfan Cui",
@@ -65,9 +65,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2611.41045v1",
+      "url": "http://arxiv.org/abs/2611.41045v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2611.41045",

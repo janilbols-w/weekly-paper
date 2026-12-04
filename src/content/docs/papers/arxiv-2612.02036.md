@@ -38,8 +38,8 @@ Long-context reasoning and agentic workloads have made the key-value (KV) cache 
 
 ## 元数据
 
-- 作者：Lijie Yang, Tri Dao, Ravi Netravali, Rajarshi Saha, Muhammed Fatih Bal{\i}n
-- 发布：2026-12-02；更新：2026-12-02
+- 作者：Lijie Yang, Tri Dao, Ravi Netravali, Rajarshi Saha, Muhammed Fatih Balın
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

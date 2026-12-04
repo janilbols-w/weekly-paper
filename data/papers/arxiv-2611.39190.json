@@ -4,7 +4,7 @@
   "abstract": "As large language models (LLMs) scale, post-training weight quantization (PTQ) has become a standard tool for deploying them on commodity hardware with little loss in quality. However, existing quantization solvers such as GPTQ calibrate each weight matrix against a corrupted signal: the calibration input observed at any deep layer is the output of the cumulative quantized chain, not a clean full-precision reference. We propose CMPQ (Compensatory Quantization), which reframes the corruption as evidence about which input directions have become unreliable and tells the solver to stop spending its compensation budget on them. CMPQ measures the divergence between the quantized and full-precision input and uses it to reshape the curvature that GPTQ already relies on, redirecting compensation onto weights attached to clean input subspaces and cutting the propagation path of upstream noise. On the Qwen3 family at three sizes (4B / 8B / 14B), CMPQ improves over GPTQ and is competitive with GPTAQ at 3-bit; at 2-bit, where GPTQ and AWQ collapse to near-random accuracy, it outperforms all baselines.",
   "url": "https://arxiv.org/abs/2611.39190",
   "pdf_url": "https://arxiv.org/pdf/2611.39190",
-  "published": "2026-12-01",
+  "published": "2026-11-29",
   "updated": "2026-12-01",
   "authors": [
     "Deng Pan",
@@ -18,13 +18,13 @@
   "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
-    "cs.LG",
-    "cs.AI"
+    "cs.AI",
+    "cs.LG"
   ],
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "Published as a Conference Paper at Neurips 2026",
   "code_url": "",
   "primary_category": {
     "domain_id": "efficient-inference",
@@ -62,9 +62,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2611.39190v1",
+      "url": "http://arxiv.org/abs/2611.39190v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2611.39190",

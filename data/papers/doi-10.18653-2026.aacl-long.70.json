@@ -1,10 +1,10 @@
 {
-  "id": "arxiv:2612.01389",
+  "id": "doi:10.18653/2026.aacl-long.70",
   "title": "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization",
   "abstract": "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks. Existing methods typically rely on random sign flips before the Hadamard transform, which do not use information from the target data distribution. We propose Greedy Hadamard Alignment (GHA), a simple training-free method to build a signed-permutation preconditioner from calibration data. GHA uses a pooled representative activation, a greedy search over flat targets, and an efficient alignment step that is analytically optimal once the target is fixed. We also study when one shared GHA preconditioner can transfer across LLM activations. GHA works best when activations are directionally aligned and stable across calibration sources. Overall, GHA improves post-quantization model quality over randomized Hadamard baselines, with the strongest gains in KV-cache quantization, more moderate gains for hidden states, and little compute overhead during inference.",
   "url": "https://arxiv.org/abs/2612.01389",
   "pdf_url": "https://arxiv.org/pdf/2612.01389",
-  "published": "2026-12-02",
+  "published": "2026-12-01",
   "updated": "2026-12-02",
   "authors": [
     "Yun Ye",
@@ -18,14 +18,14 @@
   "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
-    "cs.LG",
-    "cs.AI"
+    "cs.AI",
+    "cs.LG"
   ],
-  "doi": "",
+  "doi": "10.18653/2026.aacl-long.70",
   "venue": "",
-  "journal_ref": "",
-  "comment": "",
-  "code_url": "",
+  "journal_ref": "Proceedings of AACL-IJCNLP 2026 (Volume 1: Long Papers), pp. 1526-1540",
+  "comment": "AACL 2026 oral presentation. New in Table 1: independent prefill yields higher pre-RoPE accuracy than sequential prefill on RULER-4096. Code: https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization",
+  "code_url": "https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization",
   "primary_category": {
     "domain_id": "efficient-inference",
     "domain": "LLM Efficient Inference",
@@ -41,29 +41,34 @@
   "keyword_evidence": [
     "quantization"
   ],
-  "score": 39,
+  "score": 47,
   "score_components": {
     "relevance": 16,
     "novelty": 6,
     "rigor": 7,
     "practical_impact": 5,
-    "reproducibility": 2,
-    "credibility": 3
+    "reproducibility": 7,
+    "credibility": 6
   },
   "score_evidence": [
     "taxonomy keywords: quantization",
     "no quantitative claim in metadata",
-    "no code link detected in metadata"
+    "code/artifact link detected"
   ],
   "summary_en": "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
-  "first_seen": "2026-12-03T04:43:41+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "first_seen": "2026-12-04T04:36:22+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.01389v1",
+      "url": "http://arxiv.org/abs/2612.01389v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.01389",

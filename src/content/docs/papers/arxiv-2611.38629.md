@@ -5,7 +5,7 @@ description: "LLM-powered agents execute tasks through interdependent LLM calls 
 
 **评分：53/100** · LLM 高效推理 > 模型与算法效率 > 推测解码
 
-[论文原文](https://arxiv.org/abs/2611.38629) · [PDF](https://arxiv.org/pdf/2611.38629)
+[论文原文](http://arxiv.org/abs/2611.38629v2) · [PDF](https://arxiv.org/pdf/2611.38629v2)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ LLM-powered agents execute tasks through interdependent LLM calls interleaved wi
 ## 元数据
 
 - 作者：Zijian Wen, Liangkun Chen, Jiamin Cao, Ennan Zhai, Songjun Huang, Xu Chen, Xiaoxi Zhang
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-11-28；更新：2026-12-03
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Wenz0101/JS2](https://github.com/Wenz0101/JS2)
 - 阅读深度：metadata

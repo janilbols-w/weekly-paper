@@ -3,7 +3,7 @@ title: "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the 
 description: "Large Language Model (LLM) agents run long sessions that all begin with the same system prompt, which holds the agent's instructions and the documentation of its tools."
 ---
 
-**评分：42/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
+**评分：47/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
 
 [论文原文](https://arxiv.org/abs/2612.00909) · [PDF](https://arxiv.org/pdf/2612.00909)
 
@@ -27,19 +27,19 @@ Large Language Model (LLM) agents run long sessions that all begin with the same
 | novelty | 5 |
 | rigor | 5 |
 | practical impact | 9 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: kv-cache, prefix caching
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Hriday Ampavatina, Magdalini Eirinaki
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/hriday1231/agent-kv-eviction](https://github.com/hriday1231/agent-kv-eviction)
 - 阅读深度：metadata

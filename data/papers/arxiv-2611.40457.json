@@ -4,7 +4,7 @@
   "abstract": "High-bandwidth flash (HBF) offers read bandwidth comparable to that of high-bandwidth memory at a much higher capacity, enough to hold the weights and the key-value (KV) cache of large language models (LLMs). However, flash wears out after a limited number of program/erase cycles, and HBF is integrated into the package and cannot be replaced, so wear leveling is essential for HBF-based LLM serving systems. Yet no existing HBF design provides it, and the device fails far earlier than its erase budget allows, because per-request KV eviction amplifies writes, block selection ignores erase counts, and the blocks that hold weights are never erased. To address these challenges, we propose TAMER, the first runtime-level wear-leveling framework for HBF without hardware flash translation layer, which requires no hardware modification, removes almost all write amplification with session packing and garbage collection, and evens out wear with wear-aware block selection. Moreover, TAMER introduces periodic weight-KV rotation to migrate static weights onto heavily worn blocks, allowing all blocks to evenly share the erase budget. Evaluations across four LLMs and four production traces show that TAMER reduces write amplification to at most 1.01 and extends HBF lifetime by 8.5$\\times$ to 123.1$\\times$ with negligible overhead, demonstrating the strong potential of durable HBF-based next-generation AI infrastructure.",
   "url": "https://arxiv.org/abs/2611.40457",
   "pdf_url": "https://arxiv.org/pdf/2611.40457",
-  "published": "2026-12-01",
+  "published": "2026-11-30",
   "updated": "2026-12-01",
   "authors": [
     "Yi Sun",
@@ -24,7 +24,7 @@
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "7 pages, 12 figures, 3 tables",
   "code_url": "",
   "primary_category": {
     "domain_id": "ai-infrastructure",
@@ -61,9 +61,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2611.40457v1",
+      "url": "http://arxiv.org/abs/2611.40457v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2611.40457",

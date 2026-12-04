@@ -3,7 +3,7 @@ title: "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distill
 description: "On-policy self-distillation (OPSD) post-trains a model with token-level supervision from the model itself."
 ---
 
-**评分：41/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
+**评分：46/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
 
 [论文原文](https://arxiv.org/abs/2611.40814) · [PDF](https://arxiv.org/pdf/2611.40814)
 
@@ -27,19 +27,19 @@ On-policy self-distillation (OPSD) post-trains a model with token-level supervis
 | novelty | 6 |
 | rigor | 7 |
 | practical impact | 7 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: distillation
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Jiwook Kim, Jinwoo Lee, Byunghyun Jeon, Hyunjung Shim
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/kaist-cvml/MLLM_as_an_Annotator](https://github.com/kaist-cvml/MLLM_as_an_Annotator)
 - 阅读深度：metadata

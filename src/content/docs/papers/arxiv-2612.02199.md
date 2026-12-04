@@ -3,7 +3,7 @@ title: "STORK: STeps Or Reduced-precision Kernels?"
 description: "A deployed diffusion model is rarely the model that was trained: quantization, pruning or distillation make it an approximate denoiser, yet it still samples on the schedule tuned for the full-precision (FP) model."
 ---
 
-**评分：38/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
+**评分：43/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
 
 [论文原文](https://arxiv.org/abs/2612.02199) · [PDF](https://arxiv.org/pdf/2612.02199)
 
@@ -27,19 +27,19 @@ A deployed diffusion model is rarely the model that was trained: quantization, p
 | novelty | 5 |
 | rigor | 7 |
 | practical impact | 7 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: distillation, pruning
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Arnab Sanyal, Sandeep P. Chinchali
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/arnabsanyal/stork](https://github.com/arnabsanyal/stork)
 - 阅读深度：metadata

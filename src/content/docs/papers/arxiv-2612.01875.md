@@ -39,7 +39,7 @@ Video language models (Video-LLMs) are becoming increasingly important for under
 ## 元数据
 
 - 作者：Samyak Jha, Harshvardhan Saini, Junho Kim, James M. Rehg
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-02；更新：2026-12-03
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

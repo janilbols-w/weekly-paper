@@ -3,7 +3,7 @@ title: "Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantiza
 description: "Hadamard preprocessing is widely used in large language model (LLM) quantization to reduce activation coherence and suppress peaks."
 ---
 
-**评分：39/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
+**评分：47/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
 
 [论文原文](https://arxiv.org/abs/2612.01389) · [PDF](https://arxiv.org/pdf/2612.01389)
 
@@ -27,19 +27,19 @@ Hadamard preprocessing is widely used in large language model (LLM) quantization
 | novelty | 6 |
 | rigor | 7 |
 | practical impact | 5 |
-| reproducibility | 2 |
-| credibility | 3 |
+| reproducibility | 7 |
+| credibility | 6 |
 
 ## 证据与限制
 
 - taxonomy keywords: quantization
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Yun Ye, Zhaoqi Wu, Xueshu Wang, Cong Zhang, Zhonghua Sun, Yongbo Zhu, Beryl Xu
-- 发布：2026-12-02；更新：2026-12-02
-- 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 发布：2026-12-01；更新：2026-12-02
+- 来源：arXiv RSS；Venue：Proceedings of AACL-IJCNLP 2026 (Volume 1: Long Papers), pp. 1526-1540
+- 代码：[https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization](https://github.com/intel-samples/AACL-2026-Greedy-Hadamard-Alignment-Quantization)
 - 阅读深度：metadata

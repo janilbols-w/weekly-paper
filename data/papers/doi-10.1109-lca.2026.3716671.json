@@ -1,0 +1,75 @@
+{
+  "id": "doi:10.1109/lca.2026.3716671",
+  "title": "SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline",
+  "abstract": "LLM inference is dominated by GeMV and softmax computations during attention. These computations impose substantial compute and memory bandwidth demands. Prior works have demonstrated that HBM-based PIM architectures effectively accelerate GeMV. However, softmax remains a critical bottleneck due to frequent data movement. In this work, we make the case for computing softmax operations in memory and integrate them with in-memory GeMV operations to provide a comprehensive in-memory LLM accelerator engine. We propose SoftmaxPIM, an in-HBM compute architecture that tightly integrates GeMV with a lightweight near-bank softmax unit. The proposed softmax unit employs an approximation-based softmax formulation that removes reduction operations, enabling the entire GeMV-softmax pipeline to execute within the HBM memory stack. By eliminating host-memory transfers, the proposed design significantly reduces softmax latency. Our simulation results demonstrate up to 42.7x speedup over a CPU and 2.64x over an RTX3090 GPU, as well as up to 1.45x improvement over the prior in-memory attention accelerator AttAcc.",
+  "url": "https://arxiv.org/abs/2612.04175",
+  "pdf_url": "https://arxiv.org/pdf/2612.04175",
+  "published": "2026-12-02",
+  "updated": "2026-12-03",
+  "authors": [
+    "Taewoon Kang",
+    "Namhun Kim",
+    "Jihun Lee",
+    "Murali Annavaram",
+    "Gunjae Koo"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "10.1109/LCA.2026.3716671",
+  "venue": "",
+  "journal_ref": "IEEE Computer Architecture Letters, vol. 25, no. 2, pp. 287-290, July-December 2026",
+  "comment": "4 pages, 5 figures, 2 tables",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "hardware-edge",
+    "leaf": "Hardware-aware & Edge Inference",
+    "leaf_zh": "硬件感知与边缘推理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "accelerator"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 5,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 6
+  },
+  "score_evidence": [
+    "taxonomy keywords: accelerator",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "LLM inference is dominated by GeMV and softmax computations during attention.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-04T04:36:22+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.04175v1",
+      "url": "http://arxiv.org/abs/2612.04175v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.04175",
+      "url": "https://arxiv.org/abs/2612.04175"
+    }
+  ]
+}

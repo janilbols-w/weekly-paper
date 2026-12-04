@@ -4,11 +4,11 @@
   "abstract": "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding. Grammatical error correction (GEC) is a natural fit -- the output largely reuses spans of the input, so drafts can be taken from the prompt itself. Prior work on prompt-based speculation for GEC, most notably aggressive decoding (AD), targets seq2seq models evaluated only at batch size 1. We present the first systematic study of prompt-based speculative decoding for GEC with decoder-only LLMs under batched serving, covering aggressive decoding and n-gram drafting across English, German and Ukrainian document-level datasets and batch sizes up to 128. Prompt-based drafting reaches a 12.24x speedup at batch size 1, whereas a draft-model baseline is slower than autoregressive decoding in 53 of 60 configurations. We further introduce PAN-SD, a position-aware variant of n-gram drafting that breaks ties among equally long matches by alignment with the source rather than earliest occurrence. It improves the acceptance rate in all configurations and throughput in most, at no additional cost. We release our code, data and models.",
   "url": "https://arxiv.org/abs/2612.01605",
   "pdf_url": "https://arxiv.org/pdf/2612.01605",
-  "published": "2026-12-02",
+  "published": "2026-12-01",
   "updated": "2026-12-02",
   "authors": [
     "Ryszard Staruch",
-    "Filip Grali\\'nski"
+    "Filip Graliński"
   ],
   "source": "arXiv RSS",
   "source_type": "preprint",
@@ -18,8 +18,8 @@
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
-  "code_url": "",
+  "comment": "17 pages, 1 figure, 15 tables. Code: https://github.com/richardxoldman/gec-speculative-decoding",
+  "code_url": "https://github.com/richardxoldman/gec-speculative-decoding",
   "primary_category": {
     "domain_id": "efficient-inference",
     "domain": "LLM Efficient Inference",
@@ -35,19 +35,19 @@
   "keyword_evidence": [
     "speculative decoding"
   ],
-  "score": 52,
+  "score": 57,
   "score_components": {
     "relevance": 16,
     "novelty": 6,
     "rigor": 11,
     "practical_impact": 14,
-    "reproducibility": 2,
+    "reproducibility": 7,
     "credibility": 3
   },
   "score_evidence": [
     "taxonomy keywords: speculative decoding",
     "quantitative claim detected",
-    "no code link detected in metadata"
+    "code/artifact link detected"
   ],
   "summary_en": "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding.",
   "summary_zh": "",
@@ -55,9 +55,16 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-03T04:43:41+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
-  "featured_weeks": [],
+  "last_seen": "2026-12-04T04:36:22+00:00",
+  "featured_weeks": [
+    "2026-W49"
+  ],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.01605v1",
+      "url": "http://arxiv.org/abs/2612.01605v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.01605",

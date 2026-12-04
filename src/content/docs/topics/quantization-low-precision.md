@@ -5,34 +5,39 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **502** 篇。
+累计收录 **507** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Quantization Everywhere with Rotated Fourier Surrogate](../../papers/arxiv-2612.00568/) | 2026-12-02 | 45 |
-| [NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes](../../papers/arxiv-2612.01198/) | 2026-12-02 | 45 |
+| [A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier](../../papers/arxiv-2612.04985/) | 2026-12-03 | 51 |
+| [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](../../papers/arxiv-2612.04850/) | 2026-12-03 | 48 |
 | [MixQuant: Adaptive Mixed-Precision Quantization for Large Language Models](../../papers/arxiv-2607.23047/) | 2026-12-02 | 45 |
-| [Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning](../../papers/arxiv-2612.02058/) | 2026-12-02 | 39 |
-| [Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization](../../papers/arxiv-2612.01389/) | 2026-12-02 | 39 |
-| [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](../../papers/arxiv-2611.39201/) | 2026-12-01 | 51 |
-| [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](../../papers/arxiv-2611.39144/) | 2026-12-01 | 50 |
+| [Where Compression Hurts: Function-Space Sensitivity for Mixed-Precision Neural Network Quantization](../../papers/arxiv-2612.03270/) | 2026-12-02 | 41 |
+| [Strassen-Winograd Matrix Multiplies and Apple Silicon: Two Fast Things That Go Fast Together](../../papers/arxiv-2612.03052/) | 2026-12-02 | 40 |
+| [Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction](../../papers/arxiv-2612.03658/) | 2026-12-02 | 39 |
+| [Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization](../../papers/doi-10.18653-2026.aacl-long.70/) | 2026-12-01 | 47 |
+| [NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes](../../papers/arxiv-2612.01198/) | 2026-12-01 | 45 |
 | [QuantiBias: Benchmarking Quantization-Induced Bias in LLMs](../../papers/arxiv-2607.21063/) | 2026-12-01 | 44 |
-| [FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language](../../papers/arxiv-2611.38479/) | 2026-12-01 | 44 |
-| [Reducing Memory Traffic in FP4 LLM Training](../../papers/arxiv-2611.39032/) | 2026-12-01 | 42 |
 | [Inner Product Aware Quantization: Provably Fast, Accurate, and Adaptive Algorithms](../../papers/arxiv-2606.00289/) | 2026-12-01 | 42 |
-| [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](../../papers/arxiv-2611.40349/) | 2026-12-01 | 42 |
 | [Signed Symmetric Quantization for Few-Bit Integers](../../papers/arxiv-2607.08779/) | 2026-12-01 | 41 |
-| [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](../../papers/arxiv-2611.39190/) | 2026-12-01 | 41 |
 | [Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs](../../papers/arxiv-2611.38224/) | 2026-12-01 | 40 |
+| [Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning](../../papers/arxiv-2612.02058/) | 2026-12-01 | 39 |
 | [Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis](../../papers/arxiv-2609.30115/) | 2026-12-01 | 39 |
-| [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](../../papers/arxiv-2611.41578/) | 2026-12-01 | 39 |
 | [jVMC 2.0: A modular and scalable library for neural quantum states](../../papers/arxiv-2611.41541/) | 2026-12-01 | 38 |
-| [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](../../papers/arxiv-2611.38614/) | 2026-12-01 | 38 |
 | [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](../../papers/arxiv-2611.36893/) | 2026-11-30 | 49 |
 | [Diff4Diff: Differential Activation Quantization for Diffusion Transformers](../../papers/arxiv-2611.36272/) | 2026-11-30 | 46 |
 | [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](../../papers/arxiv-2611.37751/) | 2026-11-30 | 45 |
+| [Quantization Everywhere with Rotated Fourier Surrogate](../../papers/arxiv-2612.00568/) | 2026-11-30 | 45 |
 | [LoRAP: Low-Rank Aggregation Prompting for Quantized Graph Neural Networks Training](../../papers/arxiv-2601.15079/) | 2026-11-30 | 44 |
+| [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](../../papers/arxiv-2611.40349/) | 2026-11-30 | 42 |
+| [From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation](../../papers/arxiv-2611.41578/) | 2026-11-30 | 40 |
 | [Nexus: Empowering Every Device with Safe On-Device AI](../../papers/arxiv-2611.36245/) | 2026-11-30 | 39 |
+| [NestMSQ: Nested Multi-State Quantization for Fast and Accurate LLM Prefill and Decoding](../../papers/arxiv-2611.39201/) | 2026-11-29 | 51 |
+| [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](../../papers/arxiv-2611.39190/) | 2026-11-29 | 41 |
+| [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](../../papers/arxiv-2611.39144/) | 2026-11-28 | 55 |
+| [FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language](../../papers/arxiv-2611.38479/) | 2026-11-28 | 44 |
+| [Reducing Memory Traffic in FP4 LLM Training](../../papers/arxiv-2611.39032/) | 2026-11-28 | 42 |
+| [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](../../papers/arxiv-2611.38614/) | 2026-11-28 | 38 |
 | [Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes](../../papers/arxiv-2611.34402/) | 2026-11-25 | 46 |
 | [REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering](../../papers/arxiv-2506.08359/) | 2026-11-25 | 45 |
 | [FLIPS: Instance-Fingerprinting for LLMs via Pseudo-random Sequences](../../papers/arxiv-2606.03330/) | 2026-11-25 | 42 |
@@ -130,9 +135,9 @@ description: "Quantization & Low Precision"
 | [MoBiQuant: Mixture-of-Bits Quantization for Token-Adaptive Any-Precision LLM](../../papers/arxiv-2602.20191/) | 2026-11-03 | 53 |
 | [FLAMIA: FLAsh MIcroscaling Attention for Fast and Causally Safe Training on Blackwell](../../papers/arxiv-2611.03344/) | 2026-11-03 | 52 |
 | [MatMoE: Matryoshka Mixture-of-Experts with Dynamic Mixed-Precision Quantization for Efficient Inference](../../papers/arxiv-2611.01704/) | 2026-11-03 | 51 |
-| [Integer-Exact Microscaling: Running MXFP4 Language Models on INT8 Matrix Units](../../papers/arxiv-2611.00486/) | 2026-11-03 | 50 |
 | [MXCode: Vector Quantization for MX-Native Inference at Scale](../../papers/arxiv-2611.00403/) | 2026-11-03 | 49 |
 | [Quantization of Large Models with Weight Outliers and Sparsity](../../papers/arxiv-2611.00286/) | 2026-11-03 | 47 |
+| [Integer-Exact Microscaling: Accurate 4-Bit Weight Formats for INT8 Matrix Units](../../papers/arxiv-2611.00486/) | 2026-11-03 | 47 |
 | [Architecture-Aware Mixed Precision for Replica-Exchange Training of Geometry-Aware Neural Operators with Uncertainty Quantification](../../papers/arxiv-2611.02427/) | 2026-11-03 | 47 |
 | [Jet-QSparse: Accelerating Agentic LLM Inference with 4-Bit Sparse Attention](../../papers/arxiv-2611.01022/) | 2026-11-03 | 46 |
 | [Audit at the Precision You Deploy: Quantization Reshapes a Subliminally Learned Preference](../../papers/arxiv-2611.00665/) | 2026-11-03 | 45 |

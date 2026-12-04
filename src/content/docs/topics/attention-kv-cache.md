@@ -5,37 +5,40 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **342** 篇。
+累计收录 **345** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](../../papers/arxiv-2612.02036/) | 2026-12-02 | 53 |
-| [Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference](../../papers/arxiv-2612.02368/) | 2026-12-02 | 42 |
-| [Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt](../../papers/arxiv-2612.00909/) | 2026-12-02 | 42 |
-| [How Do RNNs and Transformers Divide Labor in Hybrid Language Models?](../../papers/arxiv-2612.01267/) | 2026-12-02 | 41 |
-| [CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling](../../papers/arxiv-2612.01288/) | 2026-12-02 | 39 |
+| [DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](../../papers/arxiv-2612.04814/) | 2026-12-03 | 44 |
+| [Lightning Context Parallel](../../papers/arxiv-2612.04363/) | 2026-12-03 | 43 |
+| [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](../../papers/arxiv-2612.05370/) | 2026-12-03 | 42 |
+| [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](../../papers/arxiv-2612.02036/) | 2026-12-01 | 53 |
+| [Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt](../../papers/arxiv-2612.00909/) | 2026-12-01 | 47 |
 | [DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training](../../papers/arxiv-2604.26256/) | 2026-12-01 | 46 |
-| [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](../../papers/arxiv-2611.39694/) | 2026-12-01 | 45 |
-| [RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression](../../papers/arxiv-2611.39925/) | 2026-12-01 | 44 |
-| [PrefixChain: Compact Prefix Caching for Hybrid LLMs](../../papers/arxiv-2611.40264/) | 2026-12-01 | 43 |
-| [Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs](../../papers/arxiv-2611.38968/) | 2026-12-01 | 43 |
 | [Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware](../../papers/arxiv-2611.30027/) | 2026-12-01 | 43 |
-| [ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression](../../papers/arxiv-2611.41446/) | 2026-12-01 | 41 |
+| [Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference](../../papers/arxiv-2612.02368/) | 2026-12-01 | 42 |
 | [MHA2MLA-VLM: Enabling DeepSeek's Economical Multi-Head Latent Attention across Vision-Language Models](../../papers/arxiv-2601.11464/) | 2026-12-01 | 40 |
-| [AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites](../../papers/arxiv-2611.40049/) | 2026-12-01 | 40 |
 | [UpLoop: Upcycling Large Language Models with Gated Loop](../../papers/arxiv-2610.25004/) | 2026-12-01 | 39 |
-| [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](../../papers/arxiv-2611.40469/) | 2026-12-01 | 39 |
-| [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](../../papers/arxiv-2611.39751/) | 2026-12-01 | 38 |
+| [How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?](../../papers/arxiv-2612.01267/) | 2026-12-01 | 39 |
+| [CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling](../../papers/arxiv-2612.01288/) | 2026-12-01 | 39 |
 | [KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG](../../papers/arxiv-2611.36349/) | 2026-11-30 | 46 |
 | [Prompting Is All You Need: Multi-view Prompting Large Language Models for Aspect-Based Sentiment Analysis](../../papers/arxiv-2605.28058/) | 2026-11-30 | 43 |
+| [PrefixChain: Compact Prefix Caching for Hybrid LLMs](../../papers/arxiv-2611.40264/) | 2026-11-30 | 43 |
 | [EviCastKV: Query-Conditioned Multimodal KV Cache Compression](../../papers/arxiv-2611.36649/) | 2026-11-30 | 42 |
 | [When, Which, and What to Fork: The Launch-Policy Design Space for LLM Agents](../../papers/arxiv-2611.35172/) | 2026-11-30 | 41 |
 | [Shared KV Heads, Sliding Windows, and Vocabulary Size: Measured Memory and Retrieval Trade-offs in LLaMA 7B, Mistral 7B, and Qwen2.5-7B](../../papers/arxiv-2611.37273/) | 2026-11-30 | 41 |
+| [ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression](../../papers/arxiv-2611.41446/) | 2026-11-30 | 41 |
 | [Pacemaker: Keeping Training Fed in Long-Horizon Agentic RL via Progress-Driven Training-Rollout Co-Orchestration](../../papers/arxiv-2611.37166/) | 2026-11-30 | 40 |
 | [Generic, Not Wrong: Behavioural Drift under Visual KV-Cache Pruning](../../papers/arxiv-2611.37419/) | 2026-11-30 | 40 |
 | [A Masked Future Is Not a Hidden Future: Keeping MXFP8 Attention Causal](../../papers/arxiv-2611.36044/) | 2026-11-30 | 40 |
 | [RebaseKV: Hiding Prefill Latency in Multi-Agent LLMs via Optimistic Cache Alignment](../../papers/arxiv-2611.35764/) | 2026-11-30 | 39 |
 | [Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models](../../papers/arxiv-2611.37247/) | 2026-11-30 | 39 |
+| [KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches](../../papers/arxiv-2611.40469/) | 2026-11-30 | 39 |
+| [Breaking the KV Cache Bottleneck in Looped Transformers with Shared Token Latents](../../papers/arxiv-2611.39694/) | 2026-11-29 | 45 |
+| [RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression](../../papers/arxiv-2611.39925/) | 2026-11-29 | 44 |
+| [AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites](../../papers/arxiv-2611.40049/) | 2026-11-29 | 40 |
+| [HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference](../../papers/arxiv-2611.39751/) | 2026-11-29 | 38 |
+| [Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attention LLMs](../../papers/arxiv-2611.38968/) | 2026-11-28 | 48 |
 | [Attention Routing Stabilizes Early: Working-Set Inference for Recurrent Language Models](../../papers/arxiv-2609.27373/) | 2026-11-26 | 53 |
 | [SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference](../../papers/arxiv-2606.04511/) | 2026-11-26 | 52 |
 | [State Space Attention: Learning Context-Dependent Memory Retention](../../papers/arxiv-2611.33625/) | 2026-11-25 | 51 |

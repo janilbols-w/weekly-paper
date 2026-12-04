@@ -39,7 +39,7 @@ Softmax attention is central to modern vision and diffusion transformers, but it
 ## 元数据
 
 - 作者：J Karthik Palaniappann, Akshay Kiran Jose, Anvitha Vinod, Pravin Nair
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/J-Karthik-palaniappan/LospAttn](https://github.com/J-Karthik-palaniappan/LospAttn)
 - 阅读深度：metadata

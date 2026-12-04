@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.03056",
+  "title": "TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall",
+  "abstract": "Foundry PDKs are confidential, so LLM-driven analog layout must run on local open-weight models; yet a 27B open model scripting raw mask polygons passes 0 of 20 SKY130 circuits. In TSUMIKI, the LLM never draws polygons: it writes a short Python program of layout intent, a deterministic compiler and router emit the GDS, and an independent verifier grades only that GDS (DRC, LVS, analog constraints, post-layout simulation). Fine-tuned on 3,428 verified SKY130 layouts and repairs, a 27B model on two consumer GPUs solves 155 of 164 held-out leaf blocks within four verifier-guided runs (66-76% in one run), statistically indistinguishable from two frontier closed models (157, 154) and far ahead of non-LLM placers (54-55). On 58-110-device subsystems, where flat synthesis fails for every model (at most 4 of 16), composing verified subcircuits recovers 12 of 16 locally (closed models: 15 and 10) and 6 of 6 on unseen holdouts. Behind the foundry firewall, swapping only the compiler backend transfers a SKY130-trained checkpoint with zero retraining to confidential commercial 65-nm planar CMOS (18/32 [56%] Calibre DRC+LVS+density pass; 28/32 LVS) and 16-nm FinFET (11/32 [34%] pass with 0.35x compiler pitch rescaling), demonstrating end-to-end analog layout generation across commercial nodes entirely on-premise. Code, the 195-task SKY130 evaluation benchmark, and open-weight 9B/27B LoRA models are publicly available at https://keio-csg.github.io/tsumiki/.",
+  "url": "https://arxiv.org/abs/2612.03056",
+  "pdf_url": "https://arxiv.org/pdf/2612.03056",
+  "published": "2026-12-02",
+  "updated": "2026-12-03",
+  "authors": [
+    "Kentaro Yoshioka"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Foundry PDKs are confidential, so LLM-driven analog layout must run on local open-weight models; yet a 27B open model scripting raw mask polygons passes 0 of 20 SKY130 circuits.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-04T04:36:22+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.03056v1",
+      "url": "http://arxiv.org/abs/2612.03056v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.03056",
+      "url": "https://arxiv.org/abs/2612.03056"
+    }
+  ]
+}

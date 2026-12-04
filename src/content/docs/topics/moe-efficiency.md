@@ -5,13 +5,14 @@ description: "MoE Efficiency"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化**
 
-累计收录 **43** 篇。
+累计收录 **44** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Cognitive Chunking in Digital Brains? Function-Specific Expert Sets in Mixture of Experts Language Models (Preliminary Report)](../../papers/arxiv-2612.00738/) | 2026-12-02 | 38 |
-| [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](../../papers/arxiv-2611.41732/) | 2026-12-01 | 45 |
+| [Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning](../../papers/arxiv-2612.03084/) | 2026-12-02 | 48 |
 | [Partial Gating Improves Language Modeling in MoE Transformers](../../papers/arxiv-2611.20663/) | 2026-12-01 | 41 |
+| [Cognitive Chunking in Digital Brains? Function-Specific Expert Sets in Mixture of Experts Language Models (Preliminary Report)](../../papers/arxiv-2612.00738/) | 2026-12-01 | 38 |
+| [FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning](../../papers/arxiv-2611.41732/) | 2026-11-30 | 45 |
 | [MobileMoE: Scaling On-Device Mixture of Experts](../../papers/arxiv-2605.27358/) | 2026-11-25 | 48 |
 | [RankCast: Phase-Aware Rank Balancing in MoE Serving](../../papers/arxiv-2611.33542/) | 2026-11-24 | 40 |
 | [Training-Free Dynamic Upcycling of Expert Language Models](../../papers/arxiv-2603.29765/) | 2026-11-19 | 42 |

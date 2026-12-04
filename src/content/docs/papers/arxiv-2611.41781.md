@@ -39,7 +39,7 @@ Sparse mixture-of-experts (MoE) architectures let language models grow to trilli
 ## 元数据
 
 - 作者：Junchen Liu, Wei Xiong, Ruofan Liang, Xuanchi Ren, Zian Wang, Yifan Lu, Sanja Fidler, Jialiang Wang, Shalini De Mello, Haithem Turki
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

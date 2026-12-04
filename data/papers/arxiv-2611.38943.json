@@ -4,7 +4,7 @@
   "abstract": "Test-time scaling (TTS) enhances large language model (LLM) reasoning by spending additional inference-time computation to explore reasoning paths. Specifically, verifier-free TTS leverages LLM-internal signals to guide path expansion, merge, and early termination, and is increasingly adopted in coding and agentic applications. However, composing these actions within a request reshapes its workload and KV-cache state. While hybrid GPU-PIM systems have been proposed to accommodate the heterogeneous compute and bandwidth requirements of verifier-free TTS, prior systems often leverage a static GPU/PIM mapping or coarse-grained remapping, suffering from suboptimal workload split, frequent KV-cache allocation/reclamation, and synchronization stalls at reasoning boundaries. In this paper, we propose Tetris, an adaptive GPU-PIM architecture with three TTS-aware mechanisms: action-boundary online mapping to rebalance evolving workloads, controller-local KV-state management, and speculative metadata preparation to overlap control coordination with inference. Across three MoE models and six TTS frameworks, Tetris reaches an 8.89x speedup over optimized GPU execution and averages 2.78x over AttAcc and 1.87x over tuned ORCHES at matched action boundaries.",
   "url": "https://arxiv.org/abs/2611.38943",
   "pdf_url": "https://arxiv.org/pdf/2611.38943",
-  "published": "2026-12-01",
+  "published": "2026-11-28",
   "updated": "2026-12-01",
   "authors": [
     "Shengxuan Qiu",
@@ -20,7 +20,7 @@
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "To appear in 2027 IEEE International Symposium on High-Performance Computer Architecture (HPCA)",
   "code_url": "",
   "primary_category": {
     "domain_id": "efficient-inference",
@@ -57,9 +57,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2611.38943v1",
+      "url": "http://arxiv.org/abs/2611.38943v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2611.38943",

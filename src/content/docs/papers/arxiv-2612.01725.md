@@ -39,7 +39,7 @@ Large Language Models (LLMs) and memory system agents have become essential for 
 ## 元数据
 
 - 作者：Peng Liu, Jihao Zhao, Zhen Tao, Yansong Zhang, Cuiping Li, Suyun Zhao, Zhiyu Li, Hong Chen
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

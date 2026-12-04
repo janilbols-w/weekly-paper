@@ -39,7 +39,7 @@ Large language models (LLMs) deployed on edge devices face a severe memory-bandw
 ## 元数据
 
 - 作者：Chao Fang, Xiaodong Liu, Robin Geens, Xiaoling Yi, Arne Symons, Yuqi Jiang, Marian Verhelst
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

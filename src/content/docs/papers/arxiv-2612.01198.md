@@ -39,7 +39,7 @@ Medication information in psychiatric records, such as dose changes, reasons for
 ## 元数据
 
 - 作者：Deepali Kulkarni, Amey Girdhari, Padmagirisan Sai Subramanian, Mayowa Oyesanya, Leslie Way, Sarah Davison
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -39,7 +39,7 @@ Long-context sparse attention reduces computation and read traffic, but the full
 ## 元数据
 
 - 作者：Tenghao Zhao, Shuzhang Zhong, HongKai Liao, Zizhuo Fu, Tongbin Zhao, Yifan Zhou, Weikai Xu, Meng Li
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

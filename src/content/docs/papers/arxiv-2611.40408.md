@@ -39,7 +39,7 @@ LLM-based agents can now handle longer tasks, such as web shopping and browser n
 ## 元数据
 
 - 作者：Yuyang Hu, Yashu Liu, Tong Zhao, Xuanyu Zhou, Hongjin Qian, Jiajie Jin, Ling Huang, Zhicheng Dou
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-12-01；更新：2026-12-03
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

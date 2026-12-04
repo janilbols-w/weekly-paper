@@ -39,7 +39,7 @@ Streaming video understanding requires multimodal large language models (MLLMs) 
 ## 元数据
 
 - 作者：Daehyeon Choi, Sangwoo Youn, Chanho Park, Jaihoon Kim, Phillip Y. Lee, Byung-Kwan Lee, Minhyuk Sung
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

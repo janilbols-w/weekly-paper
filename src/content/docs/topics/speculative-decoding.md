@@ -5,17 +5,26 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **170** 篇。
+累计收录 **179** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference](../../papers/arxiv-2611.38629/) | 2026-12-02 | 53 |
-| [Prompt-Based Speculative Decoding for Grammatical Error Correction](../../papers/arxiv-2612.01605/) | 2026-12-02 | 52 |
-| [RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](../../papers/arxiv-2612.01990/) | 2026-12-02 | 42 |
-| [Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding](../../papers/arxiv-2611.39994/) | 2026-12-01 | 57 |
-| [AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding](../../papers/arxiv-2611.38572/) | 2026-12-01 | 42 |
+| [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](../../papers/arxiv-2612.05572/) | 2026-12-03 | 52 |
+| [CurveK: Throughput-Curve Estimation for Batched Speculative Decoding](../../papers/arxiv-2612.05252/) | 2026-12-03 | 52 |
+| [Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets](../../papers/arxiv-2612.05672/) | 2026-12-03 | 49 |
+| [Native Draft Architectures for Speculative Decoding in the Coding Era](../../papers/arxiv-2612.05048/) | 2026-12-03 | 43 |
+| [Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs](../../papers/arxiv-2612.06029/) | 2026-12-03 | 42 |
+| [Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks](../../papers/arxiv-2612.02465/) | 2026-12-03 | 41 |
+| [LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models](../../papers/arxiv-2612.02985/) | 2026-12-02 | 41 |
+| [LoopD: Diffusion Drafting for Looped Language Models](../../papers/arxiv-2612.03418/) | 2026-12-02 | 40 |
+| [Far, Not Just Long: What Limits Long-Context Speculative Decoding](../../papers/arxiv-2612.03576/) | 2026-12-02 | 40 |
+| [Prompt-Based Speculative Decoding for Grammatical Error Correction](../../papers/arxiv-2612.01605/) | 2026-12-01 | 57 |
+| [RIVET: Router-Informed, Verifier-Guided Expert Tailoring for MoE Self-Speculative Decoding](../../papers/arxiv-2612.01990/) | 2026-12-01 | 42 |
 | [Temporal Expert Caching for Accelerating Inference in MoE Diffusion Language Models](../../papers/arxiv-2611.36634/) | 2026-11-30 | 41 |
 | [Understanding Evaluation Illusion in Diffusion Large Language Models](../../papers/arxiv-2606.29228/) | 2026-11-30 | 38 |
+| [Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding](../../papers/arxiv-2611.39994/) | 2026-11-29 | 57 |
+| [JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference](../../papers/arxiv-2611.38629/) | 2026-11-28 | 53 |
+| [AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding](../../papers/arxiv-2611.38572/) | 2026-11-28 | 42 |
 | [Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding](../../papers/arxiv-2611.31256/) | 2026-11-25 | 48 |
 | [Asymmetric Speculative Decoding: Unlocking In-Context Learning in Draft Models](../../papers/arxiv-2611.34010/) | 2026-11-25 | 46 |
 | [How Much Dependency Can a Marginal Rule See? Total Correlation in Diffusion LM Parallel Decoding](../../papers/arxiv-2611.31990/) | 2026-11-25 | 43 |

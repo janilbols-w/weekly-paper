@@ -39,7 +39,7 @@ Mixture of Experts (MoE) language models route tokens to a subset of experts, bu
 ## 元数据
 
 - 作者：Jei Blanchard
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

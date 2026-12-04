@@ -39,7 +39,7 @@ Hybrid LLMs combine linear attention with full attention to bound memory growth 
 ## 元数据
 
 - 作者：Genglin Wang, Wangsong Yin, Liekang Zeng, Yeerzhati Abudunuer, Haoxuan Xu, Zhenyu Yan, Guoliang Xing
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

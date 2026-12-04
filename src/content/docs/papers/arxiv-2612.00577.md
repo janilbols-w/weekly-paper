@@ -39,7 +39,7 @@ On-policy self-distillation (OPSD) pairs training problems with privileged infor
 ## 元数据
 
 - 作者：Jiashuo Sun, Xueqiang Xu, Hao Zhang, Chengsong Huang, Shaokun Zhang, Yixuan Xie, Heng Wang, Pengcheng Jiang, Tao Feng, Jiaxuan You, Jiaxin Huang, Shaowen Wang, Jiawei Han
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-11-30；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/GasolSun36/OPSE](https://github.com/GasolSun36/OPSE)
 - 阅读深度：metadata

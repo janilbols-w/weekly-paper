@@ -39,7 +39,7 @@ Evaluating open-ended responses from humans or large language models (LLMs) rema
 ## 元数据
 
 - 作者：Gosuddin Kamaruddin Siddiqi
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-28；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/gosuddin/folbench](https://github.com/gosuddin/folbench)
 - 阅读深度：metadata

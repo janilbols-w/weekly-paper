@@ -4,14 +4,14 @@
   "abstract": "Non-linear functions constitute a significant computational cost in modern Transformer-based AI inference. While FPGAs improve efficiency through custom numerical representations, most implementations rely on function-specific hardware that limits flexibility and cross-model reuse. This work presents an FPGA accelerator featuring a specialized hardware datapath that evaluates multiple non-linear functions (exponential, GELU, ReLU, Sigmoid, Swish (SiLU), and tanh) via runtime coefficient configuration. Implemented on an AMD Alveo U55C FPGA, the architecture achieves fixed-point approximation errors on the order of $10^{-3}$ at 24-bit and 32-bit precisions. Integrating the framework into the \\texttt{Qwen2.5-0.5B-Instruct} inference pipeline demonstrates that Q16.16, Q8.16, and Q8.8 configurations preserve stable language generation behavior, increasing cross-entropy loss by $\\approx 0.083$ and perplexity from 11.31 to 12.29 relative to the FP32 baseline, while Q4.4 causes numerical failure. The results demonstrate that the proposed non-uniform piecewise-linear approach provides a practical balance between numerical fidelity, resource utilization, and architectural flexibility for reusable neural network acceleration.",
   "url": "https://arxiv.org/abs/2611.40175",
   "pdf_url": "https://arxiv.org/pdf/2611.40175",
-  "published": "2026-12-01",
+  "published": "2026-11-29",
   "updated": "2026-12-01",
   "authors": [
     "Patrick Nepveu-Nelson",
-    "Fabiola Jim\\'enez-Chac\\'on",
+    "Fabiola Jiménez-Chacón",
     "Roger Morales-Monge",
-    "Luis G. Le\\'on-Vega",
-    "Jorge Castro-God\\'inez"
+    "Luis G. León-Vega",
+    "Jorge Castro-Godínez"
   ],
   "source": "arXiv RSS",
   "source_type": "preprint",
@@ -22,7 +22,7 @@
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "Pre-print before acceptance in CARLA 2026",
   "code_url": "",
   "primary_category": {
     "domain_id": "efficient-inference",
@@ -59,9 +59,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2611.40175v1",
+      "url": "http://arxiv.org/abs/2611.40175v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2611.40175",

@@ -3,7 +3,7 @@ title: "Joint KV-Cache and Recurrent-State Quantization in Hybrid Linear-Attenti
 description: "Hybrid language models that interleave linear-attention layers with softmax attention keep two inference memories: a KV cache that grows with the context and a fixed-size recurrent state."
 ---
 
-**评分：43/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
+**评分：48/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
 
 [论文原文](https://arxiv.org/abs/2611.38968) · [PDF](https://arxiv.org/pdf/2611.38968)
 
@@ -27,19 +27,19 @@ Hybrid language models that interleave linear-attention layers with softmax atte
 | novelty | 6 |
 | rigor | 5 |
 | practical impact | 9 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: kv cache, kv-cache
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Minseok Shin
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-28；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/skytinstone/hybridquant](https://github.com/skytinstone/hybridquant)
 - 阅读深度：metadata

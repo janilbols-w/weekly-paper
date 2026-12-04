@@ -39,7 +39,7 @@ Four-bit post-training quantization (PTQ) can restore supposedly forgotten text 
 ## 元数据
 
 - 作者：Weiye Yuan, Xue Yuan
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-28；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

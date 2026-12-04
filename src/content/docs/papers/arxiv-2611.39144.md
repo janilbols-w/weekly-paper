@@ -3,7 +3,7 @@ title: "ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Langua
 description: "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated."
 ---
 
-**评分：50/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
+**评分：55/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
 
 [论文原文](https://arxiv.org/abs/2611.39144) · [PDF](https://arxiv.org/pdf/2611.39144)
 
@@ -27,19 +27,19 @@ Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: un
 | novelty | 6 |
 | rigor | 7 |
 | practical impact | 12 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: fp4, fp8, quantization
 - quantitative claim detected
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Yingwei Song, Tony Zhu, Kelly Peng, Yuan Gao, Huanrui Yang
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-28；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/wrencanfly/ZenMargin](https://github.com/wrencanfly/ZenMargin)
 - 阅读深度：metadata

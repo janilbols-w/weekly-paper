@@ -39,7 +39,7 @@ Retrieval-augmented generation (RAG) improves LLM generation quality by incorpor
 ## 元数据
 
 - 作者：Yanting Chen, Shijie Yu, Leyi Yang, Honyi Li, Sen Liu, Jie Wu
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

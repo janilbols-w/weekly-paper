@@ -5,20 +5,21 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **133** 篇。
+累计收录 **134** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](../../papers/arxiv-2612.01783/) | 2026-12-02 | 44 |
+| [SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline](../../papers/doi-10.1109-lca.2026.3716671/) | 2026-12-02 | 45 |
 | [AdaFloor: Adaptive Floor Planning and Rank-Time Reuse for Long-Tail MoE RL Rollouts](../../papers/arxiv-2611.06984/) | 2026-12-02 | 38 |
-| [Cost-Aware cHBM-Array Accelerator for LLM Decoding](../../papers/arxiv-2611.40808/) | 2026-12-01 | 47 |
-| [VeSGA: Microsecond, Microjoule Hyperdimensional Graph Classification through Algorithm-Hardware Co-Design](../../papers/arxiv-2611.38453/) | 2026-12-01 | 43 |
-| [VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](../../papers/arxiv-2611.38811/) | 2026-12-01 | 41 |
-| [Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration](../../papers/arxiv-2611.40175/) | 2026-12-01 | 40 |
-| [Efficient Scheduling Exploration for Secure DNN Accelerators](../../papers/arxiv-2611.39711/) | 2026-12-01 | 40 |
-| [A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators](../../papers/arxiv-2611.38777/) | 2026-12-01 | 38 |
+| [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](../../papers/arxiv-2612.01783/) | 2026-12-01 | 44 |
+| [Cost-Aware cHBM-Array Accelerator for LLM Decoding](../../papers/arxiv-2611.40808/) | 2026-11-30 | 47 |
 | [ChipArc: Auditable Multi-Agent RTL Generation, Repair and Optimization with Verifier-Gated Memory](../../papers/arxiv-2611.37679/) | 2026-11-30 | 42 |
 | [Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints](../../papers/arxiv-2611.37400/) | 2026-11-30 | 38 |
+| [Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration](../../papers/arxiv-2611.40175/) | 2026-11-29 | 40 |
+| [Efficient Scheduling Exploration for Secure DNN Accelerators](../../papers/arxiv-2611.39711/) | 2026-11-29 | 40 |
+| [VeSGA: Microsecond, Microjoule Hyperdimensional Graph Classification through Algorithm-Hardware Co-Design](../../papers/arxiv-2611.38453/) | 2026-11-28 | 43 |
+| [VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](../../papers/arxiv-2611.38811/) | 2026-11-28 | 41 |
+| [A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators](../../papers/arxiv-2611.38777/) | 2026-11-28 | 38 |
 | [OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator](../../papers/arxiv-2611.32662/) | 2026-11-24 | 51 |
 | [AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design](../../papers/arxiv-2611.33093/) | 2026-11-24 | 41 |
 | [EdgeALM: An Efficient and Unified Edge Accelerator for Large Audio Language Models via Full-Stack Hardware-Software Co-Design and Agent-Driven Recursive Optimization](../../papers/arxiv-2611.30216/) | 2026-11-23 | 44 |

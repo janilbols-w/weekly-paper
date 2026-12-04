@@ -39,7 +39,7 @@ Sparse attention reduces attention computation by attending to only a small subs
 ## 元数据
 
 - 作者：Yuzheng Wang, Yilong Luo, Junhao Hu, Tiancheng Hu, Wenbo Wu, Wenpin Jiao, Zhongzhe Hu, Tao Xie
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

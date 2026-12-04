@@ -5,10 +5,11 @@ description: "Gateway, Routing & Autoscaling"
 
 三级分类：**AI 基础设施 > 服务平台 > Gateway、路由与弹性**
 
-累计收录 **54** 篇。
+累计收录 **55** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference](../../papers/arxiv-2612.05145/) | 2026-12-03 | 52 |
 | [SAIR: Cost-Efficient Multi-Stage ML Pipeline Autoscaling via In-Context Reinforcement Learning](../../papers/arxiv-2601.22397/) | 2026-12-01 | 44 |
 | [ReaLB: Real-Time Load Balancing for Multimodal MoE Inference without Expert Replication](../../papers/arxiv-2604.19503/) | 2026-12-01 | 41 |
 | [Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration](../../papers/arxiv-2611.34112/) | 2026-11-25 | 38 |

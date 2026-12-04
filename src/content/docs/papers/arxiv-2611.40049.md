@@ -39,7 +39,7 @@ As the power demand of large language models (LLMs) surges, data centers are mov
 ## 元数据
 
 - 作者：Hung-chun Lin, Ting-Wei Hsu, Ching-Lun Tai, Karthikeyan Sundaresan, Raghupathy Sivakumar
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

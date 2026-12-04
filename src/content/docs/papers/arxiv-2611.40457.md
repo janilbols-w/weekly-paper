@@ -39,7 +39,7 @@ High-bandwidth flash (HBF) offers read bandwidth comparable to that of high-band
 ## 元数据
 
 - 作者：Yi Sun, Weikai Xu, Shuzhang Zhong, Xin Fan, Qi Liu, Tongbin Zhao, Meng Li, Yuan Xie
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -5,18 +5,25 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **165** 篇。
+累计收录 **172** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning](../../papers/arxiv-2612.00471/) | 2026-12-02 | 42 |
+| [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](../../papers/arxiv-2612.05204/) | 2026-12-03 | 41 |
+| [Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks](../../papers/arxiv-2612.04756/) | 2026-12-03 | 38 |
 | [ReCoVer: Resilient LLM Pre-Training System via Fault-Tolerant Collective and Versatile Workload](../../papers/arxiv-2605.11215/) | 2026-12-02 | 41 |
-| [Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies](../../papers/arxiv-2611.41246/) | 2026-12-01 | 39 |
+| [Unwrite: Deleting Records from Linear Attention Memory without Replay](../../papers/arxiv-2612.04321/) | 2026-12-02 | 40 |
+| [TSUMIKI: Local Open-Weight LLMs for Analog IC Layout Behind the Foundry Firewall](../../papers/arxiv-2612.03056/) | 2026-12-02 | 39 |
+| [Predicting End-to-End Fine-Tuning Time for Generative Language Models](../../papers/arxiv-2612.02766/) | 2026-12-01 | 42 |
+| [SMART-Sharding: Scaling Per-tensor Sharding Search in LLM Training with Symbolic Dynamic Programming](../../papers/arxiv-2612.02689/) | 2026-12-01 | 38 |
 | [MobileFineTuner: A Mobile-Native Framework for On-Device LLM Fine-Tuning in Real-World Embedded AI Applications](../../papers/arxiv-2512.08211/) | 2026-12-01 | 38 |
 | [Injecting Falsehoods: Adversarial Man-in-the-Middle Attacks Undermining Factual Recall in LLMs](../../papers/arxiv-2511.05919/) | 2026-12-01 | 38 |
+| [TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning](../../papers/arxiv-2612.00471/) | 2026-11-30 | 42 |
 | [Anatomy of a Data Pipeline in Deep Learning Training](../../papers/arxiv-2611.37532/) | 2026-11-30 | 42 |
 | [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](../../papers/arxiv-2611.37140/) | 2026-11-30 | 39 |
+| [Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies](../../papers/arxiv-2611.41246/) | 2026-11-30 | 39 |
 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](../../papers/arxiv-2611.35966/) | 2026-11-30 | 38 |
+| [Manifold Pretraining Engineering: Right Geometry, Right Time, Right Place](../../papers/arxiv-2611.38504/) | 2026-11-28 | 39 |
 | [Randomized Forward Mode of Automatic Differentiation For Optimization Algorithms](../../papers/arxiv-2310.14168/) | 2026-11-25 | 38 |
 | [Muon Sublates the Edge of Stability in LLM Pretraining: What Persists and What Changes](../../papers/arxiv-2609.34915/) | 2026-11-24 | 39 |
 | [TokenJoule: Energy Modeling for Distributed Training and Inference of LLMs](../../papers/arxiv-2611.31509/) | 2026-11-23 | 44 |

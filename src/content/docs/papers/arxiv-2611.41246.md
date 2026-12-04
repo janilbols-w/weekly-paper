@@ -38,8 +38,8 @@ Some tasks cannot be solved from the current camera image: a robot that boils an
 
 ## 元数据
 
-- 作者：Mehmet Turan Yard{\i}mc{\i}
-- 发布：2026-12-01；更新：2026-12-01
+- 作者：Mehmet Turan Yardımcı
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

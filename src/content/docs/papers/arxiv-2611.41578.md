@@ -3,9 +3,9 @@ title: "From Category to Venue: Progressive Category-Collaborative Semantics Ali
 description: "Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services."
 ---
 
-**评分：39/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
+**评分：40/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
 
-[论文原文](https://arxiv.org/abs/2611.41578) · [PDF](https://arxiv.org/pdf/2611.41578)
+[论文原文](http://arxiv.org/abs/2611.41578v3) · [PDF](https://arxiv.org/pdf/2611.41578v3)
 
 ## 一句话摘要
 
@@ -24,7 +24,7 @@ Next Point-of-Interest (POI) recommendation is a fundamental task in location-ba
 | 维度 | 得分 |
 |---|---:|
 | relevance | 12 |
-| novelty | 6 |
+| novelty | 7 |
 | rigor | 11 |
 | practical impact | 5 |
 | reproducibility | 2 |
@@ -39,7 +39,7 @@ Next Point-of-Interest (POI) recommendation is a fundamental task in location-ba
 ## 元数据
 
 - 作者：Yuxi Huang, Silin Zhou, Wenwen Zhao, Shen Gao, Shuo Shang
-- 发布：2026-12-01；更新：2026-12-02
+- 发布：2026-11-30；更新：2026-12-03
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -39,7 +39,7 @@ Semantic IDs have emerged as an effective representation for generative recommen
 ## 元数据
 
 - 作者：Yuqing Liu, Huiyuan Chen, Jingru Cheng, Geo Zhang, Philip S. Yu
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/KevinC2015/SimPos](https://github.com/KevinC2015/SimPos)
 - 阅读深度：metadata

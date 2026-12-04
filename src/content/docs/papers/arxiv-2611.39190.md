@@ -39,7 +39,7 @@ As large language models (LLMs) scale, post-training weight quantization (PTQ) h
 ## 元数据
 
 - 作者：Deng Pan, Grigorii Khvatskii, Xiaobao Huang, Peiyu Li, Shangqian Gao, Ting Hua, Nitesh V. Chawla
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

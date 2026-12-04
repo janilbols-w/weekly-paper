@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2612.01267",
-  "title": "How Do RNNs and Transformers Divide Labor in Hybrid Language Models?",
-  "abstract": "Hybrid language models interleave linear RNNs with global attention to reduce KV-cache memory. Across controlled pretraining and Qwen3.5 retrieval probes, upstream RNNs compose disambiguated keys by chaining local shifts (lag-1) with cross-chunk state transport (lag-0), and global attention reads the corresponding values. A reduced optimization model shows that a fast recurrent shortcut weakens the training signal to the cross-layer circuit and raises the local shift strength needed to destabilize the unformed circuit. Scalar-gated ShortConv-2 with query splitting achieves the lowest distant code perplexity in our five-seed comparison, and state probes associate lower-energy recurrent modes with multi-hop retrieval. HybridGDN-FLA pairs bilateral Ruiz equilibration with single-pass updates, reducing recurrent state storage from 48.0 to 12.4 MiB while retaining 98.78% and 98.80% macro top-1 next-token agreement with uncompressed Qwen3.5-4B and 9B, respectively, on fixed inputs from five domains. Code is available at https://github.com/ckpassenger/hybrid-gdn-fla",
+  "title": "How Do Recurrent and Attention Layers Divide Labor in Hybrid Language Models?",
+  "abstract": "Hybrid language models stack linear recurrent layers with sparse global attention to reduce KV-cache memory. In associative-recall probes on controlled hybrids and Qwen3.5, upstream RNNs carry context via local shifts and recurrent state transport to assemble target keys, while global attention handles matching and copying. Removing a shared residual-stream mean reduces block-averaged key bias and recurrent state offsets. In our five-seed Web+Python comparison, scalar decay with ShortConv-2 + Q-Split achieves the lowest distant-code perplexity. HybridGDN-FLA uses bilateral Ruiz scaling to reduce recurrent state storage from 48.0 to 12.4 MiB while retaining 98.78% and 98.80% macro top-1 next-token agreement with uncompressed Qwen3.5-4B and 9B on fixed inputs. Extending the codec to centered attention keys and values reduces the joint state-KV payload per 2K tokens by factors of 3.7 to 5.0 in the tested configuration. Code is available at https://github.com/ckpassenger/hybrid-gdn-fla",
   "url": "https://arxiv.org/abs/2612.01267",
   "pdf_url": "https://arxiv.org/pdf/2612.01267",
-  "published": "2026-12-02",
-  "updated": "2026-12-02",
+  "published": "2026-12-01",
+  "updated": "2026-12-03",
   "authors": [
     "Ke Cheng",
     "Xin Xu",
@@ -24,7 +24,7 @@
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "20 pages, 8 figures. Revised the title and abstract. Expanded the discussion of residual-stream centering and joint state-KV compression",
   "code_url": "https://github.com/ckpassenger/hybrid-gdn-fla",
   "primary_category": {
     "domain_id": "efficient-inference",
@@ -41,12 +41,12 @@
   "keyword_evidence": [
     "kv-cache"
   ],
-  "score": 41,
+  "score": 39,
   "score_components": {
     "relevance": 12,
     "novelty": 5,
     "rigor": 5,
-    "practical_impact": 9,
+    "practical_impact": 7,
     "reproducibility": 7,
     "credibility": 3
   },
@@ -55,15 +55,20 @@
     "no quantitative claim in metadata",
     "code/artifact link detected"
   ],
-  "summary_en": "Hybrid language models interleave linear RNNs with global attention to reduce KV-cache memory.",
+  "summary_en": "Hybrid language models stack linear recurrent layers with sparse global attention to reduce KV-cache memory.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-03T04:43:41+00:00",
-  "last_seen": "2026-12-03T04:43:41+00:00",
+  "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.01267v2",
+      "url": "http://arxiv.org/abs/2612.01267v2"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.01267",

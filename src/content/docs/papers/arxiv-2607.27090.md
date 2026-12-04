@@ -1,15 +1,15 @@
 ---
 title: "InferScale: GPU-Native KV Injection for Personalized LLM Serving"
-description: "Large language models are increasingly deployed with persistent personalized context, such as accumulated memory profiles or long conversation histories, that is shared across a user's many requests."
+description: "Personalized large language model (LLM) applications retrieve facts from conversation history to answer new requests."
 ---
 
-**评分：47/100** · AI 基础设施 > 服务平台 > Serving Engine 与 Runtime
+**评分：48/100** · AI 基础设施 > 服务平台 > Serving Engine 与 Runtime
 
 [论文原文](https://arxiv.org/abs/2607.27090) · [PDF](https://arxiv.org/pdf/2607.27090)
 
 ## 一句话摘要
 
-Large language models are increasingly deployed with persistent personalized context, such as accumulated memory profiles or long conversation histories, that is shared across a user's many requests.
+Personalized large language model (LLM) applications retrieve facts from conversation history to answer new requests.
 
 ## 为什么值得关注
 
@@ -17,16 +17,16 @@ Large language models are increasingly deployed with persistent personalized con
 
 ## 摘要原文
 
-Large language models are increasingly deployed with persistent personalized context, such as accumulated memory profiles or long conversation histories, that is shared across a user's many requests. Production memory systems (e.g., Mem0, MemGPT, and Zep) retrieve a relevant subset of this memory and inject it into the prompt, forcing the serving engine to repeatedly prefill the same content. As the retrieval budget grows, time-to-first-token (TTFT) increases even though the underlying memory is reused across requests. We present InferScale, a GPU-native LLM memory system that replaces repeated prompt prefilling with reusable KV state. InferScale precomputes each memory fact's KV representation, stores it alongside a semantic embedding on the GPU, retrieves relevant facts at serving time, and injects their KV directly into vLLM's paged cache. To support dynamically assembled memories under rotary position embeddings, we introduce Chunked RoPE, which stores keys before rotation and applies their serving-time positions during injection. However, encoding memory facts independently omits the cross-fact context available during joint prefilling. We mitigate this with Context-Window Encoding, which encodes each memory fact together with a small window of preceding conversation context while caching only the target fact's KV. InferScale is implemented through vLLM's KV-connector interface, requiring neither engine modifications nor model fine-tuning. Across three open-weight models on LoCoMo, InferScale keeps TTFT nearly constant as the retrieval budget increases: at k=50 it reduces TTFT by 72-79% (3.6-4.8x), achieves 60.3% accuracy versus 63.3% for Mem0 without serving-time recomputation, and delivers 3.7-4.5x the throughput under concurrent load. Reusable KV state thus decouples memory-conditioned serving latency from retrieved-context size while preserving application quality.
+Personalized large language model (LLM) applications retrieve facts from conversation history to answer new requests. During prefill, the model converts these facts into key-value (KV) states, often repeating work from earlier requests. Prefix caching reuses states when prompts share an identical initial token sequence, but changing fact subsets and ordering limits its effectiveness. We present InferScale, a memory system that colocates a GPU-native semantic index with a KV store to retrieve and inject precomputed fact states directly into the attention cache. Context-Window Encoding mitigates the accuracy loss of encoding facts separately by including preceding conversation context while retaining only each fact's states. Chunked RoPE adjusts the stored keys for their serving positions. InferScale integrates through vLLM's KV-connector interface without engine modifications, model fine-tuning, or serving-time cache recomputation. On LoCoMo, InferScale achieves 1.7-2.2x speedups over Mem0 in query-to-first-token latency at a retrieval budget of 50 facts across three 7-8B models. On Llama-3.1-8B, replacing Mem0's CPU-based Qdrant backend with GPU-native retrieval reduces latency from 117 to 83 ms. Adding KV injection reduces it further to 55 ms. As retrieval grows from 5 to 400 facts, InferScale's engine time-to-first-token rises from 16 to 25 ms. At 400 facts, this is a 13.3x speedup over Mem0's 327 ms. At 50 facts, Context-Window Encoding achieves 60.3% accuracy versus Mem0's 63.3%. These results show that integrating semantic retrieval with reusable inference state reduces the serving cost of persistent memory while retaining useful source context.
 
 ## 质量评分
 
 | 维度 | 得分 |
 |---|---:|
 | relevance | 16 |
-| novelty | 7 |
+| novelty | 6 |
 | rigor | 5 |
-| practical impact | 14 |
+| practical impact | 16 |
 | reproducibility | 2 |
 | credibility | 3 |
 
@@ -39,7 +39,7 @@ Large language models are increasingly deployed with persistent personalized con
 ## 元数据
 
 - 作者：Peter Li, Prashant Pandey
-- 发布：2026-09-30；更新：2026-09-30
+- 发布：2026-09-30；更新：2026-12-03
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

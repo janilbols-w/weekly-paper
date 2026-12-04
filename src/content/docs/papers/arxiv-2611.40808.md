@@ -39,7 +39,7 @@ Autoregressive decoding of mixture-of-experts (MoE) large language models is pre
 ## 元数据
 
 - 作者：Daegun Yoon, Yunki Han, Jinlin Wu, Soohong Ahn, Jiwan Kim, Nameun Kang, Myunghyun Rhee, Donghyeon Yi, Mingoo Kang, Joohyung Kim, Ieryung Park, Minxuan Zhou, Youngpyo Joo, Hoshik Kim, Joonseop Sim
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-11-30；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata
