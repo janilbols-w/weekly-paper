@@ -1,6 +1,6 @@
 ---
 title: "SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization"
-description: "To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together."
+description: "SiblingAttention 在持久化 CTA 内将 prefill 与 decode warpgroups 分别映射到 Tensor Core 和 CUDA Core，并通过非对称片上资源分配与自适应工作块调度，让两类注意力在同一 SM 中并行执行。"
 ---
 
 **评分：53/100** · LLM 高效推理 > Serving 与分布式推理 > Prefill-Decode 解耦
@@ -9,11 +9,11 @@ description: "To improve GPU utilization, modern large language model (LLM) serv
 
 ## 一句话摘要
 
-To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together.
+SiblingAttention 在持久化 CTA 内将 prefill 与 decode warpgroups 分别映射到 Tensor Core 和 CUDA Core，并通过非对称片上资源分配与自适应工作块调度，让两类注意力在同一 SM 中并行执行。
 
 ## 为什么值得关注
 
-待编辑增强。
+该内核针对混合批处理中的执行单元争用，让 prefill 的矩阵计算与 decode 的向量计算互补占用 GPU；其 vLLM 集成结果表明，内核级协同可转化为端到端吞吐和尾部 TTFT 改善。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ To improve GPU utilization, modern large language model (LLM) serving systems le
 - taxonomy keywords: prefill-decode
 - quantitative claim detected
 - no code link detected in metadata
+- 限制：评测限定于 Hopper GPU，主要对比 POD-Attention，且元数据未提供代码；在其他架构、序列长度和请求比例下的收益与调度开销仍需验证。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ To improve GPU utilization, modern large language model (LLM) serving systems le
 - 发布：2026-12-03；更新：2026-12-03
 - 来源：arXiv；Venue：未确认
 - 代码：未发现
-- 阅读深度：metadata
+- 阅读深度：abstract

@@ -1,6 +1,6 @@
 ---
 title: "ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models"
-description: "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated."
+description: "ZenMargin 将 KV 拆为共享尺度的主 FP4 与残差 FP4 两部分，并结合因果中心化、Hadamard 变换和在线间隔门控，使大多数块只读取主分量、仅对接近峰值的块精化；同一布局可直接复用于解码缓存。"
 ---
 
 **评分：55/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
@@ -9,11 +9,11 @@ description: "Long-context LLM serving faces a frustrating trade-off on 4-bit te
 
 ## 一句话摘要
 
-Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated.
+ZenMargin 将 KV 拆为共享尺度的主 FP4 与残差 FP4 两部分，并结合因果中心化、Hadamard 变换和在线间隔门控，使大多数块只读取主分量、仅对接近峰值的块精化；同一布局可直接复用于解码缓存。
 
 ## 为什么值得关注
 
-待编辑增强。
+它尝试在不保留 BF16 后备 KV 缓存的前提下兼顾长上下文检索质量、显存占用和 FP4 Tensor Core 吞吐，为低精度注意力从 prefill 延伸到持续解码提供了完整路径。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: un
 - taxonomy keywords: fp4, fp8, quantization
 - quantitative claim detected
 - code/artifact link detected
+- 限制：结果来自单张 RTX 5090 上的六个开放模型，依赖 NVFP4 支持；摘要所述精度与性能结论仍需在更多硬件、模型及生产混合负载中验证。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: un
 - 发布：2026-11-28；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/wrencanfly/ZenMargin](https://github.com/wrencanfly/ZenMargin)
-- 阅读深度：metadata
+- 阅读深度：abstract

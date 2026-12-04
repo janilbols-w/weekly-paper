@@ -57,10 +57,10 @@
     "no code link detected in metadata"
   ],
   "summary_en": "To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together.",
-  "summary_zh": "",
-  "why_it_matters_zh": "",
-  "limitations_zh": "",
-  "reading_depth": "metadata",
+  "summary_zh": "SiblingAttention 在持久化 CTA 内将 prefill 与 decode warpgroups 分别映射到 Tensor Core 和 CUDA Core，并通过非对称片上资源分配与自适应工作块调度，让两类注意力在同一 SM 中并行执行。",
+  "why_it_matters_zh": "该内核针对混合批处理中的执行单元争用，让 prefill 的矩阵计算与 decode 的向量计算互补占用 GPU；其 vLLM 集成结果表明，内核级协同可转化为端到端吞吐和尾部 TTFT 改善。",
+  "limitations_zh": "评测限定于 Hopper GPU，主要对比 POD-Attention，且元数据未提供代码；在其他架构、序列长度和请求比例下的收益与调度开销仍需验证。",
+  "reading_depth": "abstract",
   "first_seen": "2026-12-04T04:36:22+00:00",
   "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [

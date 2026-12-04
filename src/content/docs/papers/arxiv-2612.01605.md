@@ -1,6 +1,6 @@
 ---
 title: "Prompt-Based Speculative Decoding for Grammatical Error Correction"
-description: "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding."
+description: "该工作面向文法纠错，从输入提示中提取候选片段进行推测解码，并提出按源文本位置消除 n-gram 匹配歧义的 PAN-SD；在解码器式 LLM、三种语言和批量服务设置下系统比较了提示草拟与草拟模型方案。"
 ---
 
 **评分：57/100** · LLM 高效推理 > 模型与算法效率 > 推测解码
@@ -9,11 +9,11 @@ description: "Speculative decoding accelerates LLM inference by drafting tokens 
 
 ## 一句话摘要
 
-Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding.
+该工作面向文法纠错，从输入提示中提取候选片段进行推测解码，并提出按源文本位置消除 n-gram 匹配歧义的 PAN-SD；在解码器式 LLM、三种语言和批量服务设置下系统比较了提示草拟与草拟模型方案。
 
 ## 为什么值得关注
 
-待编辑增强。
+它展示了编辑型任务可利用输入与输出高度重合的结构，在不维护额外草拟模型的情况下加速精确解码，并把提示式推测从单请求实验扩展到批量服务场景。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ Speculative decoding accelerates LLM inference by drafting tokens that the targe
 - taxonomy keywords: speculative decoding
 - quantitative claim detected
 - code/artifact link detected
+- 限制：评测集中于三种语言的文法纠错，收益依赖批大小和输入可复用程度；对开放式生成、更多模型与不同服务硬件的适用性仍需验证。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ Speculative decoding accelerates LLM inference by drafting tokens that the targe
 - 发布：2026-12-01；更新：2026-12-02
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/richardxoldman/gec-speculative-decoding](https://github.com/richardxoldman/gec-speculative-decoding)
-- 阅读深度：metadata
+- 阅读深度：abstract

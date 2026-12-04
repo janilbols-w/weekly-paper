@@ -58,10 +58,10 @@
       "no code link detected in metadata"
     ],
     "summary_en": "To improve GPU utilization, modern large language model (LLM) serving systems leverage hybrid batching and chunked prefill techniques to process prefill and decode requests together.",
-    "summary_zh": "",
-    "why_it_matters_zh": "",
-    "limitations_zh": "",
-    "reading_depth": "metadata",
+    "summary_zh": "SiblingAttention 在持久化 CTA 内将 prefill 与 decode warpgroups 分别映射到 Tensor Core 和 CUDA Core，并通过非对称片上资源分配与自适应工作块调度，让两类注意力在同一 SM 中并行执行。",
+    "why_it_matters_zh": "该内核针对混合批处理中的执行单元争用，让 prefill 的矩阵计算与 decode 的向量计算互补占用 GPU；其 vLLM 集成结果表明，内核级协同可转化为端到端吞吐和尾部 TTFT 改善。",
+    "limitations_zh": "评测限定于 Hopper GPU，主要对比 POD-Attention，且元数据未提供代码；在其他架构、序列长度和请求比例下的收益与调度开销仍需验证。",
+    "reading_depth": "abstract",
     "first_seen": "2026-12-04T04:36:22+00:00",
     "last_seen": "2026-12-04T04:36:22+00:00",
     "featured_weeks": [
@@ -4398,10 +4398,10 @@
       "code/artifact link detected"
     ],
     "summary_en": "Speculative decoding accelerates LLM inference by drafting tokens that the target model verifies in parallel, making the output exactly the same as with standard decoding.",
-    "summary_zh": "",
-    "why_it_matters_zh": "",
-    "limitations_zh": "",
-    "reading_depth": "metadata",
+    "summary_zh": "该工作面向文法纠错，从输入提示中提取候选片段进行推测解码，并提出按源文本位置消除 n-gram 匹配歧义的 PAN-SD；在解码器式 LLM、三种语言和批量服务设置下系统比较了提示草拟与草拟模型方案。",
+    "why_it_matters_zh": "它展示了编辑型任务可利用输入与输出高度重合的结构，在不维护额外草拟模型的情况下加速精确解码，并把提示式推测从单请求实验扩展到批量服务场景。",
+    "limitations_zh": "评测集中于三种语言的文法纠错，收益依赖批大小和输入可复用程度；对开放式生成、更多模型与不同服务硬件的适用性仍需验证。",
+    "reading_depth": "abstract",
     "first_seen": "2026-12-03T04:43:41+00:00",
     "last_seen": "2026-12-04T04:36:22+00:00",
     "featured_weeks": [
@@ -8954,10 +8954,10 @@
       "no code link detected in metadata"
     ],
     "summary_en": "Low-rank adapters turn one base model into thousands of cheap task- or user-specific variants, and serving those variants concurrently on shared accelerators (multi-LoRA serving) has become its own systems problem.",
-    "summary_zh": "",
-    "why_it_matters_zh": "",
-    "limitations_zh": "",
-    "reading_depth": "metadata",
+    "summary_zh": "该研究以统一的 25 项框架审计 62 篇 Multi-LoRA 服务论文，揭示同名 vLLM 基线、适配器规模、工作负载和可获取制品之间存在显著差异，并发布编码语料与公开适配器普查，为共享基准提出改进方向。",
+    "why_it_matters_zh": "它说明 Multi-LoRA 系统的吞吐提升常因基线定义不一而不可直接比较，同时指出带适配器标识的真实请求轨迹和可复现实验制品仍然稀缺，可帮助研究者和平台团队设计更可信的服务评测。",
+    "limitations_zh": "结论依赖论文报告和公开仓库的可见信息，未复现各系统的性能，也未提出新的服务实现；公开适配器下载分布不能等同于生产请求分布。",
+    "reading_depth": "abstract",
     "first_seen": "2026-12-01T04:43:53+00:00",
     "last_seen": "2026-12-04T04:36:22+00:00",
     "featured_weeks": [
@@ -14923,10 +14923,10 @@
       "no code link detected in metadata"
     ],
     "summary_en": "Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads.",
-    "summary_zh": "",
-    "why_it_matters_zh": "",
-    "limitations_zh": "",
-    "reading_depth": "metadata",
+    "summary_zh": "Glimpse 利用草拟模型的注意力分数筛选验证阶段需要加载的前缀 KV 块：先执行选择性加载的有损验证，再周期性进行完整注意力复核以恢复目标模型的贪心输出，并为边缘 NPU 增加片上重要性选择单元。",
+    "why_it_matters_zh": "该方案把推测解码的瓶颈从计算量进一步定位到长上下文 KV 读取带宽，通过算法与硬件协同减少验证流量，为移动端长上下文推理提供了可落地的优化方向。",
+    "limitations_zh": "方案依赖专用边缘 NPU 扩展和草拟注意力作为重要性代理，且元数据未提供代码；在其他硬件、模型、工作负载及不同选择策略下的稳健性仍需验证。",
+    "reading_depth": "abstract",
     "first_seen": "2026-12-02T04:43:53+00:00",
     "last_seen": "2026-12-04T04:36:22+00:00",
     "featured_weeks": [
@@ -16079,10 +16079,10 @@
       "code/artifact link detected"
     ],
     "summary_en": "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated.",
-    "summary_zh": "",
-    "why_it_matters_zh": "",
-    "limitations_zh": "",
-    "reading_depth": "metadata",
+    "summary_zh": "ZenMargin 将 KV 拆为共享尺度的主 FP4 与残差 FP4 两部分，并结合因果中心化、Hadamard 变换和在线间隔门控，使大多数块只读取主分量、仅对接近峰值的块精化；同一布局可直接复用于解码缓存。",
+    "why_it_matters_zh": "它尝试在不保留 BF16 后备 KV 缓存的前提下兼顾长上下文检索质量、显存占用和 FP4 Tensor Core 吞吐，为低精度注意力从 prefill 延伸到持续解码提供了完整路径。",
+    "limitations_zh": "结果来自单张 RTX 5090 上的六个开放模型，依赖 NVFP4 支持；摘要所述精度与性能结论仍需在更多硬件、模型及生产混合负载中验证。",
+    "reading_depth": "abstract",
     "first_seen": "2026-12-02T04:43:53+00:00",
     "last_seen": "2026-12-04T04:36:22+00:00",
     "featured_weeks": [

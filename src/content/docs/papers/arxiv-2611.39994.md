@@ -1,6 +1,6 @@
 ---
 title: "Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding"
-description: "Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads."
+description: "Glimpse 利用草拟模型的注意力分数筛选验证阶段需要加载的前缀 KV 块：先执行选择性加载的有损验证，再周期性进行完整注意力复核以恢复目标模型的贪心输出，并为边缘 NPU 增加片上重要性选择单元。"
 ---
 
 **评分：57/100** · LLM 高效推理 > 模型与算法效率 > 推测解码
@@ -9,11 +9,11 @@ description: "Large language models (LLMs) deployed on edge devices face a sever
 
 ## 一句话摘要
 
-Large language models (LLMs) deployed on edge devices face a severe memory-bandwidth bottleneck during autoregressive decoding, which is further worsened by the ever-growing KV cache of emerging agentic workloads.
+Glimpse 利用草拟模型的注意力分数筛选验证阶段需要加载的前缀 KV 块：先执行选择性加载的有损验证，再周期性进行完整注意力复核以恢复目标模型的贪心输出，并为边缘 NPU 增加片上重要性选择单元。
 
 ## 为什么值得关注
 
-待编辑增强。
+该方案把推测解码的瓶颈从计算量进一步定位到长上下文 KV 读取带宽，通过算法与硬件协同减少验证流量，为移动端长上下文推理提供了可落地的优化方向。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ Large language models (LLMs) deployed on edge devices face a severe memory-bandw
 - taxonomy keywords: draft model, speculative decoding
 - quantitative claim detected
 - no code link detected in metadata
+- 限制：方案依赖专用边缘 NPU 扩展和草拟注意力作为重要性代理，且元数据未提供代码；在其他硬件、模型、工作负载及不同选择策略下的稳健性仍需验证。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ Large language models (LLMs) deployed on edge devices face a severe memory-bandw
 - 发布：2026-11-29；更新：2026-12-01
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
-- 阅读深度：metadata
+- 阅读深度：abstract

@@ -1,6 +1,6 @@
 ---
 title: "How Are Multi-Adapter LLM Serving Systems Evaluated? An Empirical Study of Baselines, Workloads and Artifacts in 62 Multi-LoRA Serving Papers"
-description: "Low-rank adapters turn one base model into thousands of cheap task- or user-specific variants, and serving those variants concurrently on shared accelerators (multi-LoRA serving) has become its own systems problem."
+description: "该研究以统一的 25 项框架审计 62 篇 Multi-LoRA 服务论文，揭示同名 vLLM 基线、适配器规模、工作负载和可获取制品之间存在显著差异，并发布编码语料与公开适配器普查，为共享基准提出改进方向。"
 ---
 
 **评分：60/100** · AI 基础设施 > 服务平台 > Serving Engine 与 Runtime
@@ -9,11 +9,11 @@ description: "Low-rank adapters turn one base model into thousands of cheap task
 
 ## 一句话摘要
 
-Low-rank adapters turn one base model into thousands of cheap task- or user-specific variants, and serving those variants concurrently on shared accelerators (multi-LoRA serving) has become its own systems problem.
+该研究以统一的 25 项框架审计 62 篇 Multi-LoRA 服务论文，揭示同名 vLLM 基线、适配器规模、工作负载和可获取制品之间存在显著差异，并发布编码语料与公开适配器普查，为共享基准提出改进方向。
 
 ## 为什么值得关注
 
-待编辑增强。
+它说明 Multi-LoRA 系统的吞吐提升常因基线定义不一而不可直接比较，同时指出带适配器标识的真实请求轨迹和可复现实验制品仍然稀缺，可帮助研究者和平台团队设计更可信的服务评测。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ Low-rank adapters turn one base model into thousands of cheap task- or user-spec
 - taxonomy keywords: inference engine, llm serving, model serving
 - quantitative claim detected
 - no code link detected in metadata
+- 限制：结论依赖论文报告和公开仓库的可见信息，未复现各系统的性能，也未提出新的服务实现；公开适配器下载分布不能等同于生产请求分布。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ Low-rank adapters turn one base model into thousands of cheap task- or user-spec
 - 发布：2026-11-30；更新：2026-11-30
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
-- 阅读深度：metadata
+- 阅读深度：abstract

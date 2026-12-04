@@ -58,10 +58,10 @@
     "code/artifact link detected"
   ],
   "summary_en": "Long-context LLM serving faces a frustrating trade-off on 4-bit tensor cores: uniform 4-bit attention degrades long-range retrieval, while selective FP16 fallback forces systems to keep a full-precision KV cache and leaves decoding unaccelerated.",
-  "summary_zh": "",
-  "why_it_matters_zh": "",
-  "limitations_zh": "",
-  "reading_depth": "metadata",
+  "summary_zh": "ZenMargin 将 KV 拆为共享尺度的主 FP4 与残差 FP4 两部分，并结合因果中心化、Hadamard 变换和在线间隔门控，使大多数块只读取主分量、仅对接近峰值的块精化；同一布局可直接复用于解码缓存。",
+  "why_it_matters_zh": "它尝试在不保留 BF16 后备 KV 缓存的前提下兼顾长上下文检索质量、显存占用和 FP4 Tensor Core 吞吐，为低精度注意力从 prefill 延伸到持续解码提供了完整路径。",
+  "limitations_zh": "结果来自单张 RTX 5090 上的六个开放模型，依赖 NVFP4 支持；摘要所述精度与性能结论仍需在更多硬件、模型及生产混合负载中验证。",
+  "reading_depth": "abstract",
   "first_seen": "2026-12-02T04:43:53+00:00",
   "last_seen": "2026-12-04T04:36:22+00:00",
   "featured_weeks": [
