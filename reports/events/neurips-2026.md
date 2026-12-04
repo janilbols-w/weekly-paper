@@ -1,28 +1,29 @@
 ---
 title: "NeurIPS 2026 · 高效推理与 AI Infra 精选"
-description: "NeurIPS 2026 官方 Downloads 与虚拟会场当前开放 9,145 个独立 poster 条目，覆盖主会及相关 track；11 月 4 日又公布 MLRC 2026 track 的 16 篇录用论文。本页保留完整主 poster 标题语料，MLRC 则作为独立 program 更新记录，不混入既有主论文评分池。"
+description: "NeurIPS 2026 已进入三地会期：Sydney 于 12 月 6 日开始，Atlanta 和 Paris 于 12 月 9 日开始，最后一批 workshop 于 12 月 13 日结束。官方 Downloads 当前列出 9,276 个活动入口；采集器去重得到 9,142 个主 poster 条目，其中 155 篇与 LLM 高效推理或 AI Infra 直接相关，11 篇精选保持不变。"
 ---
 
 > **2026-12-06 — 2026-12-13 · Sydney, Australia / Atlanta, United States / Paris, France**
-> 状态：<span class="event-status event-status--upcoming"><span aria-hidden="true">🟡</span> 即将举行</span> · 相关论文 149 篇 · 精选 11 篇 · 更新于 2026-11-06
+> 状态：<span class="event-status event-status--upcoming"><span aria-hidden="true">🟡</span> 即将举行</span> · 相关论文 155 篇 · 精选 11 篇 · 更新于 2026-12-04
 
 [会议官网](https://neurips.cc/Conferences/2026) · [会议议程](https://neurips.cc/Downloads/2026) · [官方录用列表](https://neurips.cc/Downloads/2026)
 
 ## 一分钟结论
 
-NeurIPS 2026 官方 Downloads 与虚拟会场当前开放 9,145 个独立 poster 条目，覆盖主会及相关 track；11 月 4 日又公布 MLRC 2026 track 的 16 篇录用论文。本页保留完整主 poster 标题语料，MLRC 则作为独立 program 更新记录，不混入既有主论文评分池。
+NeurIPS 2026 已进入三地会期：Sydney 于 12 月 6 日开始，Atlanta 和 Paris 于 12 月 9 日开始，最后一批 workshop 于 12 月 13 日结束。官方 Downloads 当前列出 9,276 个活动入口；采集器去重得到 9,142 个主 poster 条目，其中 155 篇与 LLM 高效推理或 AI Infra 直接相关，11 篇精选保持不变。
 
-本届高效推理方向聚集在 KV Cache、长上下文 sparse attention、推测解码、量化、diffusion LM、多模型路由和 agent serving。MLRC 新名单侧重可复现性、证据审计与 benchmark reliability；虽有 min-p sampling、web-agent reliability 和 agentic code auditing 等邻近主题，但没有足够直接的高效推理/AI Infra 论文需要突破现有精选阈值。
+会前最强的工程信号是算法与系统议程已合流：主会论文覆盖 KV Cache、长上下文 sparse attention、推测解码、量化、diffusion LM、多模型路由和 agent serving；同周 workshop 又把 agent runtime、分布式训练、边端推理、kernel 生成和 AI-for-chip 设计连成完整基础设施链路。
 
 ## 当前阶段
 
-本次新增命中 `program_released`。NeurIPS 官方博客于 11 月 4 日公布 MLRC 2026 track 的 16 篇录用论文；这些论文均先由 TMLR 录用，再由 MLRC 做 compatibility review，将于 12 月 10 日 Sydney poster session 展示。本轮只记录 track 名单、机制与议程，不把 16 篇论文重复计入 9,145 个主 poster 语料，也不因标题邻近而新增全文精选。
+本次新增命中 `event_week`。RUN_DATE 为 12 月 4 日，已进入 Sydney 开始前 3 天的触发窗口；官方要求三地日程在 12 月 2 日前定稿。本轮重抓主 poster 语料，相关集合由 149 篇增至 155 篇，但新增条目均未超过现有精选证据阈值，因此不扩大 PDF 深读范围；官方尚未公布本届主会奖项结果，不触发 `awards_released`。
 
 ## 会议规模
 
 | 指标 | 官方数据 |
 |---|---:|
-| 官方 Poster 条目 | 9145 |
+| 官方 Poster 条目 | 9142 |
+| Downloads Events | 9276 |
 | Accepted Workshops | 102 |
 | Accepted Tutorials | 19 |
 | Invited Speakers | 13 |
@@ -36,15 +37,15 @@ NeurIPS 2026 官方 Downloads 与虚拟会场当前开放 9,145 个独立 poster
 | [Invited Talk — Building AI under constraint](https://blog.neurips.cc/2026/10/25/neurips-2026-invited-speaker-topics/) | 2026-12-11 10:30 local time |
 | [Invited Talk — AI data centers, communities and energy grids](https://blog.neurips.cc/2026/10/25/neurips-2026-invited-speaker-topics/) | 2026-12-11 09:00 local time |
 | [Invited Talk — Building an industrial learning loop](https://blog.neurips.cc/2026/10/25/neurips-2026-invited-speaker-topics/) | 2026-12-08 09:00 local time |
-| [DiffuLM — Diffusion Language Models](https://7amin.github.io/diffulm-neurips2026/) | 2026-12-12 |
-| [On-Device Intelligence](https://odi2026.github.io/) | 2026-12-11/12（待定） |
-| [Machine Learning for Systems](https://mlforsystems.org/) | 2026-12-11/12（待定） |
-| [CODEC-FM — Collaborative, Open, and Decentralized Training](https://collaborative-open-decentralized-fomo.github.io/) | 2026-12-11/12（待定） |
-| [AgenticOS](https://agentic-fmos.github.io/) | 2026-12-12 |
+| [DiffuLM — Diffusion Language Models](https://7amin.github.io/diffulm-neurips2026/) | 2026-12-11 |
+| [On-Device Intelligence](https://odi2026.github.io/) | 2026-12-12 |
+| [Machine Learning for Systems](https://mlforsystems.org/) | 2026-12-12 |
+| [CODEC-FM — Collaborative, Open, and Decentralized Training](https://collaborative-open-decentralized-fomo.github.io/) | 2026-12-11 |
+| [AgenticOS](https://agentic-fmos.github.io/) | 2026-12-11 |
 | [LIGHT — Lightweight Trustworthy Foundation Models](https://almaai-disi-unibo.github.io/neurips2026-light-smallModels/) | 2026-12-12/13（待定） |
 | [AI for Chip Design](https://neurips-ai-for-chip-design-2026.github.io/) | 2026-12-12 |
-| [AXIOM — Foundations of Efficient Deep Learning](https://axiom-neurips2026.github.io/) | 2026-12-12 |
-| [Resource-Aware Agentic AI](https://resource-aware-workshop.github.io/) | 2026-12-12/13（待定） |
+| [AXIOM — Foundations of Efficient Deep Learning](https://axiom-neurips2026.github.io/) | 2026-12-13 |
+| [Resource-Aware Agentic AI](https://resource-aware-workshop.github.io/) | 2026-12-13 |
 
 ## 精选论文
 
@@ -146,7 +147,7 @@ Primus Projection 用单卡或子节点 microbenchmark 锚定计算与局部通�
 
 ### 9. [TokenRouter: Efficient Serving System for Token-Level LLM Routing](https://neurips.cc/virtual/2026/poster/152140)
 
-**51/100 · AI 基础设施 > 服务平台 > Gateway、路由与弹性 · Official poster program**
+**52/100 · AI 基础设施 > 服务平台 > Gateway、路由与弹性 · Official poster program**
 
 TokenRouter 将 token-level routing 拆成“request-centric 编程、model-centric 执行”：开发者只写单请求的 route/send/receive 逻辑，runtime 为每个模型运行异步 subserver，并用延迟批处理缓解 step 不同步和 batch admission 等待。
 
@@ -184,21 +185,21 @@ Vortex 以 Python 内嵌 vFlow 和 page-centric vTensor 表达稀疏 Attention�
 
 | 三级技术路径 | 论文数 |
 |---|---:|
-| 量化与低精度 | 38 |
+| 量化与低精度 | 39 |
 | Attention 与 KV Cache | 36 |
-| 压缩、稀疏与蒸馏 | 23 |
-| 推测解码 | 23 |
-| Serving Engine 与 Runtime | 7 |
+| 压缩、稀疏与蒸馏 | 24 |
+| 推测解码 | 24 |
+| Serving Engine 与 Runtime | 9 |
+| 编译器与计算图优化 | 4 |
 | Kernel 与算子融合 | 4 |
-| 编译器与计算图优化 | 3 |
+| Batching 与请求调度 | 3 |
 | Gateway、路由与弹性 | 3 |
 | 分布式训练与 Checkpoint | 2 |
 | MoE 路由与专家优化 | 2 |
-| Batching 与请求调度 | 2 |
 | 硬件感知与边缘推理 | 2 |
-| 网络、RDMA 与互联 | 2 |
 | 可观测性与 Benchmark | 1 |
 | 缓存、换入换出与内存管理 | 1 |
+| 网络、RDMA 与互联 | 1 |
 
 ## 全部相关论文
 
@@ -206,128 +207,129 @@ Vortex 以 Python 内嵌 vFlow 和 page-centric vTensor 表达稀疏 Attention�
 |---|---|---|---:|
 | [Dooly: Configuration-Agnostic, Redundancy-Aware Profiling for LLM Inference Simulation](https://neurips.cc/virtual/2026/poster/153452) | Official poster program | AI 基础设施 > 服务平台 > 可观测性与 Benchmark | 64 |
 | [AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems](https://neurips.cc/virtual/2026/poster/155404) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 63 |
+| [Reformulating KV Cache Eviction Problem for Long-Context LLM Inference](https://neurips.cc/virtual/2026/poster/153767) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 62 |
 | [SplitZip: Ultra Fast Lossless KV Compression for Disaggregated LLM Serving](https://neurips.cc/virtual/2026/poster/148973) | Official poster program | AI 基础设施 > 集群与资源系统 > 网络、RDMA 与互联 | 61 |
 | [Geometry-Aware Online Scheduling for LLM Serving: From Theoretical Bound to System Practice](https://neurips.cc/virtual/2026/poster/150070) | Official poster program | LLM 高效推理 > Serving 与分布式推理 > Batching 与请求调度 | 61 |
-| [Verigrad: Verification-Driven Multi-Agent GPU Kernel Generation for High-Order MLIP Derivatives](https://neurips.cc/virtual/2026/poster/152112) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合 | 60 |
+| [ADKV: A Low-Overhead Adaptive Delta Quantization for KV Cache in LLM Inference](https://neurips.cc/virtual/2026/poster/150885) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 61 |
 | [SEED: Self-Speculative Decoding via Implicit Encoder–Decoder](https://neurips.cc/virtual/2026/poster/153117) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 60 |
+| [MoBiQuant: Mixture-of-Bits Quantization for Token-Adaptive Any-Precision LLM](https://neurips.cc/virtual/2026/poster/152455) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 60 |
 | [Accelerating Long-Context LLM Prefill via Layer-wise Progressive Token Pruning in Local Deployment](https://neurips.cc/virtual/2026/poster/154875) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 60 |
+| [SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference](https://neurips.cc/virtual/2026/poster/150897) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 59 |
+| [Rethinking Latency Denial-of-Service: Attack the LLM Serving Framework, Not the Model](https://neurips.cc/virtual/2026/poster/153221) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 59 |
+| [TwinPrune: Density-Aware Two-Phase Token Pruning for Vision-Language Models](https://neurips.cc/virtual/2026/poster/151130) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 58 |
+| [ResKV: Residual-based Channel-wise Unstructured Pruning for KV Cache Compression](https://neurips.cc/virtual/2026/poster/152894) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 58 |
+| [Pacing Branch Parallelism in LLM Serving](https://neurips.cc/virtual/2026/poster/149213) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 58 |
 | [EfficientRollout: System-Aware Self-Speculative Decoding for RL Rollouts](https://neurips.cc/virtual/2026/poster/155143) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 58 |
-| [Reformulating KV Cache Eviction Problem for Long-Context LLM Inference](https://neurips.cc/virtual/2026/poster/153767) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 57 |
+| [DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving](https://neurips.cc/virtual/2026/poster/148193) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 58 |
+| [Verigrad: Verification-Driven Multi-Agent GPU Kernel Generation for High-Order MLIP Derivatives](https://neurips.cc/virtual/2026/poster/152112) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合 | 57 |
+| [SiliconBench: Speed, Memory, and Fidelity for LLM Serving on Unified-Memory Desktops](https://neurips.cc/virtual/2026/poster/139658) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 57 |
+| [SPHQuant: Efficient Extreme Low Bit Weight Quantization for Vision-Language Models](https://neurips.cc/virtual/2026/poster/150740) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 57 |
+| [FlexMoE: Learning One-for-All Multi-Budget Expert Pruning for Flexible MoE Deployment](https://neurips.cc/virtual/2026/poster/151034) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 57 |
 | [Efficient Agentic GPU Kernel Optimization with a Compact Domain-Specific Language and Speed-of-Light Guidance](https://neurips.cc/virtual/2026/poster/148269) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合 | 57 |
 | [VideoMLA: Low-Rank Latent KV Cache for Minute-Scale Autoregressive Video Diffusion](https://neurips.cc/virtual/2026/poster/153411) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 56 |
+| [Verification-Aware Training for Speculative Decoding](https://neurips.cc/virtual/2026/poster/149396) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 56 |
+| [TreeGraft: Adaptive Multi-Drafter Grafting for Tree-Based Speculative Decoding](https://neurips.cc/virtual/2026/poster/151038) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 56 |
 | [Tackling the Data-Parallel Load Balancing Bottleneck in LLM Serving: Practical Online Routing at Scale](https://neurips.cc/virtual/2026/poster/155325) | Official poster program | AI 基础设施 > 服务平台 > Gateway、路由与弹性 | 56 |
+| [OSCAR: Offline Spectral Covariance-Aware Rotation for 2-bit KV Cache Quantization](https://neurips.cc/virtual/2026/poster/154658) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 56 |
+| [More Value per Key: Asymmetric Sparse Attention for Faster LLM Decoding](https://neurips.cc/virtual/2026/poster/155905) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 56 |
 | [Learning Cost-Efficient Autoscaling for Latency-Constrained Disaggregated LLM Serving](https://neurips.cc/virtual/2026/poster/148443) | Official poster program | AI 基础设施 > 服务平台 > Gateway、路由与弹性 | 56 |
 | [DropKV: Decoupling Residual-Output Perturbation for Near-Optimal KV-Cache Eviction](https://neurips.cc/virtual/2026/poster/152246) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 56 |
-| [Comp$^2$VLM: A Hybrid Framework Combining Quantization and Lossless Compression for Efficient Vision-Language Models](https://neurips.cc/virtual/2026/poster/153373) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 56 |
 | [Capricorn: Highly Efficient and Secure Mixture of Experts Inference Framework](https://neurips.cc/virtual/2026/poster/152572) | Official poster program | LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化 | 56 |
+| [Breaking Modality Heterogeneity in Low-Bit Quantization for Large Vision-Language Models](https://neurips.cc/virtual/2026/poster/153382) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 56 |
 | [BMAttn: Block-Aligned Mixed-Precision Attention Quantization for LLM Inference](https://neurips.cc/virtual/2026/poster/152092) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 56 |
-| [ADKV: A Low-Overhead Adaptive Delta Quantization for KV Cache in LLM Inference](https://neurips.cc/virtual/2026/poster/150885) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 56 |
 | [Structure, Subspace and System: Push the Real Limit of Extremely Low-Bit Quantization for MoE-LLMs](https://neurips.cc/virtual/2026/poster/153046) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 55 |
-| [SiliconBench: Speed, Memory, and Fidelity for LLM Inference on Apple Silicon](https://neurips.cc/virtual/2026/poster/139658) | Official poster program | AI 基础设施 > 集群与资源系统 > 网络、RDMA 与互联 | 55 |
 | [MoEZip: Routing-Aware KV Cache Compression for Sparse Mixture-of-Experts LLMs](https://neurips.cc/virtual/2026/poster/152692) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 55 |
-| [MoBiQuant: Mixture-of-Bits Quantization for Token-Adaptive Any-Precision LLM](https://neurips.cc/virtual/2026/poster/152455) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 55 |
+| [Intent-Aware Caching for Efficient LLM Serving](https://neurips.cc/virtual/2026/poster/150630) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 55 |
+| [Comp$^2$VLM: A Hybrid Framework Combining Quantization and Lossless Compression for Efficient Vision-Language Models](https://neurips.cc/virtual/2026/poster/153373) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 55 |
+| [CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs](https://neurips.cc/virtual/2026/poster/152287) | Official poster program | LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化 | 55 |
 | [Beyond the Trial-and-Error Loop: Hybrid Projection and Automated Tuning for Distributed Training](https://neurips.cc/virtual/2026/poster/150603) | Official poster program | AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint | 55 |
+| [SwiftVLM: Efficient Vision-Language Model Inference via Cross-Layer Token Bypass](https://neurips.cc/virtual/2026/poster/150961) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 54 |
 | [SpecBlock: Block-Iterative Speculative Decoding with Dynamic Tree Drafting](https://neurips.cc/virtual/2026/poster/150056) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 54 |
-| [Rethinking Latency Denial-of-Service: Attack the LLM Serving Framework, Not the Model](https://neurips.cc/virtual/2026/poster/153221) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 54 |
 | [KV-PRM: Efficient Process Reward Modeling via KV-Cache Transfer for Multi-Agent Test-Time Scaling](https://neurips.cc/virtual/2026/poster/150635) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 54 |
-| [GRINQH: Graded Input-based Quantization Hierarchy for Efficient LLM Generation](https://neurips.cc/virtual/2026/poster/154466) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 54 |
-| [FlexMoE: One-for-All Nested Intra-Expert Pruning for MoE Language Models](https://neurips.cc/virtual/2026/poster/151034) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 54 |
-| [CoQuant: Covariance-Aware Rotation for 2-bit KV Cache Quantization](https://neurips.cc/virtual/2026/poster/154658) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 54 |
+| [GRINQH: Graded Input-dependent Quantization Hierarchy for Efficient LLM Generation](https://neurips.cc/virtual/2026/poster/154466) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 54 |
 | [CATS: Acceptance-Oriented Critical Token Adaptive Selection for Multimodal Speculative Decoding](https://neurips.cc/virtual/2026/poster/154883) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 54 |
-| [TwinPrune: Density-Aware Two-Phase Token Pruning for Vision-Language Models](https://neurips.cc/virtual/2026/poster/151130) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 53 |
+| [Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation](https://neurips.cc/virtual/2026/poster/150322) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 54 |
+| [nnTrace: Detecting and Localizing Silent Bugs in Distributed Training](https://neurips.cc/virtual/2026/poster/154832) | Official poster program | AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint | 53 |
 | [TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks](https://neurips.cc/virtual/2026/poster/156097) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 53 |
 | [Training Transformers for KV-Cache Compressibility](https://neurips.cc/virtual/2026/poster/150358) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 53 |
 | [Token Filtering: Online Attention Pruning via KV Similarity for Efficient LLM Inference](https://neurips.cc/virtual/2026/poster/152587) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 53 |
-| [SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding](https://neurips.cc/virtual/2026/poster/155523) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 53 |
-| [ResKV: Residual-based Channel-wise Unstructured Pruning for KV Cache Compression](https://neurips.cc/virtual/2026/poster/152894) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 53 |
-| [Pacing Branch Parallelism in LLM Serving](https://neurips.cc/virtual/2026/poster/149213) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 53 |
+| [SP$^2$ec: Adaptive Self-Speculative Decoding for Vision-Language Models](https://neurips.cc/virtual/2026/poster/150441) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 53 |
+| [PSD: Pushing the Pareto Frontier of Diffusion LLMs via Parallel Speculative Decoding](https://neurips.cc/virtual/2026/poster/150134) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 53 |
 | [OxyGen: Unified KV Cache Management for VLA Inference under Multi-Task Parallelism](https://neurips.cc/virtual/2026/poster/149556) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 53 |
 | [On the Efficiency of Structured Pruning in Small Language Model Pretraining](https://neurips.cc/virtual/2026/poster/154468) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 53 |
 | [KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG](https://neurips.cc/virtual/2026/poster/149014) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 53 |
 | [InQuant: In-Place Mixed-Precision KV Cache Quantization via Saliency-Aware Neighbor-Slot Reuse](https://neurips.cc/virtual/2026/poster/155795) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 53 |
-| [Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference](https://neurips.cc/virtual/2026/poster/152899) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 53 |
 | [Efficient Serving for Dynamic Agent Workflows with Prediction-based KV-Cache Management](https://neurips.cc/virtual/2026/poster/151165) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 53 |
-| [DisSparse: Pipelined Top-$p$ Sparse Attention for Long-Context LLM Serving](https://neurips.cc/virtual/2026/poster/148193) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 53 |
 | [Demystifying Numerical Errors in LLM Inference: Achieving Reproducible Inference for Mission-Critical Tasks with HEAL](https://neurips.cc/virtual/2026/poster/155629) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 53 |
+| [TokenRouter: Efficient Serving System for Token-Level LLM Routing](https://neurips.cc/virtual/2026/poster/152140) | Official poster program | AI 基础设施 > 服务平台 > Gateway、路由与弹性 | 52 |
+| [Task-Aware KV Cache Compression for LLM Agents via Utility-Driven Step Pruning](https://neurips.cc/virtual/2026/poster/155521) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 52 |
 | [TALON: Confidence-Aware Speculative Decoding with Adaptive Token Trees](https://neurips.cc/virtual/2026/poster/151232) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 52 |
 | [SimSD: Simple Speculative Decoding in Diffusion Language Models](https://neurips.cc/virtual/2026/poster/153145) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 52 |
 | [SVDP: Training-Free Contextual Sparsity Predictors for Fast LLM Inference](https://neurips.cc/virtual/2026/poster/150863) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 52 |
-| [SPHQuant: Efficient extreme low bit weight quantization for Vision-Language Models](https://neurips.cc/virtual/2026/poster/150740) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 52 |
-| [SP$^2$ec: Adaptive Self-Speculative Decoding for Vision-Language Models](https://neurips.cc/virtual/2026/poster/150441) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 52 |
 | [RankVQ: Low-Rank Parameterized Commutative Vector Quantization for KV Cache Compression](https://neurips.cc/virtual/2026/poster/148642) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 52 |
 | [Performance-Driven Policy Optimization for Speculative Decoding with Adaptive Windowing](https://neurips.cc/virtual/2026/poster/150209) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 52 |
-| [FFTSparse: Relative-Position Correlation Guided Sparse Attention for Long-Context Language Models](https://neurips.cc/virtual/2026/poster/149510) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 52 |
 | [EAT: Eviction-Aware Training for Long-Context LLM Inference on Edge Devices](https://neurips.cc/virtual/2026/poster/155582) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 52 |
-| [BiLoCo: Binary Low-Rank Corrections for LLM FP4 Decode](https://neurips.cc/virtual/2026/poster/149418) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 52 |
 | [AlphaQ: Calibration-Free Bit Allocation for Mixture-of-Experts Quantization](https://neurips.cc/virtual/2026/poster/150665) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 52 |
-| [Alignment Collapse Under KV Cache Quantization: Diagnosis and Mitigation](https://neurips.cc/virtual/2026/poster/150322) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 52 |
-| [Verification-Aware Training for Speculative Decoding](https://neurips.cc/virtual/2026/poster/149396) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 51 |
 | [TriSpec: Ternary Speculative Decoding via Lightweight Proxy Verification](https://neurips.cc/virtual/2026/poster/152166) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 51 |
-| [TreeGraft: Adaptive Multi-Drafter Grafting for Tree-Based Speculative Decoding](https://neurips.cc/virtual/2026/poster/151038) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 51 |
-| [TokenRouter: Efficient Serving System for Token-Level LLM Routing](https://neurips.cc/virtual/2026/poster/152140) | Official poster program | AI 基础设施 > 服务平台 > Gateway、路由与弹性 | 51 |
+| [SpectralKV: Redundancy-Aware KV Cache Compression via Spectral Coreset Selection](https://neurips.cc/virtual/2026/poster/148958) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 51 |
 | [RheoSampling: Resolving the One-Hot Dilemma in Stochastic Dynamic-Tree Speculative Decoding](https://neurips.cc/virtual/2026/poster/152884) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 51 |
-| [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](https://neurips.cc/virtual/2026/poster/148158) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 51 |
 | [Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs](https://neurips.cc/virtual/2026/poster/151646) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 51 |
-| [LaCache: Robust Semantic Caching for LLM Serving](https://neurips.cc/virtual/2026/poster/152812) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 51 |
-| [Keep or Preempt? Termination-Aware Scheduling for LLM Serving with Speculative Decoding](https://neurips.cc/virtual/2026/poster/152245) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 51 |
 | [HyperVAttention: Efficient Sparse Attention with Spatio-Temporal Clustering for Video Diffusion](https://neurips.cc/virtual/2026/poster/153122) | Official poster program | LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理 | 51 |
-| [Breaking Modality Heterogeneity in Low-Bit Quantization for Large Vision-Language Models](https://neurips.cc/virtual/2026/poster/153382) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 51 |
 | [iCATS: Fast Video Generation via Interaction-Aware Sparse Attention and Timestep-Adaptive Sparsity](https://neurips.cc/virtual/2026/poster/152851) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 50 |
+| [When Calibration Data Matter in Sub-4-Bit Language Model Quantization](https://neurips.cc/virtual/2026/poster/148347) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 50 |
 | [To Copy or Not to Copy: Controlling Speculative Decoding via Intrinsic Model Signals](https://neurips.cc/virtual/2026/poster/152547) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 50 |
 | [The Silent Hyperparameter: Quantifying the Impact of Inference Backends on LLM Reproducibility](https://neurips.cc/virtual/2026/poster/155935) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 50 |
-| [SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference](https://neurips.cc/virtual/2026/poster/150897) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 50 |
+| [SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding](https://neurips.cc/virtual/2026/poster/155523) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 50 |
 | [PatchKV: Weight Space Compensation of KV Cache](https://neurips.cc/virtual/2026/poster/150775) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 50 |
 | [PISA: Piecewise Sparse Attention Is Wiser for Efficient Diffusion Transformers](https://neurips.cc/virtual/2026/poster/150938) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 50 |
-| [Intent-Aware Caching for Efficient LLM Serving](https://neurips.cc/virtual/2026/poster/150630) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 50 |
+| [OCTOPUS: Optimized KV Cache for Transformers via Octahedral Parametrization Under optimal Squared error quantization](https://neurips.cc/virtual/2026/poster/152912) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 50 |
+| [LaCache: Robust Semantic Caching for LLM Serving](https://neurips.cc/virtual/2026/poster/152812) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 50 |
 | [Global Importance Estimation for KV Cache Eviction](https://neurips.cc/virtual/2026/poster/153209) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 50 |
+| [Fractional Power-of-Two Quantization for Efficient and Effective Multiplier-Free LLM Inference](https://neurips.cc/virtual/2026/poster/152899) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 50 |
 | [EchoKV: Efficient KV Cache Compression via Similarity-Based Reconstruction](https://neurips.cc/virtual/2026/poster/152942) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 50 |
 | [Cross-Model KV Cache Transfer in LLM Families: A Closed-Form Linear Mapping for Prefill Reuse](https://neurips.cc/virtual/2026/poster/153772) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 50 |
-| [CECAR: Cache & Expert Co-Aware Routing Accelerates On-Device Inference of MoE LLMs](https://neurips.cc/virtual/2026/poster/152287) | Official poster program | LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化 | 50 |
 | [VAR-Q: Tuning-free KV Cache Quantization for Visual Autoregressive Image and Video Generation](https://neurips.cc/virtual/2026/poster/151186) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 49 |
 | [TritonTune: LLM-Guided Multi-Agent Optimization of GPU Kernel Configurations](https://neurips.cc/virtual/2026/poster/156111) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合 | 49 |
-| [The $1/\mathcal{W}$ Law: Context Length is the Dominant Energy Lever in LLM Inference Fleets](https://neurips.cc/virtual/2026/poster/150915) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 49 |
-| [SwiftVLM: Efficient Vision-Language Model Inference via Cross-Layer Token Bypass](https://neurips.cc/virtual/2026/poster/150961) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 49 |
 | [Sparse Attention as a Range Searching Problem: Towards an Inference-Efficient Index for KV Cache](https://neurips.cc/virtual/2026/poster/150458) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 49 |
-| [OCTOPUS: Optimized KV Cache for Transformers via Octahedral Parametrization Under optimal Squared error quantization](https://neurips.cc/virtual/2026/poster/152912) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 49 |
+| [SignRot: LLM Quantization with Massive Outlier-Aware Sign-Adjusted Rotation](https://neurips.cc/virtual/2026/poster/152299) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 49 |
+| [Fast-dLLM++: Fréchet Profile Decoding for Faster Diffusion LLM Inference](https://neurips.cc/virtual/2026/poster/154725) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 49 |
 | [Dynamic Expert Sharing: Decoupling Memory from Parallelism in Mixture-of-Experts Diffusion LLMs](https://neurips.cc/virtual/2026/poster/155427) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 49 |
 | [Differentiable Bit-Widths: Co-optimizing Pruning and Quantization via SVD for Ultra-Efficient LLM Compression](https://neurips.cc/virtual/2026/poster/148406) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 49 |
-| [Chain-of-Route: State-Aware LLM Routing for Multi-Turn Conversations](https://neurips.cc/virtual/2026/poster/154597) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 49 |
 | [AgentWeave: Efficient Distributed Agent Serving via Flow Decomposition](https://neurips.cc/virtual/2026/poster/151244) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 49 |
 | [AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding](https://neurips.cc/virtual/2026/poster/153118) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 49 |
-| [nnTrace: Detecting and Localizing Silent Bugs in Distributed Training](https://neurips.cc/virtual/2026/poster/154832) | Official poster program | AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint | 48 |
 | [Vortex: Efficient and Programmable Sparse Attention Serving](https://neurips.cc/virtual/2026/poster/150973) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合 | 48 |
 | [ValuSpec: Plug-and-Play Candidate Valuation before Target Verification for Tree-Based Speculative Decoding](https://neurips.cc/virtual/2026/poster/154357) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 48 |
-| [SpectralKV: Redundancy-Aware KV Cache Compression via Spectral Coreset Selection](https://neurips.cc/virtual/2026/poster/148958) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 48 |
 | [Q-ViK: Question-Guided Visual KV Cache Eviction for Large Vision-Language Models](https://neurips.cc/virtual/2026/poster/148422) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 48 |
-| [PSD: Pushing the Pareto Frontier of Diffusion LLMs via Parallel Speculative Decoding](https://neurips.cc/virtual/2026/poster/150134) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 48 |
-| [More Value per Key: Asymmetric Sparse Attention for Faster LLM Decoding](https://neurips.cc/virtual/2026/poster/155905) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 48 |
+| [PreFT: Prefill-only finetuning for inference efficiency](https://neurips.cc/virtual/2026/poster/151570) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理 | 48 |
 | [GPA: General Principled Framework for Linearizing Softmax Attention via KV Cache Approximation](https://neurips.cc/virtual/2026/poster/152654) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 48 |
 | [Dynamically Structured Diffusion Language Model Decoding via Bayesian Inference](https://neurips.cc/virtual/2026/poster/151637) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 48 |
 | [DICEQuant: Distortion-Compensated Rounding with Dual-Ended Shrinkage for LLM Quantization](https://neurips.cc/virtual/2026/poster/148173) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 48 |
+| [DEX: Parallel Depth Exploration for Speculative Decoding](https://neurips.cc/virtual/2026/poster/152407) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 48 |
+| [CoreQ: Mismatch-Corrected Successive Rounding for LLM Quantization](https://neurips.cc/virtual/2026/poster/155856) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 48 |
+| [Bidirectional Sparse Attention for Faster Video Diffusion Training](https://neurips.cc/virtual/2026/poster/154292) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 48 |
 | [UniVer: A Unified Perspective for Multi-step and Multi-draft Speculative Decoding](https://neurips.cc/virtual/2026/poster/155949) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 47 |
 | [UniPrefill: Universal Long-Context Prefill Acceleration via Block-wise Dynamic Sparsification](https://neurips.cc/virtual/2026/poster/152106) | Official poster program | LLM 高效推理 > Serving 与分布式推理 > Batching 与请求调度 | 47 |
-| [Task-Aware KV Cache Compression for LLM Agents via Utility-Driven Step Pruning](https://neurips.cc/virtual/2026/poster/155521) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 47 |
+| [Keep or Preempt? Termination-Aware Scheduling for LLM Serving with Speculative Decoding](https://neurips.cc/virtual/2026/poster/152245) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 47 |
 | [Going Down Memory Lane: Scaling Tokens for Video Stream Understanding with Dynamic KV-Cache Memory](https://neurips.cc/virtual/2026/poster/148735) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 47 |
 | [The risk of KV cache compression](https://neurips.cc/virtual/2026/poster/153754) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 46 |
-| [Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference](https://neurips.cc/virtual/2026/poster/155406) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 46 |
-| [PreFT: Prefill-only finetuning for inference efficiency](https://neurips.cc/virtual/2026/poster/151570) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理 | 46 |
+| [The $1/\mathcal{W}$ Law: Context Length is the Dominant Energy Lever in LLM Inference Fleets](https://neurips.cc/virtual/2026/poster/150915) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 46 |
+| [QiMeng-MegaKernel: LLMs Optimizing LLM Inference via Automated MegaKernel Generation](https://neurips.cc/virtual/2026/poster/153146) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化 | 46 |
 | [LSVD: Loss-Aware Low-Rank Approximation for Efficient Low-Precision Vision-Language Models](https://neurips.cc/virtual/2026/poster/153335) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 46 |
 | [CompactAttention: Accelerating Chunked Prefill with Block-Union KV Selection](https://neurips.cc/virtual/2026/poster/153990) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 46 |
 | [CodeScaler: Scaling Code LLM Training and Test-Time Inference via Reward Models](https://neurips.cc/virtual/2026/poster/149471) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化 | 46 |
 | [Attention Drift: What Auto-Regressive Speculative Decoding Models Learn](https://neurips.cc/virtual/2026/poster/152952) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 46 |
 | [AsymHP: Load-Balanced Sparse Attention for Video Diffusion Transformers](https://neurips.cc/virtual/2026/poster/151792) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 46 |
 | [The Complexity Kink: LLM Rubric Instruments for Causal Inference on Code Generation Reliability](https://neurips.cc/virtual/2026/poster/138945) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化 | 45 |
-| [Speculative Decoding Is Per-Token, Not Path](https://neurips.cc/virtual/2026/poster/150210) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 45 |
+| [Step-dLLM: Adaptive Step-aware Sparse Attention for Efficient Diffusion LLM Inference](https://neurips.cc/virtual/2026/poster/155406) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 45 |
+| [Prefill-Guided Trace Allocation for Sample-Efficient Test-Time Scaling](https://neurips.cc/virtual/2026/poster/154693) | Official poster program | LLM 高效推理 > Serving 与分布式推理 > Batching 与请求调度 | 45 |
 | [Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs](https://neurips.cc/virtual/2026/poster/152191) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 45 |
 | [Fast KVzip: Efficient and Accurate LLM Inference with Gated KV Eviction](https://neurips.cc/virtual/2026/poster/150502) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 45 |
-| [SignRot: LLM Quantization with Massive Outlier-Aware Sign-Adjusted Rotation](https://neurips.cc/virtual/2026/poster/152299) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 44 |
 | [LLM Judge Validation Under Sparse Overlap: From Inference to Design](https://neurips.cc/virtual/2026/poster/154278) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 44 |
-| [Fast-dLLM++: Fr\'{e}chet Profile Decoding for Faster Diffusion LLM Inference](https://neurips.cc/virtual/2026/poster/154725) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 44 |
 | [Dynamics-Aware Sparse Attention for Efficient Autoregressive Video Diffusion](https://neurips.cc/virtual/2026/poster/154629) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 44 |
-| [Coverage-Verified Sparse Attention: Closed-Loop Quality Control for Long-Context LLM Decoding](https://neurips.cc/virtual/2026/poster/155083) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 44 |
-| [Bidirectional Sparse Attention for Faster Video Diffusion Training](https://neurips.cc/virtual/2026/poster/154292) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 44 |
+| [Ask in the Crowd: Differentially Private LLM Inference via Dummy-Augmented Shuffling](https://neurips.cc/virtual/2026/poster/149860) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 44 |
 | [The Quantization Benefits of Residual-Free Transformers](https://neurips.cc/virtual/2026/poster/156016) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
 | [Structured Transforms for Low-Overhead Quantization of Language Models](https://neurips.cc/virtual/2026/poster/152193) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
+| [Speculative Decoding Is Per-Token, Not Path](https://neurips.cc/virtual/2026/poster/150210) | Official poster program | LLM 高效推理 > 模型与算法效率 > 推测解码 | 43 |
 | [Sparsely Wired Mortal LLM Inference](https://neurips.cc/virtual/2026/poster/150876) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 43 |
 | [Sparse Attention as Compact Kernel Regression](https://neurips.cc/virtual/2026/poster/148800) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 43 |
 | [SemanticDialect: Semantic-Aware Mixed-Format Quantization for Video Diffusion Transformers](https://neurips.cc/virtual/2026/poster/153036) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
@@ -344,33 +346,40 @@ Vortex 以 Python 内嵌 vFlow 和 page-centric vTensor 表达稀疏 Attention�
 | [HESTIA: A Hessian-Guided Differentiable Quantization-Aware Training Framework for Extremely Low-Bit LLMs](https://neurips.cc/virtual/2026/poster/148592) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
 | [GSQ: Highly-Accurate Low-Precision Scalar Quantization for LLMs via Gumbel-Softmax Sampling](https://neurips.cc/virtual/2026/poster/148490) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
 | [Exact Channel Decoupling via Joint Diagonalization and Uniform Splicing for Diffusion Transformer Quantization](https://neurips.cc/virtual/2026/poster/149899) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
+| [Do Language Models Need Sleep? Offline Recurrence for Improved Online Inference](https://neurips.cc/virtual/2026/poster/154950) | Official poster program | AI 基础设施 > 服务平台 > Serving Engine 与 Runtime | 43 |
 | [DiRotQ: Rotation-Aware Quantization for 4-bit Diffusion Transformers](https://neurips.cc/virtual/2026/poster/155781) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
 | [D$^2$Quant: Accurate Low-bit Post-Training Weight Quantization for LLMs](https://neurips.cc/virtual/2026/poster/151535) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
+| [Coverage-Verified Sparse Attention: Closed-Loop Quality Control for Long-Context LLM Decoding](https://neurips.cc/virtual/2026/poster/155083) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache | 43 |
 | [ConQuR: Corner Aligned Activation Quantization via Optimized Rotations for LLMs](https://neurips.cc/virtual/2026/poster/151137) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
 | [CORP: Closed-Form One-shot Representation-Preserving Structured Pruning for Transformers](https://neurips.cc/virtual/2026/poster/150895) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 43 |
 | [Beyond Masked Sparsity: SNACK Enables Truly Sparse Neural Networks on GPU](https://neurips.cc/virtual/2026/poster/150469) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 43 |
 | [Amortized-Precision Quantization for Early-Exit Vision Transformers](https://neurips.cc/virtual/2026/poster/154315) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
 | [ASQ: Agent-guided Semantic-aware Quantization for Large Language Models](https://neurips.cc/virtual/2026/poster/153843) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
 | [ACQueReLlo: Alignment-Aware Constrained Quantization via Reinforcement Learning for Large Language Models](https://neurips.cc/virtual/2026/poster/154964) | Official poster program | LLM 高效推理 > 模型与算法效率 > 量化与低精度 | 43 |
+| [Punctuation-aware Hybrid Trainable Sparse Attention for Large Language Models](https://neurips.cc/virtual/2026/poster/148158) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 42 |
+| [Emergent Capabilities Arise Randomly from Learning Sparse Attention Patterns](https://neurips.cc/virtual/2026/poster/154003) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 41 |
 | [OpInf-LLM: Parametric PDE Solving with LLMs via Operator Inference](https://neurips.cc/virtual/2026/poster/156747) | Official poster program | LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化 | 40 |
+| [Interpretable Transformers with Sparse Attention Post-training](https://neurips.cc/virtual/2026/poster/152659) | Official poster program | LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏 | 40 |
 
 ## 来源与覆盖范围
 
-- [NeurIPS 2026 conference page](https://neurips.cc/Conferences/2026)（核验于 2026-10-30）。
-- [NeurIPS 2026 official Downloads and poster program](https://neurips.cc/Downloads/2026)（核验于 2026-11-06）。
+- [NeurIPS 2026 conference page](https://neurips.cc/Conferences/2026)（核验于 2026-12-04）。
+- [NeurIPS 2026 official dates and final schedule deadline](https://neurips.cc/Conferences/2026/Dates)（核验于 2026-12-04）。
+- [NeurIPS 2026 official Downloads and poster program](https://neurips.cc/Downloads/2026)（核验于 2026-12-04）。
 - [NeurIPS 2026 OpenReview venue](https://openreview.net/group?id=NeurIPS.cc/2026/Conference)（核验于 2026-10-30）。
 - [Official workshop announcement](https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/)（核验于 2026-08-14）。
 - [NeurIPS 2026 official invited speaker topics](https://blog.neurips.cc/2026/10/25/neurips-2026-invited-speaker-topics/)（核验于 2026-10-30）。
 - [NeurIPS 2026 official MLRC accepted papers announcement](https://blog.neurips.cc/2026/11/04/mlrc-2026-announcing-the-accepted-papers/)（核验于 2026-11-06）。
 - [NeurIPS workshop guidance](https://neurips.cc/Conferences/2026/WorkshopsGuidance)（核验于 2026-08-14）。
-- [DiffuLM official workshop site](https://7amin.github.io/diffulm-neurips2026/)（核验于 2026-08-14）。
-- [ML for Systems official workshop site](https://mlforsystems.org/)（核验于 2026-08-14）。
-- [CODEC-FM official workshop site](https://collaborative-open-decentralized-fomo.github.io/)（核验于 2026-08-14）。
-- [AgenticOS official workshop site](https://agentic-fmos.github.io/)（核验于 2026-08-14）。
-- [LIGHT official workshop site](https://almaai-disi-unibo.github.io/neurips2026-light-smallModels/)（核验于 2026-08-14）。
-- [AI for Chip Design official workshop site](https://neurips-ai-for-chip-design-2026.github.io/)（核验于 2026-08-14）。
-- [AXIOM official workshop site](https://axiom-neurips2026.github.io/)（核验于 2026-08-14）。
-- [Resource-Aware Agentic AI official workshop site](https://resource-aware-workshop.github.io/)（核验于 2026-08-14）。
-- 论文元数据：NeurIPS official Downloads and virtual poster program；原始覆盖 9145 篇，主题过滤后保留 149 篇。
-- 触发类型：`program_released`；来源摘要：`f91ef8b073f4`。
+- [DiffuLM official workshop site](https://7amin.github.io/diffulm-neurips2026/)（核验于 2026-12-04）。
+- [On-Device Intelligence official workshop site](https://odi2026.github.io/)（核验于 2026-12-04）。
+- [ML for Systems official schedule](https://mlforsystems.org/schedule.html)（核验于 2026-12-04）。
+- [CODEC-FM official workshop site](https://collaborative-open-decentralized-fomo.github.io/)（核验于 2026-12-04）。
+- [AgenticOS official workshop site and final schedule](https://agentic-fmos.github.io/)（核验于 2026-12-04）。
+- [LIGHT official workshop site](https://almaai-disi-unibo.github.io/neurips2026-light-smallModels/)（核验于 2026-12-04）。
+- [AI for Chip Design final workshop schedule](https://neurips-ai-for-chip-design-2026.github.io/)（核验于 2026-12-04）。
+- [AXIOM official workshop site and program](https://axiom-neurips2026.github.io/)（核验于 2026-12-04）。
+- [Resource-Aware Agentic AI official schedule](https://resource-aware-workshop.github.io/)（核验于 2026-12-04）。
+- 论文元数据：NeurIPS official Downloads and virtual poster program；原始覆盖 9142 篇，主题过滤后保留 155 篇。
+- 触发类型：`event_week`；来源摘要：`64a3af35361f`。
 - 精选不是奖项预测；评分只反映本站主题相关性、证据完整性和潜在工程影响。
