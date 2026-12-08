@@ -5,10 +5,14 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **507** 篇。
+累计收录 **511** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping](../../papers/arxiv-2501.04052/) | 2026-12-07 | 53 |
+| [MCAQ-YOLO: Morphological Complexity-Aware Quantization for Efficient Object Detection with Curriculum Learning](../../papers/arxiv-2511.12976/) | 2026-12-07 | 44 |
+| [The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems](../../papers/arxiv-2612.06438/) | 2026-12-07 | 40 |
+| [Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization](../../papers/arxiv-2612.06673/) | 2026-12-07 | 38 |
 | [A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier](../../papers/arxiv-2612.04985/) | 2026-12-03 | 51 |
 | [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](../../papers/arxiv-2612.04850/) | 2026-12-03 | 48 |
 | [MixQuant: Adaptive Mixed-Precision Quantization for Large Language Models](../../papers/arxiv-2607.23047/) | 2026-12-02 | 45 |

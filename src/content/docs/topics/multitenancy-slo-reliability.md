@@ -5,10 +5,13 @@ description: "Multi-tenancy, SLO & Reliability"
 
 三级分类：**AI 基础设施 > 服务平台 > 多租户、SLO 与可靠性**
 
-累计收录 **44** 篇。
+累计收录 **47** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant Post-Training](../../papers/arxiv-2612.07153/) | 2026-12-07 | 45 |
+| [Serve Now or Improve Later? Scheduling Self-Evolution in Online Agent Systems](../../papers/arxiv-2610.06212/) | 2026-12-07 | 40 |
+| [Economic Intent Assurance for Multi-Tenant AI-RAN: A Bounded LLM Interface with Assurance-Gap Orchestration](../../papers/arxiv-2612.06565/) | 2026-12-07 | 40 |
 | [SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services](../../papers/arxiv-2611.37527/) | 2026-11-30 | 39 |
 | [Contexture: Runtime Context Eviction for High-Throughput Agent Serving](../../papers/arxiv-2611.26980/) | 2026-11-23 | 42 |
 | [CascadeRec: Deployed Adaptive LLM Compute Allocation for Multi-Tenant Content Recommendation](../../papers/arxiv-2611.08566/) | 2026-11-09 | 46 |

@@ -1,0 +1,75 @@
+{
+  "id": "arxiv:2612.07221",
+  "title": "DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving",
+  "abstract": "Prefill-Decode (PD) disaggregation is used to run the two phases of LLM serving on separate GPU pools, but each request is handed off to the decode pool only after the final model layer. Thus, prompt computation is entirely performed on the prefill GPUs, which become a queueing bottleneck under bursty workloads, while decode GPUs retain spare capacity. Existing systems reorder requests, redirect them, or split prompts by tokens, but none considers splitting a single request across the GPU pools by layer. We present DepthPivot, which moves the handoff boundary to an intermediate layer based on the current load of both GPU pools, so decode GPUs run the remaining layers alongside ongoing decoding. Specifically, an online controller adapts the split to the load of both prefill and decode GPU pools, and a decode-side scheduler chooses the chunk size for the remaining prompt computation based on the Time-Per-Output-Token (TPOT) margins of active decode requests. We implement DepthPivot on vLLM and evaluate it on production-derived and synthetic traces across two 4-GPU testbeds and models ranging from 4B to 24B; across 19 settings, it improves global Service-Level-Objective (SLO) attainment over the strongest baseline by a median of 23 and up to 44 percentage points. We will release the source code to support reproducibility and further investigations.",
+  "url": "https://arxiv.org/abs/2612.07221",
+  "pdf_url": "https://arxiv.org/pdf/2612.07221",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "authors": [
+    "Hao Zhou",
+    "Long Zhou",
+    "M\\\"em\\\"edhe Ibrahimi",
+    "Sebastiano Miano",
+    "Xin Zhang",
+    "Zheng Zhang",
+    "Francesco Musumeci",
+    "Massimo Tornatore"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "prefill-decode-disaggregation",
+    "leaf": "Prefill-Decode Disaggregation",
+    "leaf_zh": "Prefill-Decode 解耦"
+  },
+  "secondary_tags": [
+    "serving-engine"
+  ],
+  "keyword_evidence": [
+    "prefill-decode"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: prefill-decode",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Prefill-Decode (PD) disaggregation is used to run the two phases of LLM serving on separate GPU pools, but each request is handed off to the decode pool only after the final model layer.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-08T04:35:06+00:00",
+  "last_seen": "2026-12-08T04:35:06+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.07221",
+      "url": "https://arxiv.org/abs/2612.07221"
+    }
+  ]
+}

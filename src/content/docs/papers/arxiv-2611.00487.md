@@ -39,7 +39,7 @@ The growing computational demands of deep learning (DL) have driven AI-optimized
 ## 元数据
 
 - 作者：Endri Taka
-- 发布：2026-11-03；更新：2026-11-03
+- 发布：2026-11-03；更新：2026-12-07
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

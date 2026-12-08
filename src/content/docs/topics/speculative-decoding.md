@@ -5,10 +5,12 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **179** 篇。
+累计收录 **181** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding](../../papers/arxiv-2612.06332/) | 2026-12-07 | 52 |
+| [Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models](../../papers/arxiv-2612.06600/) | 2026-12-07 | 40 |
 | [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](../../papers/arxiv-2612.05572/) | 2026-12-03 | 52 |
 | [CurveK: Throughput-Curve Estimation for Batched Speculative Decoding](../../papers/arxiv-2612.05252/) | 2026-12-03 | 52 |
 | [Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets](../../papers/arxiv-2612.05672/) | 2026-12-03 | 49 |

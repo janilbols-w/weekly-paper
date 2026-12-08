@@ -5,10 +5,13 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **173** 篇。
+累计收录 **176** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving](../../papers/arxiv-2612.07603/) | 2026-12-07 | 45 |
+| [RIS-Kernel: A Model-Agnostic Architecture for Long-Context LLM Inference via Sparse Attention](../../papers/arxiv-2607.21927/) | 2026-12-07 | 44 |
+| [Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](../../papers/arxiv-2612.06559/) | 2026-12-07 | 38 |
 | [$\mu$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines](../../papers/arxiv-2612.02898/) | 2026-12-03 | 44 |
 | [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](../../papers/arxiv-2612.05921/) | 2026-12-03 | 43 |
 | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](../../papers/arxiv-2612.05420/) | 2026-12-03 | 38 |
@@ -173,7 +176,7 @@ description: "Serving Engines & Runtimes"
 | [OmniInfer: System-Wide Acceleration Techniques for Optimizing LLM Serving Throughput and Latency](../../papers/arxiv-2511.22481/) | 2026-08-10 | 43 |
 | [LLMVisor: A Real-Time Latency Attribution Model for Multi-Tenant LLM Serving](../../papers/arxiv-2608.08382/) | 2026-08-09 | 53 |
 | [When RL Meets Adaptive Speculative Training: A Unified Training-Serving System](../../papers/arxiv-2602.06932/) | 2026-08-05 | 39 |
-| [Request-Level Energy Attribution for Batched LLM Serving](../../papers/arxiv-2608.00026/) | 2026-08-04 | 49 |
+| [JouleShare: Request-Level Energy Attribution for Batched LLM Serving](../../papers/arxiv-2608.00026/) | 2026-08-04 | 55 |
 | [Heterogeneous LLM Serving with General-Purpose Processing-Near-Memory for Retrieval-Based Sparse Attention](../../papers/arxiv-2608.03555/) | 2026-08-04 | 47 |
 | [TokTier: Exact Stateful CPU+GPU Tokenization for Agentic LLM Serving](../../papers/arxiv-2607.29678/) | 2026-08-04 | 44 |
 | [Understanding Efficient LLM Serving: An Empirical Study of Frameworks, Optimizations Algorithms, and Real-World Adoption](../../papers/arxiv-2608.03036/) | 2026-08-04 | 43 |

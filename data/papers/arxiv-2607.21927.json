@@ -1,0 +1,66 @@
+{
+  "id": "arxiv:2607.21927",
+  "title": "RIS-Kernel: A Model-Agnostic Architecture for Long-Context LLM Inference via Sparse Attention",
+  "abstract": "Full self-attention in large language models scales as O(N^2), limiting 65,536-token document analysis to costly GPU clusters. Reduced Interaction Sampling (RIS) addresses this constraint as a model-agnostic inference engine that prunes up to 99% of pairwise interactions (1% density) without modifying weights. While graph-theoretic RIS formulations establish an asymptotic O(N log N) bound under logarithmic edge budgets, we evaluate a fixed-density sampling regime on unaccelerated CPU servers. On Qwen2-1.5B-Instruct at 32,768 tokens (where native dense attention reaches 71.88%), RIS-Stochastic at 1% density and 70 seeds achieves 75.00% accuracy, while 5% density at 10 seeds matches the 71.88% baseline. This suggests stochastic sparsification acts as an attention regularizer, filtering sequence-level distractors while keeping factual anchors. A matched-budget ablation with a single static random mask (N=1, d=0.50) drops to 53.12%, showing that multi-seed topological diversity, not raw edge density, drives contextual recovery. Under tighter budgets, RIS-Structural reaches 65.62% at 1% density with 10 seeds (50.0% gap recovery over the 59.38% zero-context floor) and 68.75% (75.0% recovery) with 30 seeds, matching 2% density at 10 seeds. At 65,536 tokens, where dense attention triggers out-of-memory faults, RIS achieves gains of up to 14.06 percentage points over the 51.56% zero-context floor (McNemar p = 0.078 < 0.10). All evaluations run on commodity CPU servers (16-128 GB RAM) without GPU acceleration.",
+  "url": "https://arxiv.org/abs/2607.21927",
+  "pdf_url": "https://arxiv.org/pdf/2607.21927",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "authors": [
+    "Anderson R. Santos"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "inference engine"
+  ],
+  "score": 44,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 13,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: inference engine",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Full self-attention in large language models scales as O(N^2), limiting 65,536-token document analysis to costly GPU clusters.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-08T04:35:06+00:00",
+  "last_seen": "2026-12-08T04:35:06+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2607.21927",
+      "url": "https://arxiv.org/abs/2607.21927"
+    }
+  ]
+}

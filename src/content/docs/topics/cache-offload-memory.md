@@ -5,10 +5,11 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **182** 篇。
+累计收录 **183** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers](../../papers/arxiv-2612.07682/) | 2026-12-07 | 40 |
 | [Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?](../../papers/arxiv-2612.03585/) | 2026-12-02 | 40 |
 | [Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning](../../papers/arxiv-2507.03305/) | 2026-12-01 | 50 |
 | [Emotion-Disentangled Memory Management Framework for LLM Agents](../../papers/arxiv-2612.01725/) | 2026-12-01 | 49 |

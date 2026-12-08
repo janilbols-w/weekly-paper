@@ -5,10 +5,11 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **134** 篇。
+累计收录 **135** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics](../../papers/arxiv-2612.06337/) | 2026-12-07 | 44 |
 | [SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline](../../papers/doi-10.1109-lca.2026.3716671/) | 2026-12-02 | 45 |
 | [AdaFloor: Adaptive Floor Planning and Rank-Time Reuse for Long-Tail MoE RL Rollouts](../../papers/arxiv-2611.06984/) | 2026-12-02 | 38 |
 | [Beyond Equivalence: Task-Level Verification Unlocks Architectural Optimizations by LLM Agents](../../papers/arxiv-2612.01783/) | 2026-12-01 | 44 |

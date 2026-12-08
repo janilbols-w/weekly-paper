@@ -5,10 +5,12 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **172** 篇。
+累计收录 **174** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Predicting Final Model Behavior with Function Coordinates is Feasible](../../papers/arxiv-2612.07984/) | 2026-12-07 | 44 |
+| [Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor](../../papers/arxiv-2612.07364/) | 2026-12-07 | 43 |
 | [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](../../papers/arxiv-2612.05204/) | 2026-12-03 | 41 |
 | [Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks](../../papers/arxiv-2612.04756/) | 2026-12-03 | 38 |
 | [ReCoVer: Resilient LLM Pre-Training System via Fault-Tolerant Collective and Versatile Workload](../../papers/arxiv-2605.11215/) | 2026-12-02 | 41 |

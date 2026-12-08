@@ -5,10 +5,11 @@ description: "Observability & Benchmarking"
 
 三级分类：**AI 基础设施 > 服务平台 > 可观测性与 Benchmark**
 
-累计收录 **46** 篇。
+累计收录 **47** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments](../../papers/arxiv-2612.07105/) | 2026-12-07 | 38 |
 | [A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement](../../papers/arxiv-2612.05702/) | 2026-12-03 | 44 |
 | [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](../../papers/arxiv-2612.06141/) | 2026-12-03 | 43 |
 | [An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs](../../papers/arxiv-2612.03698/) | 2026-12-02 | 39 |

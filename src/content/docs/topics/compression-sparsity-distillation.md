@@ -5,10 +5,22 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **908** 篇。
+累计收录 **920** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](../../papers/arxiv-2612.07748/) | 2026-12-07 | 51 |
+| [Level of Detail Attention: Allocating Resolution Instead of Sparsity](../../papers/arxiv-2612.06330/) | 2026-12-07 | 49 |
+| [VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling](../../papers/arxiv-2612.07534/) | 2026-12-07 | 45 |
+| [GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models](../../papers/arxiv-2612.06802/) | 2026-12-07 | 45 |
+| [Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation](../../papers/arxiv-2603.04478/) | 2026-12-07 | 43 |
+| [Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation](../../papers/arxiv-2612.07023/) | 2026-12-07 | 43 |
+| [Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?](../../papers/arxiv-2612.07398/) | 2026-12-07 | 41 |
+| [Procedural Memory Distillation: Online Reflection for Self-Improving Language Models](../../papers/arxiv-2607.01480/) | 2026-12-07 | 41 |
+| [Decoder-based Sense Knowledge Distillation](../../papers/arxiv-2602.22351/) | 2026-12-07 | 41 |
+| [Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions](../../papers/arxiv-2612.06446/) | 2026-12-07 | 40 |
+| [HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control](../../papers/arxiv-2602.02268/) | 2026-12-07 | 39 |
+| [CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition](../../papers/arxiv-2612.06841/) | 2026-12-07 | 39 |
 | [Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs](../../papers/arxiv-2612.05711/) | 2026-12-03 | 40 |
 | [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](../../papers/arxiv-2612.05434/) | 2026-12-03 | 39 |
 | [Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation](../../papers/arxiv-2612.04920/) | 2026-12-03 | 39 |

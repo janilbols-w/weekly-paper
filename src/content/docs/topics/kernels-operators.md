@@ -5,10 +5,11 @@ description: "Kernels & Operator Fusion"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合**
 
-累计收录 **51** 篇。
+累计收录 **52** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SKS: Speculative Kernel Search with Budget-Aware Backup Valuation](../../papers/arxiv-2612.07459/) | 2026-12-07 | 40 |
 | [KernelShift: Benchmarking Kernel Optimization Across Evolving Hardware](../../papers/arxiv-2611.29590/) | 2026-11-22 | 48 |
 | [Polymorph: Operating System Kernel Optimization Through Artificial Intelligence](../../papers/arxiv-2611.23644/) | 2026-11-18 | 46 |
 | [Dissecting an Unexplored SASS Control-Code Field: Barrier Exemption and Programmable Warp Priority](../../papers/arxiv-2611.24437/) | 2026-11-18 | 41 |
