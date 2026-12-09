@@ -39,7 +39,7 @@ Executing monolithic neural weights, frontier foundation models, or entire multi
 ## 元数据
 
 - 作者：Dat Tat Mai, Hung Tran Quy, Thai Viet Pham, James Jin Kang
-- 发布：2026-11-25；更新：2026-11-26
+- 发布：2026-11-25；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

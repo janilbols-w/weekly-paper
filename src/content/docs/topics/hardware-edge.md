@@ -5,10 +5,14 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **135** 篇。
+累计收录 **139** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator](../../papers/arxiv-2612.09494/) | 2026-12-08 | 51 |
+| [LLMForge: Multi-Backend Hardware-Aware Neural Architecture Search with Infinite-Head Attention for Edge Language Models](../../papers/arxiv-2605.17653/) | 2026-12-08 | 48 |
+| [NOVA Nonlinearity Optimization Via Adaptation](../../papers/arxiv-2612.08007/) | 2026-12-08 | 43 |
+| [Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference](../../papers/arxiv-2612.09298/) | 2026-12-08 | 40 |
 | [BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics](../../papers/arxiv-2612.06337/) | 2026-12-07 | 44 |
 | [SoftmaxPIM: An HBM-Based PIM Architecture for Accelerating GeMV-Softmax Execution Pipeline](../../papers/doi-10.1109-lca.2026.3716671/) | 2026-12-02 | 45 |
 | [AdaFloor: Adaptive Floor Planning and Rank-Time Reuse for Long-Tail MoE RL Rollouts](../../papers/arxiv-2611.06984/) | 2026-12-02 | 38 |

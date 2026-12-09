@@ -5,10 +5,11 @@ description: "Prefill-Decode Disaggregation"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > Prefill-Decode 解耦**
 
-累计收录 **13** 篇。
+累计收录 **14** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Throughput optimal batching of tokens for LLM Inference](../../papers/arxiv-2612.08824/) | 2026-12-08 | 43 |
 | [DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving](../../papers/arxiv-2612.07221/) | 2026-12-07 | 42 |
 | [Sangam: Efficiently Serving Diffusion LLMs with the AR Stack](../../papers/arxiv-2607.04206/) | 2026-12-07 | 41 |
 | [SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization](../../papers/arxiv-2612.05716/) | 2026-12-03 | 53 |

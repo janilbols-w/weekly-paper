@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.08824",
+  "title": "Throughput optimal batching of tokens for LLM Inference",
+  "abstract": "Efficient large language model (LLM) inference is crucial to meeting the growing demand for generative AI applications. LLM inference typically consists of two types of computations: prefill, which is compute-intensive, and decode, which is memory-intensive. The schedulers typically batch decodes from several prompts to improve GPU utilization. Earlier, they interleaved prefill and decode phases, which introduced decode stalls and switching-delay overheads. Recent works have proposed simultaneous prefill and decode, which eliminate decode stalls and switching overheads, thereby improving system throughput. However, determining the appropriate batch composition remains challenging since a GPU batch's execution time depends on the prefill-decode split. Existing LLM inference engines heuristically compute the prefill-decode split subject to resource constraints. In this article, we propose a measurement-driven analytical framework that predicts the optimal prefill-decode split, thereby maximizing system throughput while minimizing resource waste. We formulate a linear program whose solution guides the construction of our batch-composition-aware scheduling policy. In experiments, we observe up to a 50% gain in throughput over the baseline scheduling policy.",
+  "url": "https://arxiv.org/abs/2612.08824",
+  "pdf_url": "https://arxiv.org/pdf/2612.08824",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Moonmoon Mohanty",
+    "Arpan Mukhopadhyay",
+    "UmaMaheswari Devi",
+    "Pratibha Moogi",
+    "Preetam Patil",
+    "Parimal Parag"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "prefill-decode-disaggregation",
+    "leaf": "Prefill-Decode Disaggregation",
+    "leaf_zh": "Prefill-Decode 解耦"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "prefill-decode"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: prefill-decode",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Efficient large language model (LLM) inference is crucial to meeting the growing demand for generative AI applications.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.08824",
+      "url": "https://arxiv.org/abs/2612.08824"
+    }
+  ]
+}

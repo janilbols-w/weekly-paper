@@ -5,10 +5,16 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **345** 篇。
+累计收录 **350** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache](../../papers/arxiv-2612.08134/) | 2026-12-08 | 48 |
+| [GALA: Global Amortized Latent Attention for KV Cache Compression](../../papers/arxiv-2612.10105/) | 2026-12-08 | 47 |
+| [QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction](../../papers/arxiv-2612.08713/) | 2026-12-08 | 46 |
+| [Making Self-Play Generalize for LLM Recursive Self-Improvement](../../papers/arxiv-2612.09570/) | 2026-12-08 | 42 |
+| [EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices](../../papers/arxiv-2612.08632/) | 2026-12-08 | 40 |
+| [What Learned KV-Cache Compensation Actually Repairs](../../papers/arxiv-2612.11620/) | 2026-12-08 | 39 |
 | [DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](../../papers/arxiv-2612.04814/) | 2026-12-03 | 44 |
 | [Lightning Context Parallel](../../papers/arxiv-2612.04363/) | 2026-12-03 | 43 |
 | [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](../../papers/arxiv-2612.05370/) | 2026-12-03 | 42 |
@@ -42,7 +48,6 @@ description: "Attention & KV Cache"
 | [Attention Routing Stabilizes Early: Working-Set Inference for Recurrent Language Models](../../papers/arxiv-2609.27373/) | 2026-11-26 | 53 |
 | [SparDA: Sparse Decoupled Attention for Efficient Long-Context LLM Inference](../../papers/arxiv-2606.04511/) | 2026-11-26 | 52 |
 | [State Space Attention: Learning Context-Dependent Memory Retention](../../papers/arxiv-2611.33625/) | 2026-11-25 | 51 |
-| [FlashProve-Next: Verifiable Inference for Production LLM APIs](../../papers/arxiv-2611.33741/) | 2026-11-25 | 41 |
 | [RefineKV: Query-Adaptive KV Cache Compression via Attention-Error Bounds](../../papers/arxiv-2611.28171/) | 2026-11-24 | 48 |
 | [Norn: Context-Length-Aware Optimization of Weight and KV Cache Placement for Offloaded LLM Inference](../../papers/arxiv-2611.32295/) | 2026-11-24 | 47 |
 | [Factorized Context Attention: From Emulated to Native Grid Probing](../../papers/arxiv-2611.32423/) | 2026-11-24 | 41 |

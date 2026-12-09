@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2612.11575",
+  "title": "SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors",
+  "abstract": "LLM inference is deterministic when the same model checkpoint, prompt, and seed always yield bit-identical tokens and log-probabilities across runs. This property underpins stable on-policy reinforcement learning, reproducible evaluation, and verifiable serving. In practice, however, non-determinism arises across every layer of the serving stack: scheduling, speculative decoding, and parallelism in the runtime; kernels and compilers; and the instruction sets and tensor cores of the hardware. As a result, existing determinism easily breaks whenever runtime features, model families, GPU generations, or hardware vendors change. What does it take to make determinism full-stack, agnostic to both runtime and hardware? We present SamePath, the first serving system to achieve bit-identical determinism for BF16 checkpoints across NVIDIA and AMD GPUs. SamePath enforces one invariant at every layer of the serving stack, where each output value is computed by the same arithmetic operations in the same order, regardless of how its request is batched, scheduled, or parallelized. Its three tiers, Family, Cross, and XV, trust progressively fewer hardware operations and so reach farther: Hopper and Blackwell, four NVIDIA generations, and NVIDIA with AMD. Across eight GPU types and four models, SamePath retains 60-81% of default non-deterministic throughput within a GPU family and up to 55% across vendors, outperforming SGLang's same-GPU deterministic mode by up to 2.6x (Family) and 2.0x (XV). Code will be released at https://github.com/Afterglow231/SamePath .",
+  "url": "https://arxiv.org/abs/2612.11575",
+  "pdf_url": "https://arxiv.org/pdf/2612.11575",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Yifei Wang",
+    "Jianxing Qin",
+    "Hancheng Ye",
+    "Qinsi Wang",
+    "Tingjun Chen",
+    "Hai \"Helen\" Li",
+    "Danyang Zhuo",
+    "Yiran Chen"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.OS"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/Afterglow231/SamePath",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 10,
+    "reproducibility": 8,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "quantitative claim detected",
+    "code/artifact link detected"
+  ],
+  "summary_en": "LLM inference is deterministic when the same model checkpoint, prompt, and seed always yield bit-identical tokens and log-probabilities across runs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.11575",
+      "url": "https://arxiv.org/abs/2612.11575"
+    }
+  ]
+}

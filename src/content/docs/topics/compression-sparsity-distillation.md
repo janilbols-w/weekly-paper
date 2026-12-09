@@ -5,10 +5,26 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **920** 篇。
+累计收录 **935** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](../../papers/arxiv-2612.11281/) | 2026-12-08 | 55 |
+| [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](../../papers/arxiv-2612.09747/) | 2026-12-08 | 48 |
+| [JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models](../../papers/arxiv-2612.10616/) | 2026-12-08 | 45 |
+| [Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization](../../papers/arxiv-2612.09842/) | 2026-12-08 | 45 |
+| [CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement](../../papers/arxiv-2612.09817/) | 2026-12-08 | 45 |
+| [Constructing a Question-Answering Simulator through the Distillation of LLMs](../../papers/arxiv-2509.09226/) | 2026-12-08 | 44 |
+| [Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning](../../papers/arxiv-2612.10638/) | 2026-12-08 | 43 |
+| [Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning](../../papers/arxiv-2612.08430/) | 2026-12-08 | 42 |
+| [Causally De-duplicated On-Policy Distillation](../../papers/arxiv-2612.08461/) | 2026-12-08 | 42 |
+| [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](../../papers/arxiv-2612.09163/) | 2026-12-08 | 42 |
+| [TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs](../../papers/arxiv-2612.10823/) | 2026-12-08 | 41 |
+| [Towards Multidimensional Span-Level Summarization Evaluation](../../papers/arxiv-2612.10210/) | 2026-12-08 | 40 |
+| [LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](../../papers/arxiv-2612.09853/) | 2026-12-08 | 40 |
+| [Echo Distillation: Language Model Self-Improvement with Repeated Teacher Prompts](../../papers/arxiv-2612.10980/) | 2026-12-08 | 40 |
+| [TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets](../../papers/arxiv-2612.09221/) | 2026-12-08 | 38 |
+| [Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers](../../papers/arxiv-2612.10488/) | 2026-12-08 | 38 |
 | [Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](../../papers/arxiv-2612.07748/) | 2026-12-07 | 51 |
 | [Level of Detail Attention: Allocating Resolution Instead of Sparsity](../../papers/arxiv-2612.06330/) | 2026-12-07 | 49 |
 | [VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling](../../papers/arxiv-2612.07534/) | 2026-12-07 | 45 |
@@ -80,7 +96,6 @@ description: "Compression, Sparsity & Distillation"
 | [Scaling Mixture-of-Experts Image Generators with Better Representations](../../papers/arxiv-2611.41781/) | 2026-11-30 | 38 |
 | [Rethinking the Role of Temperature in Large Language Model Distillation](../../papers/arxiv-2606.00306/) | 2026-11-30 | 38 |
 | [Reconciling Conflicting Signals in LLM Post-Training](../../papers/arxiv-2611.37385/) | 2026-11-30 | 38 |
-| [Polaris-Mist: Enterprise Semantic Redaction via Unmasked Bidirectional LLMs and Punctuation-Isolated CRFs](../../papers/arxiv-2612.00074/) | 2026-11-30 | 38 |
 | [On-Policy Self-Distillation Does Not Require Verified Privileged Information](../../papers/arxiv-2611.35936/) | 2026-11-30 | 38 |
 | [EmbeddingProstate: A Unified Model Integrating Diagnostic, Spatial, and Semantic Representations for Prostate MRI](../../papers/arxiv-2611.35785/) | 2026-11-30 | 38 |
 | [Closed-Loop Multi-Stage Construction for Intelligent Radio Maps](../../papers/arxiv-2611.34952/) | 2026-11-30 | 38 |
@@ -270,7 +285,7 @@ description: "Compression, Sparsity & Distillation"
 | [Repair Changes Which Layers to Remove: Exact Optima for Depth Pruning of Language Models](../../papers/arxiv-2610.30552/) | 2026-10-23 | 40 |
 | [Reverse-KL Policy Distillation: Statistical Guarantees and Limits](../../papers/arxiv-2610.30844/) | 2026-10-23 | 39 |
 | [DIAL: Steerable Language Models with Distilled Instruction-Adherence Levels](../../papers/arxiv-2610.31438/) | 2026-10-23 | 39 |
-| [GoiBERT: Compact Vietnamese Language Models via Two-Stage Knowledge Distillation](../../papers/arxiv-2610.30067/) | 2026-10-22 | 50 |
+| [GoiBERT: Compact Vietnamese Language Models via Two-Stage Knowledge Distillation](../../papers/arxiv-2610.30067/) | 2026-10-22 | 48 |
 | [Building a Nested LADDER for LLM Unstructured Post-Training Pruning](../../papers/arxiv-2610.28773/) | 2026-10-22 | 47 |
 | [TeachBack: Learning to Teach via Bidirectional Preference Optimization for On-Policy Self-Distillation](../../papers/arxiv-2610.29167/) | 2026-10-22 | 41 |
 | [Credit Where Credit Is Due: Contrastive Attribution Topology Search for Multi-Agent Systems](../../papers/arxiv-2610.29292/) | 2026-10-22 | 39 |
@@ -324,10 +339,10 @@ description: "Compression, Sparsity & Distillation"
 | [PSA: A Pruning-Friendly Sparse-Aware Accelerator for Efficient Sparse Convolution in SNNs](../../papers/arxiv-2610.21313/) | 2026-10-15 | 51 |
 | [Beyond Size: How Gradients Shape Pruning Decisions in Large Language Models](../../papers/arxiv-2311.04902/) | 2026-10-15 | 49 |
 | [HARP: Efficient Data Selection for Finetuning Large Language Models](../../papers/arxiv-2606.07690/) | 2026-10-15 | 48 |
+| [Function-Space Temporal Self-Distillation for Policy Optimization](../../papers/arxiv-2610.19687/) | 2026-10-15 | 48 |
 | [Don't Run with Scissors: Pruning Breaks VLA Models but They Can Be Recovered](../../papers/arxiv-2510.08464/) | 2026-10-15 | 48 |
 | [Your Transformer Is Secretly Elastic](../../papers/arxiv-2610.20588/) | 2026-10-15 | 43 |
 | [Progress-Aware Distillation for Mitigating Stagnation in Small Language Model Agents](../../papers/arxiv-2610.19439/) | 2026-10-15 | 43 |
-| [Function-Space Temporal Self-Distillation for Policy Optimization](../../papers/arxiv-2610.19687/) | 2026-10-15 | 43 |
 | [Rationale Distribution Distillation via Flow Matching for Distributional Continuous Latent Reasoning](../../papers/arxiv-2610.19871/) | 2026-10-15 | 42 |
 | [Hy-Memory-30B-A3B: Attributed Reinforcement Learning for Long-Term Memory Writing](../../papers/arxiv-2610.22196/) | 2026-10-15 | 42 |
 | [CAFE: Conducting-Cell-Aware Adaptive Differential Encoding for Robust DNN Inference in FeFET-Based Compute-in-Memory](../../papers/arxiv-2610.19697/) | 2026-10-15 | 41 |
@@ -443,11 +458,11 @@ description: "Compression, Sparsity & Distillation"
 | [DiffGate: Difficulty-Gated Teacher Guidance for On-Policy Distillation](../../papers/arxiv-2610.04596/) | 2026-10-06 | 39 |
 | [ASCENT: Online Test-Time Training of Long-Horizon Agents via Self-Distillation of Verified Experience](../../papers/arxiv-2610.05303/) | 2026-10-06 | 39 |
 | [Scaling Down the Scaling Laws: Parameter Efficiency and Compute-Optimal Training in Resource-Constrained Large Language Models](../../papers/arxiv-2610.06387/) | 2026-10-06 | 38 |
-| [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](../../papers/arxiv-2602.01124/) | 2026-10-05 | 49 |
 | [Capability Scaling-Down Laws for LLM Compression](../../papers/arxiv-2610.02462/) | 2026-10-05 | 49 |
 | [Lexicographic Multi-Objective On-Policy Distillation](../../papers/arxiv-2610.02359/) | 2026-10-05 | 48 |
 | [FastOPD: On-Policy Distillation for Lightweight VLA Deployment](../../papers/arxiv-2610.02832/) | 2026-10-05 | 47 |
 | [Exploring the Trade-Off Between Structured Pruning and Fault Tolerance in Deep Neural Networks for Space Applications](../../papers/arxiv-2610.03117/) | 2026-10-05 | 46 |
+| [ChronoSpike: An Adaptive Spiking Graph Neural Network for Dynamic Graphs](../../papers/arxiv-2602.01124/) | 2026-10-05 | 46 |
 | [Gains and Collapse in On-Policy Distillation:A Reinforcement Learning Perspective](../../papers/arxiv-2610.03185/) | 2026-10-05 | 45 |
 | [EchoDistill: Robust Large Audio Language Models via Noisy-to-Clean Self-Distillation](../../papers/arxiv-2605.23954/) | 2026-10-05 | 45 |
 | [Adaptive Mutual Distillation for Balanced Multi-Task Post-Training of Large Language Models](../../papers/arxiv-2610.02856/) | 2026-10-05 | 45 |
@@ -638,7 +653,7 @@ description: "Compression, Sparsity & Distillation"
 | [SynGhost: Invisible and Universal Task-agnostic Backdoor Attack via Syntactic Transfer](../../papers/arxiv-2402.18945/) | 2026-09-15 | 41 |
 | [Internalize the Temperature: On-Policy Self-Distillation as Policy Reheater for Reinforcement Learning](../../papers/arxiv-2606.00755/) | 2026-09-15 | 41 |
 | [Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation](../../papers/arxiv-2609.16937/) | 2026-09-15 | 41 |
-| [Mind2Dialogue: Training Human-Aware Language Models by Simulating User Mental States](../../papers/arxiv-2609.15972/) | 2026-09-15 | 40 |
+| [Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation](../../papers/arxiv-2609.15972/) | 2026-09-15 | 40 |
 | [VGFM: Expressive Robot Policies via Dense Value Guidance in Flow Matching](../../papers/arxiv-2609.14261/) | 2026-09-15 | 39 |
 | [Robust and Efficient AI Frameworks for Scalable Material Design and Property Prediction](../../papers/arxiv-2609.17646/) | 2026-09-15 | 39 |
 | [Data Efficient Any Transformer-to-Mamba Distillation via Attention Bridge](../../papers/arxiv-2510.19266/) | 2026-09-15 | 39 |

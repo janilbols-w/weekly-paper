@@ -39,7 +39,7 @@ Hybrid language models replace most attention layers with linear-attention or st
 ## 元数据
 
 - 作者：Runguo Li (University of Illinois Urbana-Champaign, Urbana, IL, USA), Dezhen Lu (University of T\"ubingen, T\"ubingen, Germany), Lingxiang Gao (Swan College, Central South University of Forestry, Technology, China)
-- 发布：2026-12-07；更新：2026-12-07
+- 发布：2026-12-07；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

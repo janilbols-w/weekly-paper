@@ -39,7 +39,7 @@ Quantized small language models (SLMs) running as on-device agents must balance 
 ## 元数据
 
 - 作者：Mukund Athmaram, Manoj Rao, Liang Ma
-- 发布：2026-10-11；更新：2026-12-01
+- 发布：2026-10-11；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

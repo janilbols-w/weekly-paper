@@ -5,10 +5,16 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **174** 篇。
+累计收录 **178** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors](../../papers/arxiv-2612.11575/) | 2026-12-08 | 46 |
+| [TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification](../../papers/arxiv-2612.09765/) | 2026-12-08 | 43 |
+| [Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL](../../papers/arxiv-2612.09666/) | 2026-12-08 | 40 |
+| [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](../../papers/arxiv-2612.11301/) | 2026-12-08 | 40 |
+| [Mol-1: Open Frontier Biomolecular Intelligence](../../papers/arxiv-2612.08103/) | 2026-12-08 | 39 |
+| [An Uncertainty-Aware Decision Framework for Academic Risk Prediction Using Conformal Prediction](../../papers/arxiv-2612.09113/) | 2026-12-08 | 39 |
 | [Predicting Final Model Behavior with Function Coordinates is Feasible](../../papers/arxiv-2612.07984/) | 2026-12-07 | 44 |
 | [Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor](../../papers/arxiv-2612.07364/) | 2026-12-07 | 43 |
 | [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](../../papers/arxiv-2612.05204/) | 2026-12-03 | 41 |
@@ -23,7 +29,6 @@ description: "Distributed Training & Checkpointing"
 | [TERIM: Curriculum-Induced Compositional Specialists for Auditable Cooperative Multi-Agent Reinforcement Learning](../../papers/arxiv-2612.00471/) | 2026-11-30 | 42 |
 | [Anatomy of a Data Pipeline in Deep Learning Training](../../papers/arxiv-2611.37532/) | 2026-11-30 | 42 |
 | [The Resolution Blind Spot: How Proxy Metrics and LLM-as-a-Judge Mask Forgetting and Reject Pareto-Superior Models in Low-Resource 7B Fine-Tuning](../../papers/arxiv-2611.37140/) | 2026-11-30 | 39 |
-| [Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies](../../papers/arxiv-2611.41246/) | 2026-11-30 | 39 |
 | [Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model](../../papers/arxiv-2611.35966/) | 2026-11-30 | 38 |
 | [Manifold Pretraining Engineering: Right Geometry, Right Time, Right Place](../../papers/arxiv-2611.38504/) | 2026-11-28 | 39 |
 | [Randomized Forward Mode of Automatic Differentiation For Optimization Algorithms](../../papers/arxiv-2310.14168/) | 2026-11-25 | 38 |
@@ -159,7 +164,6 @@ description: "Distributed Training & Checkpointing"
 | [ShardMeter: Sharded and Geo-Distributed Training Without the Guesswork](../../papers/arxiv-2608.23840/) | 2026-08-24 | 49 |
 | [Evaluation Awareness in Language Models: Representation, Verbalization, and Control](../../papers/arxiv-2608.21766/) | 2026-08-22 | 39 |
 | [SLAI T-Rex: Full-Parameter Post-training of the DeepSeek-V4 Family on Ascend SuperPOD](../../papers/arxiv-2607.20145/) | 2026-08-20 | 47 |
-| [Training Leaves Traces: Centered Residual Signatures for Language Model Lineage Verification](../../papers/arxiv-2608.14929/) | 2026-08-18 | 41 |
 | [Nanbeige4.2-3B on Apple Silicon: Fixing Deployment Bugs and Decreasing Looped Transformer Memory Overhead](../../papers/arxiv-2608.13987/) | 2026-08-17 | 45 |
 | [DepTGL: A Parallel Framework for Memory-based TGNN Training with Adaptive Temporal Data Dependency Management](../../papers/arxiv-2608.16305/) | 2026-08-17 | 45 |
 | [Gathered, Not Admitted: How Attention Brings a Latent Variable into Verbalizable Form](../../papers/arxiv-2608.15022/) | 2026-08-15 | 42 |

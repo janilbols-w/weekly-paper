@@ -39,7 +39,7 @@ A deployed diffusion model is rarely the model that was trained: quantization, p
 ## 元数据
 
 - 作者：Arnab Sanyal, Sandeep P. Chinchali
-- 发布：2026-12-01；更新：2026-12-02
+- 发布：2026-12-01；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/arnabsanyal/stork](https://github.com/arnabsanyal/stork)
 - 阅读深度：metadata

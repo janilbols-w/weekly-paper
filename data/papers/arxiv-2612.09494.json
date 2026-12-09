@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2612.09494",
+  "title": "BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator",
+  "abstract": "Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear-projection weights to {-1, 0, +1}, which makes them attractive for inference on the user's own machine at batch size one. Unfortunately, decoding a ternary LLM is limited by data movement: each token transfers all projection weights and a growing key-value (KV) cache from DRAM to the processor and uses each weight only once. Prior ternary inference engines make the arithmetic cheap but do not reduce this data movement, and prior processing-in-memory architectures target non-ternary LLMs with multiply-accumulate units. We propose BitAcc, a hierarchical processing-near-memory architecture on a DDR5 memory module. BitAcc leverages the key observation that a ternary projection splits into an activation-dependent part that is small and identical for all DRAM banks, and a weight-dependent part that is large and needs no multiplier. BitAcc executes the weight-dependent part and attention in bank-level processing engines (PEs) next to the banks that store the weights and the KV cache, and the activation-dependent part once, in a DIMM-level PE that all banks share. We implement both PEs in RTL and evaluate BitAcc with a Ramulator 2.0-based cycle-level simulator across twelve BitNet configurations (125M to 100B parameters). At a 128-token KV history, BitAcc improves decoding throughput by 3.14x, 3.18x, and 10.87x on average over BitNet.cpp, T-MAC, and llama.cpp on an Apple M2 Ultra, and exceeds by 5.1-17.3x the theoretical throughput of any processor that reads the weights from the same DDR5 rank. Its throughput improves by 3.85x from one to eight DRAM chips, and it reduces the time that decoding waits for off-chip data movement by 103x on average. The bank-level PEs occupy 32.95% of the area of a 16-Gb DDR5 die. BitAcc's simulation infrastructure is available at https://github.com/Jihochau/bitacc_release",
+  "url": "https://arxiv.org/abs/2612.09494",
+  "pdf_url": "https://arxiv.org/pdf/2612.09494",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Zhihao Zhou",
+    "Shengzhe Lyu",
+    "Haocong Luo",
+    "Zhiheng Yue",
+    "Onur Mutlu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/Jihochau/bitacc_release",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "hardware-edge",
+    "leaf": "Hardware-aware & Edge Inference",
+    "leaf_zh": "硬件感知与边缘推理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "accelerator"
+  ],
+  "score": 51,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 12,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: accelerator",
+    "quantitative claim detected",
+    "code/artifact link detected"
+  ],
+  "summary_en": "Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear-projection weights to {-1, 0, +1}, which makes them attractive for inference on the user's own machine at batch size one.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.09494",
+      "url": "https://arxiv.org/abs/2612.09494"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "arxiv:2508.12851",
+  "title": "DanceMoE: Collaborative MoE Inference at the Edge via Activation-Aware Expert Placement",
+  "abstract": "Mixture-of-Experts (MoE) have become a cornerstone for training and scaling large language models (LLMs), offering substantial gains in model capacity and efficiency through sparse expert activation. However, serving these models remains challenging in practice, particularly in resource-constrained edge environments, due to their large memory footprint and complex communication demands. While centralized cloud inference is common, it incurs high infrastructure costs, along with latency and privacy concerns. A few recent edge MoE works propose memory-efficient strategies but typically focus on single-device or homogeneous setups. This paper presents DanceMoE, an efficient MoE inference framework that enables activation-aware expert placement across collaborative, GPU-equipped edge servers. DanceMoE leverages the inherent sparsity of MoE models and workload locality to minimize cross-server communication and enable efficient expert placement under GPU memory constraints. It introduces a data-driven, activation-aware placement algorithm that balances local coverage and memory usage across servers, alongside a lightweight migration mechanism that adapts expert assignments under evolving workloads. We evaluate DanceMoE on modern MoE models and widely used datasets, demonstrating up to 30.6% lower inference latency, and substantial communication reduction compared to state-of-the-art baselines, showcasing the effectiveness of collaborative edge-based MoE inference. Our code is available at https://github.com/PointerA/DanceMoE.",
+  "url": "https://arxiv.org/abs/2508.12851",
+  "pdf_url": "https://arxiv.org/pdf/2508.12851",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Tian Wu",
+    "Jianqiang Zhong",
+    "Liming Wang",
+    "Liangkun Chen",
+    "Zijian Wen",
+    "Xiaoxi Zhang",
+    "Xu Chen",
+    "Jingpu Duan",
+    "Xianwei Zhang",
+    "Jinhang Zuo"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/PointerA/DanceMoE",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "moe-efficiency",
+    "leaf": "MoE Efficiency",
+    "leaf_zh": "MoE 路由与专家优化"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "moe inference"
+  ],
+  "score": 55,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 13,
+    "practical_impact": 11,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: moe inference",
+    "no quantitative claim in metadata",
+    "code/artifact link detected"
+  ],
+  "summary_en": "Mixture-of-Experts (MoE) have become a cornerstone for training and scaling large language models (LLMs), offering substantial gains in model capacity and efficiency through sparse expert activation.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [
+    "2026-W50"
+  ],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2508.12851",
+      "url": "https://arxiv.org/abs/2508.12851"
+    }
+  ]
+}

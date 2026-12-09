@@ -39,7 +39,7 @@ Large Language Model (LLM) agents increasingly rely on external memory systems t
 ## 元数据
 
 - 作者：Eric Hanchen Jiang, Zhi Zhang, Yuchen Wu, Levina Li, Dong Liu, Xiao Liang, Rui Sun, Yubei Li, Edward Sun, Haozheng Luo, Zhaolu Kang, Aylin Caliskan, Kai-Wei Chang, Ying Nian Wu
-- 发布：2026-10-06；更新：2026-10-06
+- 发布：2026-10-06；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

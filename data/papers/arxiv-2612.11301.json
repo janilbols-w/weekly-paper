@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.11301",
+  "title": "Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G",
+  "abstract": "The ongoing 3GPP work on 6G places two trends at the center of the mobile system: agentic systems built on large language models (LLMs), and non-terrestrial access. Despite its rapid development, what remains widely unaddressed is the important aspect of operational governance, i.e., how an agent bounds, undoes, and verifies the changes it applies to a running network, including the non-terrestrial network segment, and whether its report of success can be trusted. This paper proposes a hierarchical, multi-agent, intent-based system (IBS) in which a dedicated decision model can make decisions under infrastructure constraints, while the multi-domain mobile network verifies every decision and does not rely solely on agent reports. As a baseline for operational governance, we propose to deploy rollbacks and checkpoints: while domain agents act only through typed tools to guarantee bounded actions, every change is recorded as a checkpoint, and a plan succeeds only when the checks of each affected domain and of the end-to-end service pass; otherwise, it is rolled back. We employ Jev to replace the LLM as decision model in mapping actions to agents. We evaluate the system architecture on an emulated 6G testbed, i.e., with emulated terrestrial and non-terrestrial access, along with an independent oracle that observes the network states. The multi-agent IBS lowers the share of unsafe runs from 25-32% to 1122% and uses 2.5-3 times fewer LLM tokens, mainly because it refuses harmful intents and rolls back changes that break the service. However, 25-29% of the agent's PASS reports are not confirmed by the independent oracle. The Jev model we use maps actions 7 times faster than the LLM and slightly more accurately, though our test shows its confidence is not calibrated. GEO access changes the outcomes by only a few percent but stretches the 95th percentile of the reconnection time from 18s to 65s.",
+  "url": "https://arxiv.org/abs/2612.11301",
+  "pdf_url": "https://arxiv.org/pdf/2612.11301",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Iulisloi Zacarias",
+    "Fin Gentzen",
+    "Marla Grunewald",
+    "Admela Jukan"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.NI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "The ongoing 3GPP work on 6G places two trends at the center of the mobile system: agentic systems built on large language models (LLMs), and non-terrestrial access.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.11301",
+      "url": "https://arxiv.org/abs/2612.11301"
+    }
+  ]
+}

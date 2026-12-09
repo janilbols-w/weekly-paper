@@ -5,10 +5,13 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **176** 篇。
+累计收录 **180** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload](../../papers/arxiv-2612.11196/) | 2026-12-08 | 44 |
+| [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](../../papers/arxiv-2612.05815/) | 2026-12-08 | 41 |
+| [FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration](../../papers/arxiv-2612.09790/) | 2026-12-08 | 38 |
 | [Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving](../../papers/arxiv-2612.07603/) | 2026-12-07 | 45 |
 | [RIS-Kernel: A Model-Agnostic Architecture for Long-Context LLM Inference via Sparse Attention](../../papers/arxiv-2607.21927/) | 2026-12-07 | 44 |
 | [Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](../../papers/arxiv-2612.06559/) | 2026-12-07 | 38 |
@@ -120,6 +123,7 @@ description: "Serving Engines & Runtimes"
 | [DynBranch: Speculative Subgraph Reuse for Dynamic Agentic LLM Serving](../../papers/arxiv-2609.31047/) | 2026-09-28 | 44 |
 | [Beyond Energy: When Sustainability Dimensions Reshape LLM Serving Decisions](../../papers/arxiv-2609.35569/) | 2026-09-28 | 44 |
 | [Tool Waiting and Re-arrival in Compile-Time-Static LLM Serving: Cost Mechanisms and Configuration Selection](../../papers/arxiv-2609.34663/) | 2026-09-28 | 42 |
+| [Resource-Efficient Speculative Decoding for Long-Context LLM Serving](../../papers/arxiv-2609.33184/) | 2026-09-27 | 46 |
 | [Does Execution Require Target KV Fidelity? A Mixed-Fidelity KV Runtime for LLM Serving](../../papers/arxiv-2609.33536/) | 2026-09-27 | 45 |
 | [Rethinking Training-Inference Mismatch in LLM Reinforcement Learning: Where It Arises and How to Correct It](../../papers/arxiv-2609.32444/) | 2026-09-26 | 48 |
 | [RR-Evict: Fine-Grained Prefix Cache Eviction beyond LRU for Agentic LLM Serving](../../papers/arxiv-2609.32278/) | 2026-09-26 | 43 |
@@ -147,7 +151,7 @@ description: "Serving Engines & Runtimes"
 | [RW-TTT: Batched Serving for Request-Owned Test-Time Training State](../../papers/arxiv-2605.28053/) | 2026-09-04 | 39 |
 | [Improving Hit Ratios in LLM Serving: From Descriptive Characterization to Prescriptive Optimization](../../papers/arxiv-2609.02027/) | 2026-09-02 | 43 |
 | [Characterizing CPU-Induced Slowdowns in Multi-GPU LLM Inference](../../papers/arxiv-2603.22774/) | 2026-08-28 | 44 |
-| [TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving](../../papers/arxiv-2608.25523/) | 2026-08-26 | 44 |
+| [TOPAS: Workflow-Aware Prefix-State Scheduling for Multi-Agent LLM Serving](../../papers/arxiv-2608.25523/) | 2026-08-26 | 45 |
 | [Simthesizer: An Agent-Driven Simulation Framework for LLM Serving Systems](../../papers/arxiv-2608.24650/) | 2026-08-25 | 45 |
 | [Benchmarking LLM Serving Systems for Agentic AI Workloads with XPerf](../../papers/arxiv-2608.20370/) | 2026-08-24 | 40 |
 | [PowerSlider: Exploiting Phase Asymmetry for LLM Serving under Demand Response](../../papers/arxiv-2608.21719/) | 2026-08-22 | 48 |
@@ -169,8 +173,8 @@ description: "Serving Engines & Runtimes"
 | [P-PAS: Prefill-Pressure Adaptive Scheduling for Long-Context LLM Serving](../../papers/arxiv-2608.15171/) | 2026-08-15 | 47 |
 | [Online Inference for Quantile Distributional Reinforcement Learning](../../papers/arxiv-2608.12973/) | 2026-08-14 | 41 |
 | [Potential Applications of HBF in LLM Serving Systems](../../papers/arxiv-2608.13127/) | 2026-08-13 | 41 |
+| [HBF Sucks? A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving](../../papers/arxiv-2608.11668/) | 2026-08-12 | 46 |
 | [Astrolabe: Balancing Load in LLM Serving with Randomized Prediction-Guided Scheduling](../../papers/arxiv-2508.03611/) | 2026-08-12 | 46 |
-| [HBF Sucks? A Full-Stack Characterization of High-Bandwidth Flash for KV-Centric LLM Serving](../../papers/arxiv-2608.11668/) | 2026-08-12 | 40 |
 | [MoE-Prism: Disentangling Monolithic Experts for Elastic MoE Services via Model-System Co-Designs](../../papers/arxiv-2510.19366/) | 2026-08-11 | 40 |
 | [An Event-Driven Cloud-Native Wearable Analytics Framework for Real-Time Clinical Workloads](../../papers/arxiv-2608.11402/) | 2026-08-11 | 39 |
 | [OmniInfer: System-Wide Acceleration Techniques for Optimizing LLM Serving Throughput and Latency](../../papers/arxiv-2511.22481/) | 2026-08-10 | 43 |

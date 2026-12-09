@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2612.09853",
+  "title": "LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing",
+  "abstract": "Knowledge editing (KE) aims to update knowledge according to new facts in large language models (LLMs) while preserving unrelated knowledge. Existing KE methods exhibit limited portability, highlighting a bottleneck in multi-hop reasoning that involves combining edited facts with pre-existing knowledge encoded in the model. To this end, we propose LinkEdit, which explicitly trains the model to link edited facts with its pre-existing knowledge. Specifically, we draw on the model's internal beliefs, i.e., the subset of pre-existing knowledge that can be explicitly elicited from the model, and organize them with edited facts into an internal belief graph. From this graph, we derive knowledge-linking tasks that require the model to identify relational paths connecting given entity pairs. We then train the model on the knowledge-linking tasks using hyperbolic-guided on-policy self-distillation (HG-OPSD). During training, obsolete knowledge that conflicts with updated facts can interfere with the editing process by undermining the reliability of teacher supervision. To mitigate this interference, HG-OPSD adopts a hyperbolic semantic reweighting mechanism that uses nested hyperbolic cones to distinguish potentially interfering semantics from unrelated or update-consistent semantics, enabling selective downweighting of unreliable teacher supervision. Extensive experiments across text-only, text-to-visual, and multimodal knowledge editing settings demonstrate that LinkEdit improves knowledge portability while maintaining competitive performance on other editing metrics. Code is available at https://github.com/WeiWu2025/LinkEdit.",
+  "url": "https://arxiv.org/abs/2612.09853",
+  "pdf_url": "https://arxiv.org/pdf/2612.09853",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Wei Wu",
+    "Yuwei Wu",
+    "Xiaomeng Fan",
+    "Mingyang Gao",
+    "Chunbai Wu",
+    "Zhi Gao",
+    "Che Sun"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/WeiWu2025/LinkEdit",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distillation"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 5,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distillation",
+    "no quantitative claim in metadata",
+    "code/artifact link detected"
+  ],
+  "summary_en": "Knowledge editing (KE) aims to update knowledge according to new facts in large language models (LLMs) while preserving unrelated knowledge.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.09853",
+      "url": "https://arxiv.org/abs/2612.09853"
+    }
+  ]
+}

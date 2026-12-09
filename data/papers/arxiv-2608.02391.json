@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2608.02391",
   "title": "Cooperative Coevolution for Resource-Constrained Agentic LLM Post-Training",
-  "abstract": "Tool-using large language model (LLM) agents produce long, multi-turn trajectories, making gradient-based post-training memory-intensive. Evolution strategies (ES) enable memory-efficient full-parameter post-training without backpropagation and can eventually match the performance of gradient-based reinforcement learning (RL). However, resource-constrained settings typically offer only a few GPUs, so the high GPU-hour requirements of ES translate into prohibitively long training times. To address this, we introduce Cooperative Parameter-subspace Evolution Strategy (CoPES), a cooperative coevolutionary method that decomposes the full parameter space into lower-dimensional subspaces and searches over them cooperatively to improve optimization efficiency. On Qwen3.5-4B math, CoPES recovers 92% of full-parameter GRPO's validation-accuracy gain within the GPU-hour budget of GRPO's best validation checkpoint, versus 67% for standard ES. Its theoretical GPU memory requirement is less than one-eighth that of full-parameter GRPO. It consistently outperforms standard ES and LoRA-based GRPO on all evaluated pass@k metrics across five math benchmarks. CoPES's gains extend to Qwen3.5-9B with unchanged optimization hyperparameters and to multi-hop QA. These results demonstrate an improved trade-off between memory requirements and training time for agentic LLM post-training under resource constraints. The code is open-sourced in https://github.com/MetaronWang/CoPES",
+  "abstract": "Tool-using large language model (LLM) agents produce long, multi-turn trajectories, making gradient-based post-training memory-intensive. Evolution strategies (ES) enable memory-efficient full-parameter post-training without backpropagation and can eventually match the performance of gradient-based reinforcement learning (RL). However, resource-constrained settings typically offer only a few GPUs, so the high GPU-hour requirements of ES translate into prohibitively long training times. To address this, we introduce Cooperative Parameter-subspace Evolution Strategy (CoPES), a cooperative coevolutionary method that evaluates perturbations from randomly regrouped parameter subspaces against the same model and weights these directions by their jointly standardized rewards to form one synchronous full-parameter update. Requiring less than one-eighth the theoretical GPU memory of full-parameter GRPO on Qwen3.5-4B math, CoPES recovers 92% of GRPO's validation-accuracy gain at 16 updates within GRPO's peak GPU-hour budget, versus 67% for standard ES. CoPES reaches 88% validation accuracy using about one-third of the A100 GPU-hours that standard ES needs to reach that level. At the 16-step checkpoint, it also outperforms standard ES and LoRA-based GRPO across all evaluated pass@k metrics on five math benchmarks. Reusing the Qwen3.5-4B math hyperparameters, CoPES improves pass@1 over both baselines across all five math benchmarks on Qwen3.5-9B and outperforms standard ES across all three multi-hop QA benchmarks at 4B. These results demonstrate an improved trade-off between memory requirements and training time for agentic LLM post-training under resource constraints. The code is open-sourced in https://github.com/MetaronWang/CoPES.",
   "url": "https://arxiv.org/abs/2608.02391",
   "pdf_url": "https://arxiv.org/pdf/2608.02391",
   "published": "2026-08-03",
-  "updated": "2026-11-10",
+  "updated": "2026-12-08",
   "authors": [
     "Zhiyuan Wang",
     "Shengcai Liu",
@@ -42,11 +42,11 @@
   "keyword_evidence": [
     "gpu memory"
   ],
-  "score": 44,
+  "score": 46,
   "score_components": {
     "relevance": 12,
     "novelty": 6,
-    "rigor": 9,
+    "rigor": 11,
     "practical_impact": 7,
     "reproducibility": 7,
     "credibility": 3
@@ -62,7 +62,7 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-08-05T02:30:52+00:00",
-  "last_seen": "2026-12-08T04:35:06+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
   "featured_weeks": [],
   "source_records": [
     {

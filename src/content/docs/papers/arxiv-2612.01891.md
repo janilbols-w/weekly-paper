@@ -39,7 +39,7 @@ In this technical report, we introduce TranscribePsy-250M, a family of compact m
 ## 元数据
 
 - 作者：Tianchi Liu, Nicholas Moratelli, Mohammadreza Zolfaghari, Khurram Azeem Hashmi, Rishabh Jain, Louis Lu, Chang Dae Park, Pengfei Wei, Amril Nazir
-- 发布：2026-12-02；更新：2026-12-02
+- 发布：2026-12-02；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

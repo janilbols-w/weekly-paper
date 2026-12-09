@@ -39,7 +39,7 @@ Unlike conventional architectures that treat memory as static pattern storage, t
 ## 元数据
 
 - 作者：Bhuvanesh S. Kayarabettu, Hamed Poursiami, Keiland Cooper, Babak Shahbaba, Norbert Fortin, Maryam Parsa, Akhilesh Jaiswal
-- 发布：2026-11-02；更新：2026-11-02
+- 发布：2026-11-02；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

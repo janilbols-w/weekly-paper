@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2609.33184",
   "title": "Resource-Efficient Speculative Decoding for Long-Context LLM Serving",
-  "abstract": "Speculative decoding reduces sequential Target model calls by verifying multiple tokens from the Draft model in parallel. Yet KV Cache growth limits long-context serving under constrained GPU memory. Offloading KV to CPU memory relieves this pressure. However, existing offloading schemes restore the full KV history before attention and fail to fully exploit the benefits of KV sharing across queries within a verification round. Existing parallel speculative decoding methods also overlook idle GPU compute capacity while memory-bandwidth-bound Target verification waits for historical KV. We present SpecStream, a speculative decoding system that begins verification without waiting for the full KV history to be restored and exploits compute bubbles during KV transfers for concurrent drafting on the same GPUs. It offloads only Target-committed history, keeping candidate rollback local to the GPUs. Each streamed KV chunk serves all queries in the round, with online softmax preserving full attention. Target-priority scheduling controls Draft concurrent execution under resource limits to constrain interference with Target verification. Experiments show that SpecStream maintains task quality close to SGLang speculative decoding while supporting more concurrent requests under limited GPU memory. Across different datasets, it achieves average throughput speedups of 1.41$\\times$ and 1.32$\\times$ over the offloading baseline for Qwen3 and InternLM2.5, respectively. Compared with parallel speculative decoding on separate Target and Draft GPUs, SpecStream improves output throughput per GPU by an average of 55.4%.",
-  "url": "http://arxiv.org/abs/2609.33184v1",
-  "pdf_url": "https://arxiv.org/pdf/2609.33184v1",
+  "abstract": "Speculative decoding reduces calls to the Target model by verifying several Draft-proposed tokens in parallel in a single Target forward pass. Both models' KV Caches grow with sequence length, limiting long-sequence generation and batched inference under constrained GPU memory. Offloading KV to CPU memory relieves this pressure, but the extra transfers can slow both the generation of candidate tokens and Target verification. We present SpecStream, a speculative decoding system that exploits the distinct KV access patterns of the Target and Draft models to coordinate KV management and execution across CPUs and GPUs. For the Target, SpecStream offloads only committed KV history and uses multi-query streaming verification. Each KV chunk serves all verification queries in the round as soon as it arrives. Online softmax combines the partial results to preserve full attention. For the Draft, the CPU computes attention over offloaded KV, and the GPU handles the remaining computation. This avoids moving the same history KV back to the GPU at every drafting step. SpecStream also gives the Target priority on shared GPUs, using idle GPU compute capacity during KV transfers to enable parallel speculation. Experiments show that SpecStream maintains task quality while supporting longer outputs and more concurrent requests than speculative decoding with fully GPU-resident KV. Under the same workloads, its average output throughput ranges from 1.44$\\times$ to 2.82$\\times$ that of the offloading baselines. Compared with parallel speculative decoding on separate Target and Draft GPUs, SpecStream improves output throughput per GPU by 51.96\\% on average.",
+  "url": "https://arxiv.org/abs/2609.33184",
+  "pdf_url": "https://arxiv.org/pdf/2609.33184",
   "published": "2026-09-27",
-  "updated": "2026-09-27",
+  "updated": "2026-12-08",
   "authors": [
     "Fei Li",
     "Song Liu",
@@ -13,7 +13,7 @@
     "Jinyu Wang",
     "Weiguo Wu"
   ],
-  "source": "arXiv",
+  "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
     "cs.AR"
@@ -24,51 +24,55 @@
   "comment": "14 pages, 10 figures",
   "code_url": "",
   "primary_category": {
-    "domain_id": "efficient-inference",
-    "domain": "LLM Efficient Inference",
-    "domain_zh": "LLM 高效推理",
-    "group_id": "model-algorithm",
-    "group": "Model & Algorithm Efficiency",
-    "group_zh": "模型与算法效率",
-    "leaf_id": "speculative-decoding",
-    "leaf": "Speculative Decoding",
-    "leaf_zh": "推测解码"
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
   },
   "secondary_tags": [
-    "serving-engine",
+    "speculative-decoding",
     "cache-offload-memory"
   ],
   "keyword_evidence": [
-    "draft model",
-    "speculative decoding"
+    "llm serving"
   ],
-  "score": 50,
+  "score": 46,
   "score_components": {
-    "relevance": 18,
+    "relevance": 16,
     "novelty": 5,
     "rigor": 11,
-    "practical_impact": 11,
+    "practical_impact": 9,
     "reproducibility": 2,
     "credibility": 3
   },
   "score_evidence": [
-    "taxonomy keywords: draft model, speculative decoding",
+    "taxonomy keywords: llm serving",
     "no quantitative claim in metadata",
     "no code link detected in metadata"
   ],
-  "summary_en": "Speculative decoding reduces sequential Target model calls by verifying multiple tokens from the Draft model in parallel.",
+  "summary_en": "Speculative decoding reduces calls to the Target model by verifying several Draft-proposed tokens in parallel in a single Target forward pass.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-10-02T04:46:58+00:00",
-  "last_seen": "2026-12-08T04:35:06+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
   "featured_weeks": [],
   "source_records": [
     {
       "source": "arXiv",
       "id": "http://arxiv.org/abs/2609.33184v1",
       "url": "http://arxiv.org/abs/2609.33184v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2609.33184",
+      "url": "https://arxiv.org/abs/2609.33184"
     }
   ]
 }

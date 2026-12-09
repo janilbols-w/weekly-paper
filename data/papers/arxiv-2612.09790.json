@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.09790",
+  "title": "FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration",
+  "abstract": "In modern LLM serving systems, strict mode for agent function calls relies on constrained decoding to guarantee schema-valid tool invocations. However, existing constrained decoding backends suffer from low throughput in practical serving systems. A major reason is that constraint enforcement is performed through CPU-centric symbolic execution or per-request grammar processing, which forces the GPU to wait after each decode step, creating a GPU bubble. This situation becomes more severe under large-batch multi-schema workloads, where different requests may follow different function-call schemas. We therefore present FACT, a Function-call Agent Constrained decoding system with Throughput-oriented GPU acceleration. FACT is based on the observation that practical function-call schemas are bounded and highly regular, so they can be represented as tokenizer-aware Deterministic Finite Automata (DFAs) and enforced through parallel GPU table lookups. FACT combines a Compact Schema Builder, which precompiles schemas into compact GPU-resident DFA tables, with a GPU Batch Constraint Executor, which batches valid-token masking and DFA-state updates on the GPU. Under large-batch multi-schema function-calling workloads, evaluation results show that FACT increases Tokens Per Second (TPS) by $2.02\\times$ on average, compared to prior state-of-the-art constrained-decoding backends. FACT also preserves 100.00% schema-valid outputs in the end-to-end function-call accuracy evaluation.",
+  "url": "https://arxiv.org/abs/2612.09790",
+  "pdf_url": "https://arxiv.org/pdf/2612.09790",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Ziheng Qin",
+    "Jiuchen Shi",
+    "Zhiyuan Hu",
+    "Yuhui Li",
+    "Jiannong Cao"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "In modern LLM serving systems, strict mode for agent function calls relies on constrained decoding to guarantee schema-valid tool invocations.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.09790",
+      "url": "https://arxiv.org/abs/2612.09790"
+    }
+  ]
+}

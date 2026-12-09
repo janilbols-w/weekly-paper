@@ -5,10 +5,15 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **181** 篇。
+累计收录 **185** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs](../../papers/arxiv-2612.08874/) | 2026-12-08 | 49 |
+| [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](../../papers/arxiv-2612.10513/) | 2026-12-08 | 47 |
+| [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](../../papers/arxiv-2612.11346/) | 2026-12-08 | 45 |
+| [Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models](../../papers/arxiv-2612.08309/) | 2026-12-08 | 43 |
+| [SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding](../../papers/arxiv-2612.08211/) | 2026-12-08 | 43 |
 | [CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding](../../papers/arxiv-2612.06332/) | 2026-12-07 | 52 |
 | [Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models](../../papers/arxiv-2612.06600/) | 2026-12-07 | 40 |
 | [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](../../papers/arxiv-2612.05572/) | 2026-12-03 | 52 |
@@ -114,7 +119,6 @@ description: "Speculative Decoding"
 | [LongSpark: Efficient speculative decoding with a fixed-cost parallel drafter](../../papers/arxiv-2609.37029/) | 2026-09-29 | 41 |
 | [FastGuide: Accelerating Reward Guidance for Diffusion Large Language Models](../../papers/arxiv-2609.36202/) | 2026-09-28 | 39 |
 | [Aurora-X: Built for Extreme Time Series Forecasting](../../papers/arxiv-2609.31038/) | 2026-09-28 | 38 |
-| [Resource-Efficient Speculative Decoding for Long-Context LLM Serving](../../papers/arxiv-2609.33184/) | 2026-09-27 | 50 |
 | [From Position Risks to Block Survival: Faster Generation for Diffusion Language Models](../../papers/arxiv-2609.33390/) | 2026-09-27 | 39 |
 | [TIDE: Temporal Incremental Draft Engine for Self-Improving LLM Inference](../../papers/arxiv-2602.05145/) | 2026-09-25 | 40 |
 | [NebulaSD: Many-for-Many Speculative Decoding](../../papers/arxiv-2609.29364/) | 2026-09-24 | 46 |

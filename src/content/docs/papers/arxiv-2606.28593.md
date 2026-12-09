@@ -39,7 +39,7 @@ While recent vision-language models (VLMs) have achieved significant improvement
 ## 元数据
 
 - 作者：Anya Ji, Abhijith Varma Mudunuri, David M. Chan, Alane Suhr
-- 发布：2026-11-10；更新：2026-11-10
+- 发布：2026-11-10；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

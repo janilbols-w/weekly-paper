@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2610.34886",
+  "title": "ThinkBit: Search Codewords, Recalibrate Scales, Select by Reasoning",
+  "abstract": "Reasoning language models generate thousands of tokens per answer, and generation speed is limited by memory bandwidth, so storing weights in two bits instead of bfloat16 can potentially make inference ~8x cheaper. Two-bit methods are usually judged by perplexity and multiple-choice question-answering accuracy, both of which say little about whether a model can still reason through more difficult problems. We present ThinkBit, a strictly scalar two-bit framework built to preserve reasoning, in which every weight is an integer codeword times a bfloat16 scale shared by a group of weights. We first use a sensitivity metric to assign each layer a ternary, 2-bit, or 3-bit tier under a decoder bit budget. This is followed by a layerwise Gumbel-softmax-based scalar quantization algorithm that searches for codewords block by block. Since a layerwise scheme does not capture how quantized layers interact with each other, we recalibrate scales, with the codewords frozen, using a knowledge-distillation-based loss against the teacher model. We then perform a short quantization-aware training (QAT) stage that lets the model mimic the base model's distribution by reassigning codewords. Finally, strict accuracy on MATH training problems selects among recalibrated and QAT checkpoints. On Qwen3-1.7B at matched size, our recalibrated checkpoint scores 46.6 on MATH-500 against 30.0 for EfficientQAT trained on the same data, and the checkpoint selected on MATH training problems scores 79.5 after QAT on reasoning traces. At 0.52 GB it is smaller than every published 2-bit GGUF of the model yet more accurate on reasoning tasks. At 14B, a model quantized using ThinkBit at 3.74 GB scores 95.5 on MATH-500, against 97.5 for the 29.5 GB bfloat16 model.",
+  "url": "https://arxiv.org/abs/2610.34886",
+  "pdf_url": "https://arxiv.org/pdf/2610.34886",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Rhea Sanjay Sukthanker",
+    "Pashmina Cameron"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.CL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "quantization",
+    "quantized"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 6,
+    "rigor": 5,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: quantization, quantized",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Reasoning language models generate thousands of tokens per answer, and generation speed is limited by memory bandwidth, so storing weights in two bits instead of bfloat16 can potentially make inference ~8x cheaper.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2610.34886",
+      "url": "https://arxiv.org/abs/2610.34886"
+    }
+  ]
+}

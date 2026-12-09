@@ -1,15 +1,15 @@
 ---
 title: "FlashProve-Next: Verifiable Inference for Production LLM APIs"
-description: "Clients of closed-weight LLM APIs cannot verify whether a provider ran the advertised model, precision, hidden prompt, and reasoning budget."
+description: "A client of a closed-weight LLM API cannot see what ran behind the reply."
 ---
 
-**评分：41/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
+**评分：49/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
 
 [论文原文](https://arxiv.org/abs/2611.33741) · [PDF](https://arxiv.org/pdf/2611.33741)
 
 ## 一句话摘要
 
-Clients of closed-weight LLM APIs cannot verify whether a provider ran the advertised model, precision, hidden prompt, and reasoning budget.
+A client of a closed-weight LLM API cannot see what ran behind the reply.
 
 ## 为什么值得关注
 
@@ -17,29 +17,29 @@ Clients of closed-weight LLM APIs cannot verify whether a provider ran the adver
 
 ## 摘要原文
 
-Clients of closed-weight LLM APIs cannot verify whether a provider ran the advertised model, precision, hidden prompt, and reasoning budget. Existing approaches either trust hardware or third parties, or re-prove every layer of an integer surrogate at high cost while diverging from native floating-point serving. FlashProve-Next produces verifiable, zero-knowledge-masked proofs for individual LLM API responses without modifying native serving (bf16/fp8/mxfp4, random sampling, FlashAttention, CUDA graphs, batching, prefix caching) and without disclosing weights, hidden prompts, hidden reasoning, or activations (dense profiles fix coarse geometry; cross-architecture hiding is deferred). A non-depleting Reed-Solomon weight commitment model_id opens inside proofs via hidden column openings, while local per-operator rounding contracts remove integer surrogates and the refusal-bit leak. Cost-weighted spot-checking supports non-interactive public verification (NI-315, $\varepsilon \le 2^{-40}$, $Q \le 2^{64}$) and external-seed C_pre mode (ExtSeed-153, $\varepsilon \le 2^{-20}$, $Q_{\rm samp} \le 2^{30}$). Twenty-eight Lean 4 modules (696 declarations, zero sorry, standard axioms only) mechanize round-by-round soundness, bucketed sampling, $\mathbb{F}_{p^3}$ constrained-mask binding, causal masking, six IR gadgets, and executable FPN2 verifiers. Five-model Blackwell calibration gives zero false rejections across 1.85M GEMM/MoE blocks and 1.96M non-GEMM rows. Our zero-Phase-2 folded backend (folded ZK simulator open) proves Qwen3-0.6B ExtSeed-153 (1.47B cells, 8 MiB) in 450.2 s GPU (10.76 s CPU) at unique-decoding $Q=128$, passes a 14/14 cheating matrix, and scales to 36-layer Qwen3-4B (dev $4+2$) and live vLLM Qwen3-30B-A3B-FP8 Relation 6 (1.49 s prove, 23.4 ms Rust verify, public weight tiles). Rust fpn-verify checks 8 MiB FPN2 Relation 2 proofs in 10.1 ms on CPU.
+A client of a closed-weight LLM API cannot see what ran behind the reply. FlashProve-Next lets the provider prove, after replying, that sampled parts of the execution agree with a committed checkpoint while the engine keeps serving native bf16, fp8, and mxfp4 weights. The provider commits to its trace first; the client draws a challenge selecting positions, layers, and weight blocks; a separate process proves one fixed circuit over those units linked to the full token transcript. Across three checkpoints from two model families (Qwen3-4B bf16 dense, gpt-oss-20b mxfp4 MoE with 32 experts, and Qwen3-30B-A3B-FP8 fp8 block-scaled MoE with 128 experts), all three share one static circuit_root and a fixed 8,388,608-byte proof container (8+8+8 dev draws, 128-256-token context), taking 50, 114, and 93 s in the Python prover's prove stage on one GPU. On Qwen3-4B behind live vLLM with full CUDA graphs, the post_commit response adds a 595 B receipt, live HTTP keeps 50.3% of baseline throughput, and proving takes 45-52 s per request (334-383x batch-amortized serving time, excluding witness prep). A CPU without weights verifies all 24 honest proofs in 283-391 ms (Rust) or 485-631 ms (WebAssembly), and a real Qwen3-4B proof ships for offline checking. On the released circuit, 13/14 dense cheats on Qwen3-4B and all targeted MoE, top-k, attention-sink, fp8-scale, and cross-family cheats are rejected; spot checking and coarse bands admit escapes (observed on Qwen3-4B int4 down_proj and up_proj, and a single tail MoE expert hit in 2/8 draws). Reply-token sampling is not checked. Lean 4 checks 998 declarations across 37 modules (903 deployed) giving verifier refinement and conditional soundness and masking reductions. Independent personal project, not affiliated with Anthropic.
 
 ## 质量评分
 
 | 维度 | 得分 |
 |---|---:|
-| relevance | 12 |
-| novelty | 5 |
-| rigor | 7 |
-| practical impact | 7 |
+| relevance | 14 |
+| novelty | 6 |
+| rigor | 9 |
+| practical impact | 10 |
 | reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
-- taxonomy keywords: prefix caching
-- no quantitative claim in metadata
+- taxonomy keywords: fp8, int4
+- quantitative claim detected
 - code/artifact link detected
 
 ## 元数据
 
 - 作者：Liang Song
-- 发布：2026-11-25；更新：2026-11-26
+- 发布：2026-11-25；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/s-JoL/FlashProve-Next](https://github.com/s-JoL/FlashProve-Next)
 - 阅读深度：metadata

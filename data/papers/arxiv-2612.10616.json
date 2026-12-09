@@ -1,0 +1,80 @@
+{
+  "id": "arxiv:2612.10616",
+  "title": "JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models",
+  "abstract": "Vision-language models (VLMs) have made substantial progress in video understanding and can support proactive interaction by interpreting successive visual observations. However, encoding each frame independently can increase response latency by introducing redundant visual tokens for unchanged scene content. The challenge is to reduce this redundancy while preserving subtle changes that reveal brief actions or state transitions. We introduce JoyInside-Perception-VL, a codec-based VLM that retains native visual tokens for reference frames and represents predictive frames with compact tokens encoding motion and prediction residuals. We train Qwen3.5-9B as a full-frame teacher for video understanding using supervised fine-tuning followed by group relative policy optimization. The student inherits the teacher's frozen backbone, and two-stage self-distillation updates only the student's predictive encoder (P-tokenizer). Without question-answer annotations, Stage A aligns the student's final-layer hidden state at the end of each predictive frame with the teacher's state at the corresponding frame boundary. Stage B distills the teacher's next-token distributions on shared prefixes from annotated or student-generated responses and minimizes cross-entropy on annotated answers. On seven of the nine video understanding benchmarks, the student's accuracy is within one percentage point of the teacher's. In a separate evaluation on 1,200 examples, the student uses 84.23% fewer visual tokens than the teacher. Under a shared per-example visual-token cap, its aggregate weighted score exceeds that of the strongest compression baseline by 3.04 percentage points. With reference frames and token count held fixed, replacing predictive tokens with those from another video reduces accuracy more on motion-dependent questions than on questions about static content.",
+  "url": "https://arxiv.org/abs/2612.10616",
+  "pdf_url": "https://arxiv.org/pdf/2612.10616",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "YuJia Hu",
+    "LuYao Wang",
+    "JingYi Yuan",
+    "JingFu Sun",
+    "GangYi Li",
+    "ChenJun Ma",
+    "Ge Gao",
+    "JiaJun Liu",
+    "JiaWei Han",
+    "ZongHao Qi",
+    "TingTing Gao",
+    "JianYong Wang",
+    "Xu Yang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distillation"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 11,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distillation",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Vision-language models (VLMs) have made substantial progress in video understanding and can support proactive interaction by interpreting successive visual observations.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.10616",
+      "url": "https://arxiv.org/abs/2612.10616"
+    }
+  ]
+}

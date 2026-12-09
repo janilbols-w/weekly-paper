@@ -5,10 +5,17 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **511** 篇。
+累计收录 **519** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Compression of Constant Matrix Multiplication with Column-Paired Common Subexpression-based Quantization](../../papers/arxiv-2612.10603/) | 2026-12-08 | 53 |
+| [CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning](../../papers/arxiv-2612.10972/) | 2026-12-08 | 48 |
+| [From Throughput to Deployment Decisions: Roofline-Based Diagnosis for On-Device LLM Inference](../../papers/arxiv-2602.11506/) | 2026-12-08 | 44 |
+| [LLMGD: Compressing LLMs with Layerwise Geodesic Distances](../../papers/arxiv-2612.09079/) | 2026-12-08 | 42 |
+| [SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis](../../papers/arxiv-2612.08880/) | 2026-12-08 | 41 |
+| [ThinkBit: Search Codewords, Recalibrate Scales, Select by Reasoning](../../papers/arxiv-2610.34886/) | 2026-12-08 | 40 |
+| [Bit Flips in Edge AI: Effects of Quantization, Kernels, and Accelerators on Neural Network Fault Behavior](../../papers/arxiv-2612.09186/) | 2026-12-08 | 38 |
 | [RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping](../../papers/arxiv-2501.04052/) | 2026-12-07 | 53 |
 | [MCAQ-YOLO: Morphological Complexity-Aware Quantization for Efficient Object Detection with Curriculum Learning](../../papers/arxiv-2511.12976/) | 2026-12-07 | 44 |
 | [The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems](../../papers/arxiv-2612.06438/) | 2026-12-07 | 40 |
@@ -26,7 +33,7 @@ description: "Quantization & Low Precision"
 | [Signed Symmetric Quantization for Few-Bit Integers](../../papers/arxiv-2607.08779/) | 2026-12-01 | 41 |
 | [Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs](../../papers/arxiv-2611.38224/) | 2026-12-01 | 40 |
 | [Refresh or Reweight? Two Kinds of Training-Inference Mismatch in LLM Reinforcement Learning](../../papers/arxiv-2612.02058/) | 2026-12-01 | 39 |
-| [Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis](../../papers/arxiv-2609.30115/) | 2026-12-01 | 39 |
+| [Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Constant-Storage Procedural Neural Synthesis](../../papers/arxiv-2609.30115/) | 2026-12-01 | 39 |
 | [jVMC 2.0: A modular and scalable library for neural quantum states](../../papers/arxiv-2611.41541/) | 2026-12-01 | 38 |
 | [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](../../papers/arxiv-2611.36893/) | 2026-11-30 | 49 |
 | [Diff4Diff: Differential Activation Quantization for Diffusion Transformers](../../papers/arxiv-2611.36272/) | 2026-11-30 | 46 |
@@ -41,7 +48,8 @@ description: "Quantization & Low Precision"
 | [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](../../papers/arxiv-2611.39144/) | 2026-11-28 | 55 |
 | [FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language](../../papers/arxiv-2611.38479/) | 2026-11-28 | 44 |
 | [Reducing Memory Traffic in FP4 LLM Training](../../papers/arxiv-2611.39032/) | 2026-11-28 | 42 |
-| [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](../../papers/arxiv-2611.38614/) | 2026-11-28 | 38 |
+| [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](../../papers/arxiv-2611.38614/) | 2026-11-28 | 40 |
+| [FlashProve-Next: Verifiable Inference for Production LLM APIs](../../papers/arxiv-2611.33741/) | 2026-11-25 | 49 |
 | [Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes](../../papers/arxiv-2611.34402/) | 2026-11-25 | 46 |
 | [REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering](../../papers/arxiv-2506.08359/) | 2026-11-25 | 45 |
 | [FLIPS: Instance-Fingerprinting for LLMs via Pseudo-random Sequences](../../papers/arxiv-2606.03330/) | 2026-11-25 | 42 |

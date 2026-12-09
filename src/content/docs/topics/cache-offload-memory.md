@@ -5,10 +5,16 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **183** 篇。
+累计收录 **189** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Repurposing Microcontroller Graphics Engines for Deep Learning Inference](../../papers/arxiv-2612.10988/) | 2026-12-08 | 48 |
+| [Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division](../../papers/arxiv-2612.11315/) | 2026-12-08 | 46 |
+| [TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning](../../papers/arxiv-2612.11042/) | 2026-12-08 | 45 |
+| [StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits](../../papers/arxiv-2612.11707/) | 2026-12-08 | 42 |
+| [DOGMA: Weaving Structural Information into Data-centric Single-cell Transcriptomics Analysis](../../papers/arxiv-2602.01839/) | 2026-12-08 | 39 |
+| [MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](../../papers/arxiv-2612.09588/) | 2026-12-08 | 38 |
 | [Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers](../../papers/arxiv-2612.07682/) | 2026-12-07 | 40 |
 | [Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?](../../papers/arxiv-2612.03585/) | 2026-12-02 | 40 |
 | [Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning](../../papers/arxiv-2507.03305/) | 2026-12-01 | 50 |
@@ -190,5 +196,5 @@ description: "Cache, Offload & Memory Management"
 | [Gecko: Fast Private Inference via Secure Public Encoder Offloading](../../papers/arxiv-2608.02378/) | 2026-08-04 | 45 |
 | [Structured Recurrent Mixers for Massively Parallelized Sequence Generation](../../papers/arxiv-2605.08696/) | 2026-08-04 | 42 |
 | [In-Network Market Prediction Using Machine Learning and Limit Order Books](../../papers/arxiv-2608.02424/) | 2026-08-04 | 42 |
-| [Cooperative Coevolution for Resource-Constrained Agentic LLM Post-Training](../../papers/arxiv-2608.02391/) | 2026-08-03 | 44 |
+| [Cooperative Coevolution for Resource-Constrained Agentic LLM Post-Training](../../papers/arxiv-2608.02391/) | 2026-08-03 | 46 |
 | [Tevatron Meets Megatron: Expert-Parallel LLM Reranker Training on an Academic Budget](../../papers/arxiv-2608.00916/) | 2026-08-02 | 39 |

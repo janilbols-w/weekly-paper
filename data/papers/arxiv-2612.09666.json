@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.09666",
+  "title": "Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL",
+  "abstract": "Outcome-based reinforcement learning with group-relative advantages is a common approach to improving reasoning in vision-language models. In GRPO with binary correctness rewards, only mixed groups containing both correct and incorrect responses provide a relative correctness signal. Dynamic sampling keeps these groups and generates more to fill each training batch. We formalize how queries that keep producing mixed groups accumulate more updates, creating a hidden curriculum that can shift the task mixture used for updates even when the nominal data mixture stays fixed. To predict this persistence before RL, we propose response demand: the median thinking-token length from a fixed probe VLM. Demand predicts persistence beyond the target model's initial success rate. Greater persistence, however, does not guarantee greater learning gains. In matched three-seed interventions on Qwen3-VL-2B-Thinking, high-demand pools pass the filter more often and consume 1.68-2.12 times as many generated tokens as low-demand pools at the same update budget. Starting from the base checkpoint, low-demand training yields 2.17 percentage points greater held-out pass@1 gains. To make allocation an explicit choice, we propose a lightweight inverse-acceptance controller that adjusts sampling using past acceptance rates, without changing the filter. It reduces deviation from a chosen target allocation by 55-62% across three seeds at comparable generation cost. Experiments spanning Qwen and MiMo-VL families and 2B-7B targets reproduce the demand-persistence pattern. Response demand helps anticipate persistence and generation cost, while measured learning gains are needed to assess the value of any allocation.",
+  "url": "https://arxiv.org/abs/2612.09666",
+  "pdf_url": "https://arxiv.org/pdf/2612.09666",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "authors": [
+    "Yujin Jo",
+    "Hyunjik Jo",
+    "Yireun Kim",
+    "Jinsik Lee",
+    "Taesup Kim"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Outcome-based reinforcement learning with group-relative advantages is a common approach to improving reasoning in vision-language models.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-09T04:41:02+00:00",
+  "last_seen": "2026-12-09T04:41:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.09666",
+      "url": "https://arxiv.org/abs/2612.09666"
+    }
+  ]
+}

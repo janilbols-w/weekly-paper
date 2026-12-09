@@ -5,10 +5,11 @@ description: "MoE Efficiency"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化**
 
-累计收录 **45** 篇。
+累计收录 **46** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [DanceMoE: Collaborative MoE Inference at the Edge via Activation-Aware Expert Placement](../../papers/arxiv-2508.12851/) | 2026-12-08 | 55 |
 | [KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models](../../papers/arxiv-2612.06719/) | 2026-12-07 | 40 |
 | [Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning](../../papers/arxiv-2612.03084/) | 2026-12-02 | 48 |
 | [Partial Gating Improves Language Modeling in MoE Transformers](../../papers/arxiv-2611.20663/) | 2026-12-01 | 41 |

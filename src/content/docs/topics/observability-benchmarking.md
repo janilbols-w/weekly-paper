@@ -5,10 +5,11 @@ description: "Observability & Benchmarking"
 
 三级分类：**AI 基础设施 > 服务平台 > 可观测性与 Benchmark**
 
-累计收录 **47** 篇。
+累计收录 **48** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training](../../papers/arxiv-2612.11421/) | 2026-12-08 | 38 |
 | [UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments](../../papers/arxiv-2612.07105/) | 2026-12-07 | 38 |
 | [A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement](../../papers/arxiv-2612.05702/) | 2026-12-03 | 44 |
 | [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](../../papers/arxiv-2612.06141/) | 2026-12-03 | 43 |

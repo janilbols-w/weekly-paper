@@ -1,5 +1,5 @@
 ---
-title: "Mind2Dialogue: Training Human-Aware Language Models by Simulating User Mental States"
+title: "Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation"
 description: "As language models become more capable, long-term collaboration in learning, reasoning, and decision-making calls for a deeper understanding of the people they serve."
 ---
 
@@ -39,7 +39,7 @@ As language models become more capable, long-term collaboration in learning, rea
 ## 元数据
 
 - 作者：Zixuan Wang, Yufan Zhou, Jinzhou Tang, Xinle Yu, Chengjun Wu, Lyumanshan Ye, Zhaoxiang Feng, Letian Peng, Adyasha Patra, Fan Bai, Enze Ma, Zhengding Hu, Jianyang Gu, Zhao Wang, Yufei Ding, Jingbo Shang, Tianmin Shu, Zhiting Hu, Zhen Wang
-- 发布：2026-09-15；更新：2026-09-15
+- 发布：2026-09-15；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata
