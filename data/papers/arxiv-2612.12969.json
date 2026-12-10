@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2612.12969",
+  "title": "SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking",
+  "abstract": "On-policy distillation (OPD) has emerged as an effective paradigm for large language model fine-tuning, delivering substantial gains on Web-oriented tasks such as knowledge-intensive question answering and agentic Web interaction. However, we find that OPD can cause safety degradation: initially aligned models become substantially more compliant with harmful queries, even when trained on benign task data. Existing safety-preserving methods have primarily been developed for supervised fine-tuning (SFT), where similar safety degradation has been observed. We demonstrate that directly adapting representative methods to OPD provides limited safety protection or sacrifices downstream utility, mainly due to the shift from token-likelihood optimization on fixed demonstrations in SFT to teacher-student distribution matching along student-generated trajectories in OPD. To address this challenge, we propose Safety-Preserving On-Policy Distillation (SP-OPD), which uses a safety reference objective to assess the local safety impact of token-level KL terms and selectively masks safety-conflicting terms under supervision budgets. By connecting risk assessment to the current student's distillation updates, SP-OPD suppresses safety-conflicting learning signals while retaining most task supervision. Experiments across multiple domains and distillation methods demonstrate that SP-OPD mitigates safety degradation while preserving downstream utility gains and improves the safety-utility trade-off over representative baselines.",
+  "url": "https://arxiv.org/abs/2612.12969",
+  "pdf_url": "https://arxiv.org/pdf/2612.12969",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "authors": [
+    "Yichen Sun",
+    "Qirui Liu",
+    "Yan Wang",
+    "Xuekun Zhang",
+    "Jianan Lin",
+    "Linbo Jiang",
+    "Zhixuan Chu",
+    "Kui Ren"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distillation"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distillation",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "On-policy distillation (OPD) has emerged as an effective paradigm for large language model fine-tuning, delivering substantial gains on Web-oriented tasks such as knowledge-intensive question answering and agentic Web interaction.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-10T04:41:38+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.12969",
+      "url": "https://arxiv.org/abs/2612.12969"
+    }
+  ]
+}

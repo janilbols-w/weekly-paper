@@ -39,7 +39,7 @@ Collective Communication Libraries (CCL) are critical for large-scale distribute
 ## 元数据
 
 - 作者：Rajat Bisht (Tennessee Technological University), Tevfik Kosar (University at Buffalo), Anthony Skjellum (Tennessee Technological University), Gene Cooperman (Northeastern University), MD S Q Zulkar Nine (Arkansas Tech University)
-- 发布：2026-11-10；更新：2026-11-10
+- 发布：2026-11-10；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

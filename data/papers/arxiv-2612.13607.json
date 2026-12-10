@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2612.13607",
+  "title": "TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale",
+  "abstract": "Disaggregated LLM serving improves resource efficiency by separating prefill and decode, but requires transferring key/value (KV) cache tensors between workers, typically through the network stack. CXL shared memory can eliminate this transfer while enabling rack-scale prefix reuse, but current devices lack cross-host atomics and cache coherence. We present TraCT, a rack-scale LLM serving system that unifies KV cache handoff and prefix reuse in CXL shared memory. TraCT provides a two-tiered lock for inter-node mutual exclusion, a software-managed visibility protocol for non-coherent memory, and a shared object directory for pointer-free data structures. Implemented as a general-purpose CXL shared memory library and a vLLM external KV cache plugin, TraCT achieves 2.6x lower average TTFT, 3.0x lower P99 TTFT, and 1.9x higher goodput than LMCache at 100 concurrent sessions on a 1P1D ShareGPT workload. On an agentic workload with 16 concurrent sessions in a 2P2D setup, TraCT delivers 1.4x the request throughput of MooncakeStore, while reducing mean TTFT by a factor of 3.1. These results demonstrate that CXL shared memory is an efficient substrate for rack-scale KV cache sharing.",
+  "url": "https://arxiv.org/abs/2612.13607",
+  "pdf_url": "https://arxiv.org/pdf/2612.13607",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "authors": [
+    "Dongha Yoon",
+    "Junesoo Kang",
+    "Younghoon Min",
+    "Hoshik Kim",
+    "Sam H. Noh",
+    "Jongryool Kim"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [
+    "serving-engine"
+  ],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Disaggregated LLM serving improves resource efficiency by separating prefill and decode, but requires transferring key/value (KV) cache tensors between workers, typically through the network stack.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-10T04:41:38+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.13607",
+      "url": "https://arxiv.org/abs/2612.13607"
+    }
+  ]
+}

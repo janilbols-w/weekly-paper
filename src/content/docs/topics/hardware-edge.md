@@ -5,10 +5,16 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **139** 篇。
+累计收录 **145** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Precision As You Need: A Stochastic-Computing Mixture-of-Precision Neural Network Accelerator](../../papers/arxiv-2612.12358/) | 2026-12-09 | 48 |
+| [HetRL: Efficient Reinforcement Learning for LLMs across Heterogeneous Accelerators and Networks](../../papers/arxiv-2512.12476/) | 2026-12-09 | 43 |
+| [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](../../papers/arxiv-2612.12722/) | 2026-12-09 | 43 |
+| [Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs](../../papers/arxiv-2612.12701/) | 2026-12-09 | 42 |
+| [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](../../papers/arxiv-2612.12438/) | 2026-12-09 | 39 |
+| [Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings](../../papers/arxiv-2612.13575/) | 2026-12-09 | 38 |
 | [BitAcc: An End-to-End High-Performance Processing-Near-Memory BitNet Decoding Accelerator](../../papers/arxiv-2612.09494/) | 2026-12-08 | 51 |
 | [LLMForge: Multi-Backend Hardware-Aware Neural Architecture Search with Infinite-Head Attention for Edge Language Models](../../papers/arxiv-2605.17653/) | 2026-12-08 | 48 |
 | [NOVA Nonlinearity Optimization Via Adaptation](../../papers/arxiv-2612.08007/) | 2026-12-08 | 43 |

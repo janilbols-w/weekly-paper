@@ -39,7 +39,7 @@ Modern wearable devices and home appliances increasingly incorporate display scr
 ## 元数据
 
 - 作者：Savitha Viswanadh Kandala, Rajashekar Reddy Chinthalapani, Supun Kuruppu, Aditya Anirudh Jonnalagadda, Ambuj Varshney
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/VIS-WA/gfxc](https://github.com/VIS-WA/gfxc)
 - 阅读深度：metadata

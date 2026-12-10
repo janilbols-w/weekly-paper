@@ -5,10 +5,14 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **350** 篇。
+累计收录 **354** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale](../../papers/arxiv-2612.13607/) | 2026-12-09 | 45 |
+| [Rearchitecting the KV Cache for On-CPU LLM Serving](../../papers/arxiv-2612.12029/) | 2026-12-09 | 44 |
+| [A Large-Scale Characterization of Human-Driven Agentic Workloads](../../papers/arxiv-2612.11778/) | 2026-12-09 | 43 |
+| [Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers](../../papers/arxiv-2612.12433/) | 2026-12-09 | 38 |
 | [Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache](../../papers/arxiv-2612.08134/) | 2026-12-08 | 48 |
 | [GALA: Global Amortized Latent Attention for KV Cache Compression](../../papers/arxiv-2612.10105/) | 2026-12-08 | 47 |
 | [QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction](../../papers/arxiv-2612.08713/) | 2026-12-08 | 46 |

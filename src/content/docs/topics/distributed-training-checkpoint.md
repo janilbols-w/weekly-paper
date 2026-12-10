@@ -5,12 +5,14 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **178** 篇。
+累计收录 **180** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction](../../papers/arxiv-2612.13471/) | 2026-12-09 | 46 |
+| [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](../../papers/arxiv-2612.13623/) | 2026-12-09 | 40 |
 | [SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors](../../papers/arxiv-2612.11575/) | 2026-12-08 | 46 |
-| [TabJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification](../../papers/arxiv-2612.09765/) | 2026-12-08 | 43 |
+| [TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification](../../papers/arxiv-2612.09765/) | 2026-12-08 | 43 |
 | [Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL](../../papers/arxiv-2612.09666/) | 2026-12-08 | 40 |
 | [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](../../papers/arxiv-2612.11301/) | 2026-12-08 | 40 |
 | [Mol-1: Open Frontier Biomolecular Intelligence](../../papers/arxiv-2612.08103/) | 2026-12-08 | 39 |
@@ -180,7 +182,7 @@ description: "Distributed Training & Checkpointing"
 | [Cortex: Compact Behavior Cloning for Quake with Frozen Visual Features](../../papers/arxiv-2607.22739/) | 2026-08-05 | 39 |
 | [AuroraRL: Fast, Fault-Tolerant, and Cost-Efficient Reinforcement Learning over Decentralized Network](../../papers/arxiv-2602.11456/) | 2026-08-05 | 39 |
 | [TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation](../../papers/arxiv-2606.06133/) | 2026-08-04 | 41 |
-| [Learned, Relied Upon, or Necessary? Separating Checkpoint Dependence from Task-Level Value in Sheaf GNNs](../../papers/arxiv-2607.25387/) | 2026-08-04 | 40 |
+| [Learned, Relied Upon, or Necessary? Separating Checkpoint Dependence from Task-Level Value in Sheaf Graph Neural Networks](../../papers/arxiv-2607.25387/) | 2026-08-04 | 41 |
 | [FinPerMA: A Theory-Informed, Event-Grounded Personalized-Memory Benchmark for LLM Agents](../../papers/arxiv-2608.04095/) | 2026-08-04 | 39 |
 | [Schedule-Informed Temporal Fusion Forecasting of Hourly Airport Security-Checkpoint Throughput](../../papers/arxiv-2608.02950/) | 2026-08-03 | 42 |
 | [Semantic Alignment of AI Models: Concept Collapse, Checkpoint Dynamics, and Cross-Lingual Transfer](../../papers/arxiv-2608.01585/) | 2026-08-03 | 40 |

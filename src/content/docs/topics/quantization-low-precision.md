@@ -5,10 +5,14 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **519** 篇。
+累计收录 **523** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks](../../papers/arxiv-2612.11878/) | 2026-12-09 | 52 |
+| [ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding](../../papers/arxiv-2612.11732/) | 2026-12-09 | 45 |
+| [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](../../papers/arxiv-2612.12957/) | 2026-12-09 | 45 |
+| [Bicameral: Memory-Efficient Transformer via Latent Tensor Rematerialization](../../papers/arxiv-2612.12167/) | 2026-12-09 | 39 |
 | [Compression of Constant Matrix Multiplication with Column-Paired Common Subexpression-based Quantization](../../papers/arxiv-2612.10603/) | 2026-12-08 | 53 |
 | [CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning](../../papers/arxiv-2612.10972/) | 2026-12-08 | 48 |
 | [From Throughput to Deployment Decisions: Roofline-Based Diagnosis for On-Device LLM Inference](../../papers/arxiv-2602.11506/) | 2026-12-08 | 44 |

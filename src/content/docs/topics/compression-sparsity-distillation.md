@@ -5,10 +5,21 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **935** 篇。
+累计收录 **946** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning](../../papers/arxiv-2612.12340/) | 2026-12-09 | 56 |
+| [RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection](../../papers/arxiv-2612.12649/) | 2026-12-09 | 49 |
+| [From Unstructured Sparsity to Structured Execution for Sparse-Dense Matrix Multiplication on CPUs](../../papers/arxiv-2612.13422/) | 2026-12-09 | 48 |
+| [Inference Time Context Sparsity: Illusion or Opportunity?](../../papers/arxiv-2605.24168/) | 2026-12-09 | 44 |
+| [CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs](../../papers/arxiv-2609.08345/) | 2026-12-09 | 44 |
+| [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](../../papers/arxiv-2612.12385/) | 2026-12-09 | 43 |
+| [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](../../papers/arxiv-2612.12081/) | 2026-12-09 | 42 |
+| [SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking](../../papers/arxiv-2612.12969/) | 2026-12-09 | 41 |
+| [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](../../papers/arxiv-2612.13444/) | 2026-12-09 | 40 |
+| [Projected Compression: Trainable Projection for Efficient Transformer Compression](../../papers/arxiv-2506.22255/) | 2026-12-09 | 39 |
+| [Recovery, Transfer and Forgetting with On-Policy Distillation](../../papers/arxiv-2612.13544/) | 2026-12-09 | 38 |
 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](../../papers/arxiv-2612.11281/) | 2026-12-08 | 55 |
 | [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](../../papers/arxiv-2612.09747/) | 2026-12-08 | 48 |
 | [JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models](../../papers/arxiv-2612.10616/) | 2026-12-08 | 45 |
@@ -926,6 +937,7 @@ description: "Compression, Sparsity & Distillation"
 | [Stop When Memory Suffices: Evidence-Conditioned Progressive Execution for LLM Agents](../../papers/arxiv-2608.01285/) | 2026-08-04 | 42 |
 | [Pruned BPE: Post-training Visibility Pruning and Token Reallocation for Byte Pair Encoding](../../papers/arxiv-2608.00837/) | 2026-08-04 | 42 |
 | [CriPO: Enhancing Rubric-based RL via Self-Distillation](../../papers/arxiv-2607.18082/) | 2026-08-04 | 42 |
+| [CausalOPD: First-Wrong-Step Curriculum Online Process Distillation for Causal Chain Reasoning](../../papers/arxiv-2608.03673/) | 2026-08-04 | 42 |
 | [Learning What to Remember: Test-Time Training via Context Distillation](../../papers/arxiv-2608.01672/) | 2026-08-04 | 41 |
 | [Group-Reflective Self-Distillation for Agentic Reinforcement Learning](../../papers/arxiv-2607.28076/) | 2026-08-04 | 41 |
 | [DRIFT: Difficulty Routing Self-DIstillation with Rhythm-Gated Exploration and Success BuFfer Training](../../papers/arxiv-2606.30345/) | 2026-08-04 | 41 |
@@ -936,7 +948,6 @@ description: "Compression, Sparsity & Distillation"
 | [Distilling Drifting Transformers with Representation Autoencoders](../../papers/arxiv-2606.15553/) | 2026-08-04 | 39 |
 | [Sign-Aware Gated Sparse Autoencoders: Modeling Anticorrelated Features with Bi-Jump-ReLU Activations](../../papers/arxiv-2605.28149/) | 2026-08-04 | 38 |
 | [DiffusionGemma Technical Report](../../papers/arxiv-2608.00146/) | 2026-08-04 | 38 |
-| [CausalOPD: First-Wrong-Step Supervision for Distilling Causal Chain Reasoning](../../papers/arxiv-2608.03673/) | 2026-08-04 | 38 |
 | [ET-Prune: Evidence-Aware Dynamic Budgeting for Visual Token Pruning in Text-Rich MLLMs](../../papers/arxiv-2608.01979/) | 2026-08-03 | 47 |
 | [Self-Improving Large Language Models via Progressive Experience Evolution](../../papers/arxiv-2608.02139/) | 2026-08-03 | 45 |
 | [OPTD: On-Policy Transition Distillation with Consistency-Guided Adaptive Compression for Few-Step Diffusion Language Models](../../papers/arxiv-2608.02942/) | 2026-08-03 | 43 |

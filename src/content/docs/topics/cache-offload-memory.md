@@ -5,10 +5,11 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **189** 篇。
+累计收录 **190** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents](../../papers/arxiv-2612.11747/) | 2026-12-09 | 43 |
 | [Repurposing Microcontroller Graphics Engines for Deep Learning Inference](../../papers/arxiv-2612.10988/) | 2026-12-08 | 48 |
 | [Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division](../../papers/arxiv-2612.11315/) | 2026-12-08 | 46 |
 | [TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning](../../papers/arxiv-2612.11042/) | 2026-12-08 | 45 |

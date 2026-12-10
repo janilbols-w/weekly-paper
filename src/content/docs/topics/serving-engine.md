@@ -5,10 +5,13 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **180** 篇。
+累计收录 **183** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [FlashMEM: Bridging Agent Memory and Efficient LLM Inference](../../papers/arxiv-2612.11982/) | 2026-12-09 | 45 |
+| [dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving](../../papers/arxiv-2612.13541/) | 2026-12-09 | 42 |
+| [OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams](../../papers/arxiv-2612.13518/) | 2026-12-09 | 39 |
 | [SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload](../../papers/arxiv-2612.11196/) | 2026-12-08 | 44 |
 | [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](../../papers/arxiv-2612.05815/) | 2026-12-08 | 41 |
 | [FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration](../../papers/arxiv-2612.09790/) | 2026-12-08 | 38 |
