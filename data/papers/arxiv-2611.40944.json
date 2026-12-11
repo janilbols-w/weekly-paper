@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2611.40944",
+  "title": "Acceptance Rules in Local-First Prompt-Evolution Loops: Permutation Floors, Record Anchors, and Noise Margins",
+  "abstract": "When may a self-improvement loop accept a candidate? We develop an acceptance-rule theory for verifier-gated loops -- power floors, anchor bounds, noise margins, fault tolerance of the paired permutation gate -- and instantiate it in LDV-RSI on consumer Apple Silicon: an 8B proposer mutates a compaction prompt, a 4B model executes it, and the keep/rollback gate is a frozen deterministic verifier behind a paired sign-flip permutation test. In a pre-registered 30-run expansion on an M5 Max, runs with at least 2 accepted candidates improved 2.5-3.1x over the baseline (0.650 to 1.6-2.0 on a 2.0 ceiling, zero cloud calls); kept improvements cost ~21 minutes each, gate tokens zero; the v1 keep-count effect attenuates 3x at N=30. Four negative results are load-bearing: (1) pooled gates are conservative on heterogeneous task sets; (2) an all-fixture-wins gate starves on real transcripts (10/10 dominating candidates refused); (3) memory summaries alone add no demonstrated value over verbatim failure evidence; (4) a 32B local LLM judge kept 13/26 grader-hack decoys and never picked the genuine improvement (0/6), the deterministic gate 0/26 -- selection signals must not share a loss surface with what they grade. We prove a permutation p-floor (p >= 2/2^n) explaining every observed starvation; an incumbent anchor bounds one acceptance, a record anchor bounds whole-run loss below the best deployed state; the margin-above-noise condition keeps sampling luck out; and symmetrically recorded scorer faults starve but never invert the gate, candidate-side faults breaking it. Two pre-registered forward tests refute its keep-fraction predictions: keep fraction is non-monotone over a difficulty gradient, and with headroom inverted by construction it stays within baseline noise. We release the loop kernel as a pure-stdlib library with a budget accounting under unified memory.",
+  "url": "https://arxiv.org/abs/2611.40944",
+  "pdf_url": "https://arxiv.org/pdf/2611.40944",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "authors": [
+    "Xihai Wang",
+    "Weibu Kong"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "unified memory"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: unified memory",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "When may a self-improvement loop accept a candidate?",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2611.40944",
+      "url": "https://arxiv.org/abs/2611.40944"
+    }
+  ]
+}

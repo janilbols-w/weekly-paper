@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2612.14893",
+  "title": "Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving",
+  "abstract": "Distributed large language model (LLM) serving increasingly adopts prefill--decode (PD) disaggregation, where prefill and decode phases are provisioned on separate instances. However, efficient routing remains challenging: prefill routing must balance KV-cache reuse and load distribution, while decode routing must handle unpredictable generation demands under limited memory capacity. We present Prism, a unified routing framework for PD-disaggregated LLM serving that derives two complementary routing signals from a single lightweight prefill-only forward pass. The pass extracts semantic representations for prefill routing and predicts output lengths for decode scheduling. Prism introduces a semantic-aware prefill router that maintains compact instance representations to jointly optimize cache affinity and load balance. It further develops a length-aware decode router that leverages predicted generation demands for memory-aware request placement across heterogeneous decoder instances, mitigating decode congestion. We evaluate Prism with two LLMs, two workloads, and three routing baselines. Compared with prefix-aware baselines, Prism significantly reduces routing overhead while maintaining effective KV-cache reuse. Under high-load serving scenarios, Prism reduces E2E P99 latency by up to 95.7% compared with existing routing approaches.",
+  "url": "https://arxiv.org/abs/2612.14893",
+  "pdf_url": "https://arxiv.org/pdf/2612.14893",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Tiancheng Zhang",
+    "Yunfeng Zhao",
+    "Cheng Zhang",
+    "Xiaofei Wang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "11 pages, 11 figures",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Distributed large language model (LLM) serving increasingly adopts prefill--decode (PD) disaggregation, where prefill and decode phases are provisioned on separate instances.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.14893v1",
+      "url": "http://arxiv.org/abs/2612.14893v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.14893",
+      "url": "https://arxiv.org/abs/2612.14893"
+    }
+  ]
+}

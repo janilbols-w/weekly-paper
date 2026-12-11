@@ -39,7 +39,7 @@ Key-value (KV) cache memory dominates long-context LLM inference, and looped mod
 ## 元数据
 
 - 作者：Guang Yang, Fengchen Liu
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-06；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

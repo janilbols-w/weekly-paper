@@ -39,7 +39,7 @@ Maternal and perinatal prediction in low-resource settings often has few labeled
 ## 元数据
 
 - 作者：Jeremiah Adepoju, Thanni Adewuyi, Qahhar Okenla, Sandra Oko-Oba, Lily Aimas-Love, Ephraim Usani, Azeemah Bayero, Abiodun Adereni
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-10
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/HELPMUMCHATBOT/nanoMaternalPFN](https://github.com/HELPMUMCHATBOT/nanoMaternalPFN)
 - 阅读深度：metadata

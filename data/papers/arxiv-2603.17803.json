@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2603.17803",
+  "title": "Octopus: Unlocking SSD Parallelism for Sparse KVCache Retrieval",
+  "abstract": "The key-value (KV) cache has become the dominant contributor to memory consumption in large language model (LLM) inference. Although offloading KVCache from GPU high-bandwidth memory (HBM) to CPU DRAM alleviates device memory pressure, DRAM remains capacity-limited and costly for large, persistent workloads. Solid-state drives (SSDs) provide a cost-effective alternative, but naive SSD-based paging is fundamentally bandwidth-bound due to limited PCIe throughput and per-device bandwidth constraints. In this paper, we observe that KVCache activations in real-world workloads exhibit strong and stable correlations. We term this phenomenon KVCache Co-Activation, where accessing a KV entry is often accompanied by a recurring set of other KV entries. Leveraging this property, we present Octopus, an SSD-based KVCache offloading system that converts bandwidth-bound single-device access into parallel I/O across multiple SSDs. Specifically, Octopus clusters co-activated KV entries offline and distributes the resulting clusters across SSDs using graph-based placement with selective replication to maximize parallel bandwidth. At runtime, Octopus performs load-balanced cluster retrieval and dynamically adapts clustering and caching decisions to sustain high bandwidth utilization under evolving access patterns. Evaluations show that Octopus improves serving throughput by 1.42x and effective bandwidth utilization by 2.67x. The code is available at https://github.com/omnimind-ai/Octopus.",
+  "url": "https://arxiv.org/abs/2603.17803",
+  "pdf_url": "https://arxiv.org/pdf/2603.17803",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "authors": [
+    "Tuowei Wang",
+    "Liyun Chu",
+    "Ruwen Fan",
+    "Ju Ren"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/omnimind-ai/Octopus",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "offloading"
+  ],
+  "score": 52,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 16,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: offloading",
+    "quantitative claim detected",
+    "code/artifact link detected"
+  ],
+  "summary_en": "The key-value (KV) cache has become the dominant contributor to memory consumption in large language model (LLM) inference.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2603.17803",
+      "url": "https://arxiv.org/abs/2603.17803"
+    }
+  ]
+}

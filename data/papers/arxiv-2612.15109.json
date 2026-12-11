@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2612.15109",
+  "title": "Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio",
+  "abstract": "Serverless LLM serving has become a popular, cost-efficient cloud paradigm in recent years. However, growing model sizes make cold starts increasingly slow due to a prolonged weight-loading phase capped by physical I/O bandwidths. We observe that LLM weights achieve substantial size reduction under modern lossless compression, while high-throughput GPU decompression turns fewer transferred bytes directly into faster weight loading. Based on this insight, we present Poppins, the first serverless LLM serving system built around lossless compression. To adapt lossless compression to multiple loading tiers, Poppins introduces a page-aligned split-plane checkpoint format and multi-tier loading pipeline that keep checkpoints compressed across storage, host memory, and RDMA paths and reconstruct native weights in HBM, accelerating cold starts by 1.59x on average over serverless baselines (up to 42.7x over vLLM). At the cluster scale, Poppins further co-designs a fast model switcher for rapid model switching with a comprehensive model loading scheduler that selects the optimal target GPUs and loading path for instance deployment. Under production traces, Poppins improves SLO attainment by up to 5.05x and cluster throughput by up to 3.79x over state-of-the-art serverless LLM systems.",
+  "url": "https://arxiv.org/abs/2612.15109",
+  "pdf_url": "https://arxiv.org/pdf/2612.15109",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Tiancheng Hu",
+    "Zijing Xu",
+    "Yilong Luo",
+    "Jin Qin",
+    "Shijiao Yu",
+    "Junhao Hu",
+    "Yuzheng Wang",
+    "Xiangyun Deng",
+    "Yang Liu",
+    "Zhongzhe Hu",
+    "Tao Xie"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 44,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Serverless LLM serving has become a popular, cost-efficient cloud paradigm in recent years.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.15109v2",
+      "url": "http://arxiv.org/abs/2612.15109v2"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.15109",
+      "url": "https://arxiv.org/abs/2612.15109"
+    }
+  ]
+}

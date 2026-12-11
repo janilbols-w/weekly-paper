@@ -39,7 +39,7 @@ Looped Transformers scale test-time compute by reusing a weight-shared block, ye
 ## 元数据
 
 - 作者：Qizhuo Xie, Fang Niu, Jiaxuan He, Hui Qiu, Qi Zheng, Xiangyu Wu, Bin Chong, Tieke He
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

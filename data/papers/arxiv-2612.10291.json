@@ -4,12 +4,12 @@
   "abstract": "Investment in AI serving infrastructure is justified by two outcomes: the productivity generative AI adds to the economy and the return the infrastructure earns. Both depend on the token price, which over time must at least cover the cost of producing a token. We model that cost for large language model inference. Our cross-layer analytical model expresses the architecture, system, and hardware layers in one set of step-time, throughput, and cost equations, and derives cost per token from annuitized capital, operating expense, and utilization. Built from DeepSeek's published data, it reproduces the throughput per GPU and cost per token of the DeepSeek-V3/R1 production deployment within about 7%. Against fourteen results from ten other papers, it closely reproduces the KV-quantization, MLA throughput, and CXL latency results and deviates more where a gain depends on the paper's own baseline. On this GPU baseline, we add an optical processing unit (OPU), a Compute Express Link (CXL) memory pool, and processing-near-memory (PNM), and sweep their design parameters and the cost inputs. Three findings emerge. First, cost per token is capital-intensive and falls mainly through fuller use of installed capacity: utilization, GPU price, and service life matter as much as most hardware levers, and the largest savings come from concurrency, prefix caching, and sizing prefill to demand. Second, each extension is cost-effective only where it relieves the binding term, which the workload's context length and concurrency determine: the OPU on prefill compute, the CXL memory pool on prefix-cache capacity, and PNM on decode bandwidth when decode reads selected KV pages from the pool. Third, each saving holds only up to a device threshold: the OPU's circuit efficiency, the pool's memory price, and the memory bandwidth available to the PNM processor.",
   "url": "https://arxiv.org/abs/2612.10291",
   "pdf_url": "https://arxiv.org/pdf/2612.10291",
-  "published": "2026-12-08",
+  "published": "2026-12-07",
   "updated": "2026-12-08",
   "authors": [
-    "Guang (Kevin)",
-    "Yuan (Jensen)",
-    "Qisheng (Jensen)",
+    "Guang",
+    "Yuan",
+    "Qisheng",
     "Yang"
   ],
   "source": "arXiv RSS",
@@ -57,11 +57,16 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-09T04:41:02+00:00",
-  "last_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [
     "2026-W50"
   ],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.10291v1",
+      "url": "http://arxiv.org/abs/2612.10291v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.10291",

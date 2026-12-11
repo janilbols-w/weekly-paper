@@ -1,0 +1,75 @@
+{
+  "id": "arxiv:2612.14381",
+  "title": "CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving",
+  "abstract": "Batch agent workloads run concurrent multi-step sessions on a shared serving engine, overlapping tool execution with model inference. The growing prefix caches limit concurrency under a fixed GPU memory budget: admitting too many sessions can trigger repeated cache eviction followed by context recomputation, leading to throughput collapse. Context compaction reduces per-session memory footprints to enable higher concurrency, but the modified contexts may no longer match cached prefixes, triggering KV state recomputation. We present CARTA, which leverages anticipated context reductions to guide session admission and cache eviction decisions ahead of actual context compaction. The harness generates a compaction plan for each idle session by selectively masking older tool results, weighing the cumulative token savings across future requests against the expected cost of recovering the masked results. Admission control dynamically adjusts the concurrency cap based on the projected post-compaction memory footprints of idle sessions. The eviction policy selects idle sessions by weighing the immediate memory reclaimed through eviction and the sustained memory savings from compaction against the expected re-prefill cost. The engine applies a compaction plan at prefix lookup only if it preserves all reusable cached tokens. We implement CARTA on vLLM. In memory-constrained SWE-bench replays, CARTA improves mean request throughput by 14-32% over Concur, an adaptive admission controller for agent serving. In a separate model-in-the-loop study of 106 continuations from 49 SWE-bench Verified tasks, CARTA reduces cumulative context tokens by 36% while incurring only a marginal decrease in the continuation resolution rate (71.7% versus 72.6% without compaction).",
+  "url": "https://arxiv.org/abs/2612.14381",
+  "pdf_url": "https://arxiv.org/pdf/2612.14381",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Yanhang Shi",
+    "Jian Li",
+    "Yong Liu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG",
+    "cs.OS"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "27 pages, 20 figures",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Batch agent workloads run concurrent multi-step sessions on a shared serving engine, overlapping tool execution with model inference.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.14381v1",
+      "url": "http://arxiv.org/abs/2612.14381v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.14381",
+      "url": "https://arxiv.org/abs/2612.14381"
+    }
+  ]
+}

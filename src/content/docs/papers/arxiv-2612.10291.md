@@ -38,8 +38,8 @@ Investment in AI serving infrastructure is justified by two outcomes: the produc
 
 ## 元数据
 
-- 作者：Guang (Kevin), Yuan (Jensen), Qisheng (Jensen), Yang
-- 发布：2026-12-08；更新：2026-12-08
+- 作者：Guang, Yuan, Qisheng, Yang
+- 发布：2026-12-07；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

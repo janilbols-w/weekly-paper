@@ -5,25 +5,34 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **523** 篇。
+累计收录 **533** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks](../../papers/arxiv-2612.11878/) | 2026-12-09 | 52 |
+| [ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference](../../papers/arxiv-2612.16186/) | 2026-12-10 | 46 |
+| [Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs](../../papers/arxiv-2609.09867/) | 2026-12-10 | 43 |
+| [Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models](../../papers/arxiv-2612.16026/) | 2026-12-10 | 38 |
+| [FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs](../../papers/arxiv-2612.15379/) | 2026-12-09 | 54 |
 | [ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding](../../papers/arxiv-2612.11732/) | 2026-12-09 | 45 |
-| [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](../../papers/arxiv-2612.12957/) | 2026-12-09 | 45 |
-| [Bicameral: Memory-Efficient Transformer via Latent Tensor Rematerialization](../../papers/arxiv-2612.12167/) | 2026-12-09 | 39 |
-| [Compression of Constant Matrix Multiplication with Column-Paired Common Subexpression-based Quantization](../../papers/arxiv-2612.10603/) | 2026-12-08 | 53 |
-| [CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning](../../papers/arxiv-2612.10972/) | 2026-12-08 | 48 |
+| [Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization](../../papers/arxiv-2612.14305/) | 2026-12-09 | 42 |
+| [Armint: Efficient INT8 Transformer Training on LineShine's Many-Core Armv9 CPUs](../../papers/arxiv-2612.14517/) | 2026-12-09 | 42 |
+| [Is Bias-Free Architecture Really Free?](../../papers/arxiv-2612.14224/) | 2026-12-09 | 39 |
+| [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](../../papers/arxiv-2612.13790/) | 2026-12-08 | 48 |
+| [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](../../papers/arxiv-2612.12957/) | 2026-12-08 | 45 |
+| [GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents](../../papers/arxiv-2612.12439/) | 2026-12-08 | 44 |
 | [From Throughput to Deployment Decisions: Roofline-Based Diagnosis for On-Device LLM Inference](../../papers/arxiv-2602.11506/) | 2026-12-08 | 44 |
-| [LLMGD: Compressing LLMs with Layerwise Geodesic Distances](../../papers/arxiv-2612.09079/) | 2026-12-08 | 42 |
-| [SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis](../../papers/arxiv-2612.08880/) | 2026-12-08 | 41 |
 | [ThinkBit: Search Codewords, Recalibrate Scales, Select by Reasoning](../../papers/arxiv-2610.34886/) | 2026-12-08 | 40 |
-| [Bit Flips in Edge AI: Effects of Quantization, Kernels, and Accelerators on Neural Network Fault Behavior](../../papers/arxiv-2612.09186/) | 2026-12-08 | 38 |
 | [RaZeR: Pushing the Limits of NVFP4 Quantization with Redundant Zero Remapping](../../papers/arxiv-2501.04052/) | 2026-12-07 | 53 |
+| [Compression of Constant Matrix Multiplication with Column-Paired Common Subexpression-based Quantization](../../papers/arxiv-2612.10603/) | 2026-12-07 | 53 |
+| [PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks](../../papers/arxiv-2612.11878/) | 2026-12-07 | 52 |
+| [CoSR: Memory-Efficient FP8 Training for Multitask Reinforcement Learning](../../papers/arxiv-2612.10972/) | 2026-12-07 | 48 |
 | [MCAQ-YOLO: Morphological Complexity-Aware Quantization for Efficient Object Detection with Curriculum Learning](../../papers/arxiv-2511.12976/) | 2026-12-07 | 44 |
 | [The NullSpace Attack: Adversarial Perturbations Hiding in Error Codes, a Cryptographic Defense, and a Case Study on Spacecraft Systems](../../papers/arxiv-2612.06438/) | 2026-12-07 | 40 |
+| [Bicameral: Memory-Efficient Transformer via Latent Tensor Rematerialization](../../papers/arxiv-2612.12167/) | 2026-12-07 | 39 |
 | [Shall I Uncensor Thee Now or Later? A Tale of Abliteration and Quantization](../../papers/arxiv-2612.06673/) | 2026-12-07 | 38 |
+| [LLMGD: Compressing LLMs with Layerwise Geodesic Distances](../../papers/arxiv-2612.09079/) | 2026-12-05 | 42 |
+| [SMCF: Brain-Inspired Spiking Multi-Compartment Fusion for Multimodal Sentiment Analysis](../../papers/arxiv-2612.08880/) | 2026-12-05 | 41 |
+| [Bit Flips in Edge AI: Effects of Quantization, Kernels, and Accelerators on Neural Network Fault Behavior](../../papers/arxiv-2612.09186/) | 2026-12-05 | 38 |
 | [A Survey of Large Language Model Quantization: Representation, Optimization, System, Evaluation, Application and Frontier](../../papers/arxiv-2612.04985/) | 2026-12-03 | 51 |
 | [CHALICE: Hardware-Legal Code and Scale Optimization for FP4 Quantization](../../papers/arxiv-2612.04850/) | 2026-12-03 | 48 |
 | [MixQuant: Adaptive Mixed-Precision Quantization for Large Language Models](../../papers/arxiv-2607.23047/) | 2026-12-02 | 45 |
@@ -33,6 +42,7 @@ description: "Quantization & Low Precision"
 | [Less Random, More Incoherent: Greedy Hadamard Alignment for LLM Quantization](../../papers/doi-10.18653-2026.aacl-long.70/) | 2026-12-01 | 47 |
 | [NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes](../../papers/arxiv-2612.01198/) | 2026-12-01 | 45 |
 | [QuantiBias: Benchmarking Quantization-Induced Bias in LLMs](../../papers/arxiv-2607.21063/) | 2026-12-01 | 44 |
+| [Faster than FP8 Without FP4 Hardware: 4-bit KV-Cache Decoding on Hopper GPUs](../../papers/arxiv-2611.30027/) | 2026-12-01 | 44 |
 | [Inner Product Aware Quantization: Provably Fast, Accurate, and Adaptive Algorithms](../../papers/arxiv-2606.00289/) | 2026-12-01 | 42 |
 | [Signed Symmetric Quantization for Few-Bit Integers](../../papers/arxiv-2607.08779/) | 2026-12-01 | 41 |
 | [Multiplier-less Neural Network Inference for Low-Power Embedded LSTMs](../../papers/arxiv-2611.38224/) | 2026-12-01 | 40 |
@@ -523,7 +533,7 @@ description: "Quantization & Low Precision"
 | [Energy- and Memory-Efficient PEFT Methods for Personalized On-Device SLMs on Consumer GPUs](../../papers/arxiv-2608.04488/) | 2026-08-05 | 46 |
 | [Beyond Rotations: AuroOFT for Expressive Quantized Orthogonal Fine-Tuning](../../papers/arxiv-2608.05253/) | 2026-08-05 | 40 |
 | [A Comprehensive FP8 Training Recipe for Reasoning-Enhanced Language Models](../../papers/arxiv-2509.22536/) | 2026-08-04 | 51 |
-| [Heterogeneity-Aware Microscaling for Efficient Low-Bit LLM Inference](../../papers/arxiv-2608.03867/) | 2026-08-04 | 49 |
+| [AdaMX: Adaptive Heterogeneity-Aware Microscaling for Efficient Low-Bit LLM Inference](../../papers/arxiv-2608.03867/) | 2026-08-04 | 49 |
 | [TempoNet: Slack-Quantized Transformer-Guided Reinforcement Scheduler for Adaptive Deadline-Centric Real-Time Dispatchs](../../papers/arxiv-2602.18109/) | 2026-08-04 | 48 |
 | [Recurrent Residual Quantization: A Progressive Multi-Precision Representation for LLMs](../../papers/arxiv-2608.04048/) | 2026-08-04 | 48 |
 | [When Calibration Depends on the Scoring Rule: Quantized Biomedical LLM Classification](../../papers/arxiv-2608.03854/) | 2026-08-04 | 47 |

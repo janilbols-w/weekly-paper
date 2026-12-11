@@ -39,7 +39,7 @@ Autonomous AI agents built on large language models have begun to carry out scie
 ## 元数据
 
 - 作者：Gianluca Martino, Zhe Zhang, Zihan Zhu, Ryan Roussel, Zack Buschmann, Sean Gasiorowski, Juan Pablo Gonzalez-Aguilera, Kirk Iliev, Dylan Kennedy, Samuel Klein, Simon C. Leemann, Ryan Loney, Aaron Reed, Thorsten Hellert, Daniel Ratner, Auralee L. Edelen
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

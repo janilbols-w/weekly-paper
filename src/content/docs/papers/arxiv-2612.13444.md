@@ -3,7 +3,7 @@ title: "DoZero: Tiny Portuguese Embedding Models Trained from Scratch"
 description: "We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1.5M, 7.5M and 37.5M parameters, trained from random initialization."
 ---
 
-**评分：40/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
+**评分：45/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
 
 [论文原文](https://arxiv.org/abs/2612.13444) · [PDF](https://arxiv.org/pdf/2612.13444)
 
@@ -27,19 +27,19 @@ We present DoZero, a family of Brazilian-Portuguese text-embedding models with 1
 | novelty | 6 |
 | rigor | 9 |
 | practical impact | 8 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: distillation
 - quantitative claim detected
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Tardelli Ronan Coelho Stekel
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/tardellirs/dozero-embed](https://github.com/tardellirs/dozero-embed)
 - 阅读深度：metadata

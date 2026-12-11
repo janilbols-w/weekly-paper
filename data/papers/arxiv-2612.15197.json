@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2612.15197",
+  "title": "UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving",
+  "abstract": "Conventional prefill-decode disaggregation separates phase computation but confines all key-value (KV) caches to decode-side high-bandwidth memory (HBM). Native sparse attention makes this capacity limit the main bottleneck: although it reduces per-step KV reads, the complete KV history must stay resident for future selections, saturating decode HBM well before compute. Existing approaches trade latency for capacity: data-parallel attention avoids tensor-parallel KV replication at the cost of higher compute and communication overheads, while host-memory offloading places slow PCIe transfers on the decode critical path. We observe that prefill and decode have complementary memory demands. Prefill GPUs use little HBM for active prompts and can offload prefix caches to host DRAM, leaving substantial HBM available to store decode KV for low-latency access over intra-node NVLink. Based on this observation, we present UnifiedKV, a cross-phase KV management system that decouples KV storage from decode parallelism. By co-locating paired prefill and decode GPUs within the same NVLink domain, UnifiedKV retains hot sparse KV pages on decode GPUs and pools cold pages in prefill HBM while keeping phase computation disaggregated. It introduces per-layer KV block management to decouple block allocation and reclamation across layers, capacity-aware scheduling to coordinate persistent decode KV with bursty prefill demand, and dual-granularity caching with an overlapped NVLink Switch retrieval kernel that hides remote fetches behind local attention. Across three frontier sparse-attention MoE models under long-context agentic workloads, UnifiedKV improves SLO-constrained goodput by $1.49\\times$-$1.77\\times$ over pure-HBM vLLM and $1.51\\times$-$1.70\\times$ over host-offloading HiSparse. Under stricter latency SLOs, UnifiedKV outperforms HiSparse by up to $5.30\\times$.",
+  "url": "https://arxiv.org/abs/2612.15197",
+  "pdf_url": "https://arxiv.org/pdf/2612.15197",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Jiazhi Mi",
+    "Zicong Hong",
+    "Jian Lin",
+    "Ye Yang",
+    "Jiawei You",
+    "Haodong Wang",
+    "Yi Xiong",
+    "Qianli Liu",
+    "Yangjia Hu",
+    "Bochao Wang",
+    "Song Guo"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 44,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Conventional prefill-decode disaggregation separates phase computation but confines all key-value (KV) caches to decode-side high-bandwidth memory (HBM).",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.15197v1",
+      "url": "http://arxiv.org/abs/2612.15197v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.15197",
+      "url": "https://arxiv.org/abs/2612.15197"
+    }
+  ]
+}

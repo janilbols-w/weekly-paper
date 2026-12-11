@@ -39,7 +39,7 @@ On-policy distillation (OPD) has emerged as an effective paradigm for large lang
 ## 元数据
 
 - 作者：Yichen Sun, Qirui Liu, Yan Wang, Xuekun Zhang, Jianan Lin, Linbo Jiang, Zhixuan Chu, Kui Ren
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -3,7 +3,7 @@ title: "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quanti
 description: "Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge devices such as phones and embedded boards."
 ---
 
-**评分：55/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
+**评分：60/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
 
 [论文原文](https://arxiv.org/abs/2612.11281) · [PDF](https://arxiv.org/pdf/2612.11281)
 
@@ -27,19 +27,19 @@ Deep learning models perform well across many tasks, but they are computationall
 | novelty | 5 |
 | rigor | 7 |
 | practical impact | 14 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: distillation, pruning, sparsity
 - quantitative claim detected
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Dharmendra Singh Chaudhary, Bipin Kumar Marasini, Kohinoor Dallakoti, Ramesh Kathayat, Binod Sapkota
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-07；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/Bipin-km/bilstm-sentiment-compression](https://github.com/Bipin-km/bilstm-sentiment-compression)
 - 阅读深度：metadata

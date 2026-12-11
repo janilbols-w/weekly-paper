@@ -3,7 +3,7 @@ title: "Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference o
 description: "Sparse weight matrices can reduce the cost of a transformer's MLP, which holds most of the model's weights."
 ---
 
-**评分：42/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
+**评分：47/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
 
 [论文原文](https://arxiv.org/abs/2612.12081) · [PDF](https://arxiv.org/pdf/2612.12081)
 
@@ -27,19 +27,19 @@ Sparse weight matrices can reduce the cost of a transformer's MLP, which holds m
 | novelty | 5 |
 | rigor | 7 |
 | practical impact | 11 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: pruning, sparsity
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Nadim Isaac, Nikhil Raman
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-07；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/nadimisaac/spartan](https://github.com/nadimisaac/spartan)
 - 阅读深度：metadata

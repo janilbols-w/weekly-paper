@@ -5,49 +5,61 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **946** 篇。
+累计收录 **958** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning](../../papers/arxiv-2612.12340/) | 2026-12-09 | 56 |
-| [RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection](../../papers/arxiv-2612.12649/) | 2026-12-09 | 49 |
+| [Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design](../../papers/arxiv-2612.15018/) | 2026-12-10 | 45 |
+| [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](../../papers/arxiv-2612.15336/) | 2026-12-10 | 44 |
+| [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](../../papers/arxiv-2612.17189/) | 2026-12-10 | 43 |
+| [Your Research Loop Is Measuring Noise: Accept Rules for Autonomous Experimentation](../../papers/arxiv-2612.15967/) | 2026-12-10 | 41 |
+| [ClouDens: Operational Context-Aware Anomaly Detection for Large-scale Cloud System Monitoring](../../papers/arxiv-2607.18127/) | 2026-12-10 | 41 |
+| [Resting Neurons, Active Insights: Robustifying Activation Pruning in LLMs via Spontaneity](../../papers/arxiv-2512.12744/) | 2026-12-10 | 40 |
+| [Anchor Where the Student Goes: Teacher-Regularized RL for English-Evidence Cross-Lingual RAG](../../papers/arxiv-2607.02966/) | 2026-12-10 | 39 |
+| [Squeeze-Release: Iterative Pruning with Exact Structural Minimization](../../papers/arxiv-2606.14346/) | 2026-12-10 | 38 |
+| [Emelia: An Exploration-Mastery-Distillation Loop for Generalizable Humanoid Locomanipulation](../../papers/arxiv-2612.16207/) | 2026-12-10 | 38 |
+| [REFILL: Post-Answer Cache Completion with Pixel Pre-Pruning for Efficient Multi-Turn Vision-Language Models](../../papers/arxiv-2612.14464/) | 2026-12-09 | 52 |
 | [From Unstructured Sparsity to Structured Execution for Sparse-Dense Matrix Multiplication on CPUs](../../papers/arxiv-2612.13422/) | 2026-12-09 | 48 |
 | [Inference Time Context Sparsity: Illusion or Opportunity?](../../papers/arxiv-2605.24168/) | 2026-12-09 | 44 |
 | [CoVeR: Coverage-Based Token Pruning for Multi-View 3D Reasoning in VLMs](../../papers/arxiv-2609.08345/) | 2026-12-09 | 44 |
 | [LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models](../../papers/arxiv-2612.12385/) | 2026-12-09 | 43 |
-| [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](../../papers/arxiv-2612.12081/) | 2026-12-09 | 42 |
-| [SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking](../../papers/arxiv-2612.12969/) | 2026-12-09 | 41 |
-| [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](../../papers/arxiv-2612.13444/) | 2026-12-09 | 40 |
+| [CoPE: Correcting Propagated and Coupled Compression Errors for Post-Training LLM Pruning](../../papers/arxiv-2612.14972/) | 2026-12-09 | 41 |
 | [Projected Compression: Trainable Projection for Efficient Transformer Compression](../../papers/arxiv-2506.22255/) | 2026-12-09 | 39 |
 | [Recovery, Transfer and Forgetting with On-Policy Distillation](../../papers/arxiv-2612.13544/) | 2026-12-09 | 38 |
-| [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](../../papers/arxiv-2612.11281/) | 2026-12-08 | 55 |
-| [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](../../papers/arxiv-2612.09747/) | 2026-12-08 | 48 |
+| [Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning](../../papers/arxiv-2612.12340/) | 2026-12-08 | 56 |
+| [RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection](../../papers/arxiv-2612.12649/) | 2026-12-08 | 49 |
 | [JoyInside-Perception-VL: Two-Stage Predictive-Encoder Self-Distillation for Codec-Based Video-Language Models](../../papers/arxiv-2612.10616/) | 2026-12-08 | 45 |
 | [Grounding Foundation Priors: Trustworthy Low-Label Brain Tumour Segmentation via Target-Support Regularization](../../papers/arxiv-2612.09842/) | 2026-12-08 | 45 |
-| [CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement](../../papers/arxiv-2612.09817/) | 2026-12-08 | 45 |
+| [DoZero: Tiny Portuguese Embedding Models Trained from Scratch](../../papers/arxiv-2612.13444/) | 2026-12-08 | 45 |
 | [Constructing a Question-Answering Simulator through the Distillation of LLMs](../../papers/arxiv-2509.09226/) | 2026-12-08 | 44 |
-| [Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning](../../papers/arxiv-2612.10638/) | 2026-12-08 | 43 |
 | [Trust-region Constraint Improves Continual Learning of Self-distillation Fine-tuning](../../papers/arxiv-2612.08430/) | 2026-12-08 | 42 |
 | [Causally De-duplicated On-Policy Distillation](../../papers/arxiv-2612.08461/) | 2026-12-08 | 42 |
 | [Auditing Privacy Leakage in Tabular Foundation Model Embeddings](../../papers/arxiv-2612.09163/) | 2026-12-08 | 42 |
 | [TinyLoop: Selective Block Looping Makes Parameter-Efficient DiTs](../../papers/arxiv-2612.10823/) | 2026-12-08 | 41 |
+| [SP-OPD: Safety-Preserving On-Policy Distillation via Gradient-Guided Token Masking](../../papers/arxiv-2612.12969/) | 2026-12-08 | 41 |
 | [Towards Multidimensional Span-Level Summarization Evaluation](../../papers/arxiv-2612.10210/) | 2026-12-08 | 40 |
-| [LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](../../papers/arxiv-2612.09853/) | 2026-12-08 | 40 |
-| [Echo Distillation: Language Model Self-Improvement with Repeated Teacher Prompts](../../papers/arxiv-2612.10980/) | 2026-12-08 | 40 |
+| [Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter](../../papers/arxiv-2612.14092/) | 2026-12-08 | 39 |
 | [TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets](../../papers/arxiv-2612.09221/) | 2026-12-08 | 38 |
 | [Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers](../../papers/arxiv-2612.10488/) | 2026-12-08 | 38 |
+| [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](../../papers/arxiv-2612.11281/) | 2026-12-07 | 60 |
 | [Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](../../papers/arxiv-2612.07748/) | 2026-12-07 | 51 |
 | [Level of Detail Attention: Allocating Resolution Instead of Sparsity](../../papers/arxiv-2612.06330/) | 2026-12-07 | 49 |
+| [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](../../papers/arxiv-2612.12081/) | 2026-12-07 | 47 |
 | [VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling](../../papers/arxiv-2612.07534/) | 2026-12-07 | 45 |
 | [GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models](../../papers/arxiv-2612.06802/) | 2026-12-07 | 45 |
+| [Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning](../../papers/arxiv-2612.10638/) | 2026-12-07 | 43 |
 | [Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation](../../papers/arxiv-2603.04478/) | 2026-12-07 | 43 |
 | [Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation](../../papers/arxiv-2612.07023/) | 2026-12-07 | 43 |
 | [Rethinking Agent Skill Orchestration: Do we Need to Compile Skills Before Each Execution?](../../papers/arxiv-2612.07398/) | 2026-12-07 | 41 |
 | [Procedural Memory Distillation: Online Reflection for Self-Improving Language Models](../../papers/arxiv-2607.01480/) | 2026-12-07 | 41 |
 | [Decoder-based Sense Knowledge Distillation](../../papers/arxiv-2602.22351/) | 2026-12-07 | 41 |
 | [Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions](../../papers/arxiv-2612.06446/) | 2026-12-07 | 40 |
+| [Echo Distillation: Language Model Self-Improvement with Repeated Teacher Prompts](../../papers/arxiv-2612.10980/) | 2026-12-07 | 40 |
 | [HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control](../../papers/arxiv-2602.02268/) | 2026-12-07 | 39 |
 | [CARPO: Calibrated Affective Reasoning Policy Optimization for Multimodal Emotion Recognition](../../papers/arxiv-2612.06841/) | 2026-12-07 | 39 |
+| [Omni2Vec: From Omni-Modal Language Models to Unified Embeddings](../../papers/arxiv-2612.09747/) | 2026-12-06 | 48 |
+| [CMoE: Coarse-Grained Structured Sparsity in LLMs for Efficient Compute and Data Movement](../../papers/arxiv-2612.09817/) | 2026-12-06 | 45 |
+| [LinkEdit: Linking Edited Facts with Internal Beliefs for Knowledge Editing](../../papers/arxiv-2612.09853/) | 2026-12-06 | 40 |
 | [Remove, Compensate, Fold or Factorize? Benchmarking FFN Neuron Pruning in LLMs](../../papers/arxiv-2612.05711/) | 2026-12-03 | 40 |
 | [Weights2Fix: Training-free maintenance of infrastructure segmentation networks by an LLM agent that edits their weights](../../papers/arxiv-2612.05434/) | 2026-12-03 | 39 |
 | [Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation](../../papers/arxiv-2612.04920/) | 2026-12-03 | 39 |
@@ -650,10 +662,10 @@ description: "Compression, Sparsity & Distillation"
 | [What Does Privileged Information Add to On-Policy Self-Distillation?](../../papers/arxiv-2609.20612/) | 2026-09-17 | 40 |
 | [Local Sparsity Enables Unsupervised LLM Safety Detection](../../papers/arxiv-2609.20129/) | 2026-09-17 | 39 |
 | [Window-Diffusion: Accelerating Diffusion Language Model Inference with Windowed Token Pruning and Caching](../../papers/arxiv-2601.20332/) | 2026-09-16 | 48 |
+| [CodecSight: Leveraging Video Codec Signals for Efficient Streaming VLM Inference](../../papers/arxiv-2604.06036/) | 2026-09-16 | 46 |
 | [Higher-order pruning of experts in mixture-of-experts language models](../../papers/arxiv-2609.18916/) | 2026-09-16 | 45 |
 | [ViCo: Visual-oriented Coding with Self-Reflection for Chart Replication](../../papers/arxiv-2609.16014/) | 2026-09-16 | 44 |
 | [Align, Integrate, and Fire: Efficient Token-Level Alignment for Zero-Shot SpeechLLMs](../../papers/arxiv-2609.18516/) | 2026-09-16 | 42 |
-| [CodecSight: Leveraging Video Codec Signals for Efficient Streaming VLM Inference](../../papers/arxiv-2604.06036/) | 2026-09-16 | 41 |
 | [Beyond Truncation: Rethinking LLM Decoding as Ensemble Pruning](../../papers/arxiv-2609.18723/) | 2026-09-16 | 40 |
 | [SSD-LLaMA: SSD-Native Inference for Trillion-Parameter MoE at 1+ Token/s on a Consumer PC](../../papers/arxiv-2609.18110/) | 2026-09-16 | 38 |
 | [Efficient Reasoning Distillation: Small Video-Language Models via Synthetic CoT and Difficulty-Aware Fine-Tuning](../../papers/arxiv-2609.16255/) | 2026-09-16 | 38 |

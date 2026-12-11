@@ -39,7 +39,7 @@ Looped Transformers reduce the memory required for model weights by repeatedly a
 ## 元数据
 
 - 作者：Taehwan Park, Joonha Park, Jaeyun Shim, Seonjin Na, Taesik Gong
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-05；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -5,19 +5,28 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **183** 篇。
+累计收录 **192** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [FlashMEM: Bridging Agent Memory and Efficient LLM Inference](../../papers/arxiv-2612.11982/) | 2026-12-09 | 45 |
-| [dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving](../../papers/arxiv-2612.13541/) | 2026-12-09 | 42 |
-| [OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams](../../papers/arxiv-2612.13518/) | 2026-12-09 | 39 |
-| [SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload](../../papers/arxiv-2612.11196/) | 2026-12-08 | 44 |
+| [SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse](../../papers/arxiv-2612.16000/) | 2026-12-10 | 43 |
+| [CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training](../../papers/arxiv-2612.16393/) | 2026-12-10 | 41 |
+| [Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving](../../papers/arxiv-2612.15982/) | 2026-12-10 | 40 |
+| [Justitia: Fair and Efficient Scheduling of Task-parallel LLM Agents with Selective Pampering](../../papers/arxiv-2510.17015/) | 2026-12-10 | 38 |
+| [Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving](../../papers/arxiv-2612.14893/) | 2026-12-09 | 46 |
+| [TimelyRT: Compiling LLM Serving Engines with Explicit Time](../../papers/arxiv-2612.14413/) | 2026-12-09 | 45 |
+| [UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](../../papers/arxiv-2612.15197/) | 2026-12-09 | 44 |
+| [KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs](../../papers/arxiv-2612.15049/) | 2026-12-09 | 38 |
+| [dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving](../../papers/arxiv-2612.13541/) | 2026-12-08 | 42 |
 | [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](../../papers/arxiv-2612.05815/) | 2026-12-08 | 41 |
-| [FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration](../../papers/arxiv-2612.09790/) | 2026-12-08 | 38 |
+| [Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving](../../papers/arxiv-2612.13943/) | 2026-12-08 | 40 |
+| [OverDrive: Fast and Fresh Serving of Vision-Language Driving Programs on Camera Streams](../../papers/arxiv-2612.13518/) | 2026-12-08 | 39 |
 | [Run Exact, Rest Compressed: Slot-Efficient Recurrent State Caching for Hybrid LLM Serving](../../papers/arxiv-2612.07603/) | 2026-12-07 | 45 |
+| [FlashMEM: Bridging Agent Memory and Efficient LLM Inference](../../papers/arxiv-2612.11982/) | 2026-12-07 | 45 |
+| [SALT: Fail-Fast Session Admission for Prefix-Cached LLM Serving under Overload](../../papers/arxiv-2612.11196/) | 2026-12-07 | 44 |
 | [RIS-Kernel: A Model-Agnostic Architecture for Long-Context LLM Inference via Sparse Attention](../../papers/arxiv-2607.21927/) | 2026-12-07 | 44 |
 | [Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments](../../papers/arxiv-2612.06559/) | 2026-12-07 | 38 |
+| [FACT: High-throughput Constrained Decoding for Agent Function Call Serving via GPU Acceleration](../../papers/arxiv-2612.09790/) | 2026-12-06 | 38 |
 | [$\mu$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines](../../papers/arxiv-2612.02898/) | 2026-12-03 | 44 |
 | [XPool: A Zero-Redundancy, Near-Zero-Overhead Multi-Tier KV Pool for Sparse-Attention LLM Serving](../../papers/arxiv-2612.05921/) | 2026-12-03 | 43 |
 | [Toward an Adaptive Optimizer for Generative Inference with Large Language Models](../../papers/arxiv-2612.05420/) | 2026-12-03 | 38 |

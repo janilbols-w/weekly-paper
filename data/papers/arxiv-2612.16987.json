@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2612.16987",
+  "title": "DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation",
+  "abstract": "Offloading node feature tables to solid-state drives (SSDs) enables billion-scale out-of-core (OOC) graph neural network (GNN) training on a single server, but sparse per-row SSD reads remain a primary bottleneck. Existing OOC systems use multiple SSDs to increase aggregate read bandwidth. Coalescing adjacent reads via greedy merging can raise utilization without adding SSDs, yet faces two barriers: (i) random feature placement and neighbor sampling leave few contiguous reads per mini-batch, and (ii) larger NVMe reads can lose throughput under unfavorable request sizes or misaligned boundaries. We present DAM, an OOC GNN system that co-optimizes NVMe command formation and feature access shaping using a measured SSD bandwidth profile. First, to avoid suboptimal merges, a device-aware read policy partitions contiguous SSD reads into high-throughput NVMe read commands. Second, to expose profitable multi-row reads, DAM applies this policy to offline feature placement and online window-wise sampling across an accumulator window. Finally, a pipelined execution engine overlaps GPU-SSD and CPU-GPU feature transfers with training. Compared with the strongest baseline, DAM increases SSD read bandwidth by 22.4-152.7%, reduces epoch time by 26.5-73.8%, and preserves model accuracy.",
+  "url": "http://arxiv.org/abs/2612.16987v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.16987v1",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "authors": [
+    "Gongqingjian Jiang",
+    "Zhiquan Lai",
+    "Menghan Jia",
+    "Lizhi Zhang",
+    "Liyang Wu",
+    "Kaiyuan Tian",
+    "Dongsheng Li"
+  ],
+  "source": "arXiv",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "14 pages, 13 figures",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "offloading"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: offloading",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Offloading node feature tables to solid-state drives (SSDs) enables billion-scale out-of-core (OOC) graph neural network (GNN) training on a single server, but sparse per-row SSD reads remain a primary bottleneck.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.16987v1",
+      "url": "http://arxiv.org/abs/2612.16987v1"
+    }
+  ]
+}

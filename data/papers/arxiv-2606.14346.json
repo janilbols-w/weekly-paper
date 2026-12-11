@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2606.14346",
+  "title": "Squeeze-Release: Iterative Pruning with Exact Structural Minimization",
+  "abstract": "Unstructured pruning produces sparse weight tensors, but the standard implementation keeps tensor shapes unchanged so the deployed model is no smaller than before pruning. We build on an exact structural rewrite, which we call minimization, that converts a masked network into a smaller dense network with the same forward function up to floating-point rounding. The Squeeze-Release cycle iterates pruning and minimization with an intermediate release step that removes pruning constraints from the remaining weights, allowing previously disabled parameters to participate in subsequent training without increasing the network size. Successive cycles use that capacity to find structural redundancy a single pass cannot reach. We additionally introduce CompensatedLayerNorm, a function-preserving replacement for LayerNorm that extends minimization to pre-bottleneck channel reduction in ConvNeXt. Squeeze-Release reduces the deployable parameter count by a factor of 39.6 for a fully-connected network and 14.8 for a modern convolutional neural network (ConvNeXt-Tiny), at comparable accuracy to the iterative pruning baseline. We also demonstrate post-hoc minimization on a pruned vision transformer.",
+  "url": "https://arxiv.org/abs/2606.14346",
+  "pdf_url": "https://arxiv.org/pdf/2606.14346",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "authors": [
+    "Roman Denkin",
+    "Ida Akerholm",
+    "Prashant Singh",
+    "Ida-Maria Sintorn"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "pruning"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: pruning",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Unstructured pruning produces sparse weight tensors, but the standard implementation keeps tensor shapes unchanged so the deployed model is no smaller than before pruning.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2606.14346",
+      "url": "https://arxiv.org/abs/2606.14346"
+    }
+  ]
+}

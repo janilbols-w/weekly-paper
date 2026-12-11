@@ -5,10 +5,12 @@ description: "Multi-tenancy, SLO & Reliability"
 
 三级分类：**AI 基础设施 > 服务平台 > 多租户、SLO 与可靠性**
 
-累计收录 **47** 篇。
+累计收录 **49** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving](../../papers/arxiv-2612.16457/) | 2026-12-10 | 41 |
+| [RFold: Flexible ML Job placement by Co-adapting Job Shape and Cluster Topology](../../papers/arxiv-2612.16382/) | 2026-12-10 | 40 |
 | [Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant Post-Training](../../papers/arxiv-2612.07153/) | 2026-12-07 | 45 |
 | [Serve Now or Improve Later? Scheduling Self-Evolution in Online Agent Systems](../../papers/arxiv-2610.06212/) | 2026-12-07 | 40 |
 | [Economic Intent Assurance for Multi-Tenant AI-RAN: A Bounded LLM Interface with Assurance-Gap Orchestration](../../papers/arxiv-2612.06565/) | 2026-12-07 | 40 |

@@ -4,7 +4,7 @@
   "abstract": "Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capacity, but incurs long cross-node read latency. As existing sparse-attention offloading systems treat the model as a black box, they lose the opportunity to hide this latency behind inference computation. We present MFlashKV, a model-storage co-design for serving sparse attention from an HBM-SSD hierarchy, saving the cost of additional host DRAM. Its key insight is to make KV selection timing a model design choice. Specifically, a trained 2-layer lookahead produces the actual selections that attention consumes, eliminating prediction-induced corrections and creating separate windows for selection and fetching. Learned index compression and a shared, page-aligned KV representation reduce the work within these windows: the index stays in HBM, and each missing KV block requires one 4 KiB SSD read. To bound misses per window, a cache planner shares one exact-LRU HBM pool per GPU across layers and requests and warms it from prefill selections. A GPU-driven transport then batches asynchronous accesses for the remaining misses to local and remote SSDs without per-I/O CPU work at either endpoint. We apply MFlashKV to the 3T-parameter-class production model MiniMax-M4. MFlashKV preserves model accuracy and achieves HBM-level throughput while storing KV on SSDs. Compared with Janus, the state-of-the-art speculative prefetching system, MFlashKV delivers $1.5\\text{--}1.8\\times$ the output throughput and reduces latency per output token by 48-52%.",
   "url": "https://arxiv.org/abs/2612.09588",
   "pdf_url": "https://arxiv.org/pdf/2612.09588",
-  "published": "2026-12-08",
+  "published": "2026-12-06",
   "updated": "2026-12-08",
   "authors": [
     "Weiqi Xu",
@@ -30,13 +30,13 @@
   "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
-    "cs.DC",
-    "cs.AI"
+    "cs.AI",
+    "cs.DC"
   ],
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "35 pages, 18 figures, 6 tables",
   "code_url": "",
   "primary_category": {
     "domain_id": "efficient-inference",
@@ -73,9 +73,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-09T04:41:02+00:00",
-  "last_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.09588v1",
+      "url": "http://arxiv.org/abs/2612.09588v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.09588",

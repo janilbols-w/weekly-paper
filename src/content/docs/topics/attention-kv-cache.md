@@ -5,27 +5,40 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **354** 篇。
+累计收录 **367** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale](../../papers/arxiv-2612.13607/) | 2026-12-09 | 45 |
-| [Rearchitecting the KV Cache for On-CPU LLM Serving](../../papers/arxiv-2612.12029/) | 2026-12-09 | 44 |
+| [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](../../papers/arxiv-2612.16243/) | 2026-12-10 | 48 |
+| [Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks](../../papers/arxiv-2612.16402/) | 2026-12-10 | 48 |
+| [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](../../papers/arxiv-2612.17080/) | 2026-12-10 | 47 |
+| [Async Attention](../../papers/arxiv-2612.13771/) | 2026-12-10 | 44 |
+| [MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Compression](../../papers/arxiv-2607.00760/) | 2026-12-10 | 43 |
+| [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](../../papers/arxiv-2612.16206/) | 2026-12-10 | 41 |
+| [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](../../papers/arxiv-2612.16196/) | 2026-12-10 | 38 |
+| [AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference](../../papers/arxiv-2612.14279/) | 2026-12-09 | 51 |
+| [Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope](../../papers/arxiv-2612.14202/) | 2026-12-09 | 48 |
+| [Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU](../../papers/arxiv-2612.14543/) | 2026-12-09 | 44 |
 | [A Large-Scale Characterization of Human-Driven Agentic Workloads](../../papers/arxiv-2612.11778/) | 2026-12-09 | 43 |
-| [Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers](../../papers/arxiv-2612.12433/) | 2026-12-09 | 38 |
+| [Healing Unlocks Deep Cross-Layer KV Cache Compression](../../papers/arxiv-2612.15818/) | 2026-12-09 | 41 |
+| [Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration](../../papers/arxiv-2612.14422/) | 2026-12-09 | 38 |
 | [Locating Visual Information in Hybrid Linear-Attention Vision-Language Models: Training-Free Interventions on the KV Cache, Recurrent State and Convolution Cache](../../papers/arxiv-2612.08134/) | 2026-12-08 | 48 |
-| [GALA: Global Amortized Latent Attention for KV Cache Compression](../../papers/arxiv-2612.10105/) | 2026-12-08 | 47 |
-| [QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction](../../papers/arxiv-2612.08713/) | 2026-12-08 | 46 |
-| [Making Self-Play Generalize for LLM Recursive Self-Improvement](../../papers/arxiv-2612.09570/) | 2026-12-08 | 42 |
-| [EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices](../../papers/arxiv-2612.08632/) | 2026-12-08 | 40 |
-| [What Learned KV-Cache Compensation Actually Repairs](../../papers/arxiv-2612.11620/) | 2026-12-08 | 39 |
+| [TraCT: Disaggregated LLM Serving with CXL Shared Memory KV Cache at Rack Scale](../../papers/arxiv-2612.13607/) | 2026-12-08 | 45 |
+| [The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse](../../papers/arxiv-2612.13531/) | 2026-12-08 | 42 |
+| [BitExact LLM: Cross-Hardware Bit-Identical BF16 Inference with Cryptographic Execution Receipts](../../papers/arxiv-2612.14014/) | 2026-12-08 | 39 |
+| [Expressivity Gains and Frozen-KV Bottlenecks in Looped Transformers](../../papers/arxiv-2612.12433/) | 2026-12-08 | 38 |
+| [Rearchitecting the KV Cache for On-CPU LLM Serving](../../papers/arxiv-2612.12029/) | 2026-12-07 | 49 |
+| [What Learned KV-Cache Compensation Actually Repairs](../../papers/arxiv-2612.11620/) | 2026-12-07 | 39 |
+| [GALA: Global Amortized Latent Attention for KV Cache Compression](../../papers/arxiv-2612.10105/) | 2026-12-06 | 47 |
+| [Making Self-Play Generalize for LLM Recursive Self-Improvement](../../papers/arxiv-2612.09570/) | 2026-12-06 | 42 |
+| [QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction](../../papers/arxiv-2612.08713/) | 2026-12-05 | 51 |
+| [EdgeVisor: Breaking the Optimization Deadlock in Collaborative LLM Inference across Mobile Devices](../../papers/arxiv-2612.08632/) | 2026-12-05 | 40 |
 | [DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR](../../papers/arxiv-2612.04814/) | 2026-12-03 | 44 |
 | [Lightning Context Parallel](../../papers/arxiv-2612.04363/) | 2026-12-03 | 43 |
 | [Layer-first Prefix KV Cache Loading for Low-latency Inference on Huawei CloudMatrix](../../papers/arxiv-2612.05370/) | 2026-12-03 | 42 |
 | [SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference](../../papers/arxiv-2612.02036/) | 2026-12-01 | 53 |
 | [Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt](../../papers/arxiv-2612.00909/) | 2026-12-01 | 47 |
 | [DORA: A Scalable Asynchronous Reinforcement Learning System for Language Model Training](../../papers/arxiv-2604.26256/) | 2026-12-01 | 46 |
-| [Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware](../../papers/arxiv-2611.30027/) | 2026-12-01 | 43 |
 | [Shorter Sequences, Faster Models: Sequence Length Compression as a Stackable Primitive for LLM Training and Inference](../../papers/arxiv-2612.02368/) | 2026-12-01 | 42 |
 | [MHA2MLA-VLM: Enabling DeepSeek's Economical Multi-Head Latent Attention across Vision-Language Models](../../papers/arxiv-2601.11464/) | 2026-12-01 | 40 |
 | [UpLoop: Upcycling Large Language Models with Gated Loop](../../papers/arxiv-2610.25004/) | 2026-12-01 | 39 |

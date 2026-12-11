@@ -39,7 +39,7 @@ Typed-decision models such as JEV return scores for a fixed set of candidate cla
 ## 元数据
 
 - 作者：Zhi Tu, Jianing Hao, Shuai Fang, Lirong Gao, Yudong Chen, Zihua Xiong, Leilei Gan, Fei Wu, Sheng Guo
-- 发布：2026-12-08；更新：2026-12-09
+- 发布：2026-12-06；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/CatherineHao/TableJEV](https://github.com/CatherineHao/TableJEV)
 - 阅读深度：metadata

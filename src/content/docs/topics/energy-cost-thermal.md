@@ -5,10 +5,13 @@ description: "Energy, Cost & Thermal Efficiency"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 能耗、成本与散热**
 
-累计收录 **76** 篇。
+累计收录 **79** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [EdgeEnergyBench Technical Report: Power-Trace Alignment and Energy-Efficiency Analysis for Heterogeneous Mobile SoCs](../../papers/arxiv-2612.13725/) | 2026-12-10 | 45 |
+| [Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry](../../papers/arxiv-2612.15332/) | 2026-12-10 | 41 |
+| [Multi-Timescale RAN Intelligent Control: Coordinating Network Slicing and Radio Unit Advanced Sleep Modes for Green O-RAN](../../papers/arxiv-2612.14800/) | 2026-12-10 | 40 |
 | [Optimizing LLM Inference on Heterogeneous Edge SoCs with Operator-Level Controls](../../papers/arxiv-2612.05714/) | 2026-12-03 | 41 |
 | [Trajectory-Cost Optimization for Multi-Stage LLM Routing with Finite-Sample Deployment Guarantees](../../papers/arxiv-2612.02027/) | 2026-12-02 | 49 |
 | [LASSI-EE: LLM-Based Automated Refactoring of Parallel Scientific Codes for Energy Efficiency](../../papers/arxiv-2505.02184/) | 2026-12-02 | 42 |

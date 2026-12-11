@@ -1,0 +1,75 @@
+{
+  "id": "arxiv:2612.16186",
+  "title": "ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference",
+  "abstract": "Analog computing-in-memory (CIM) offers a promising route to energy-efficient Transformer inference through massively parallel in situ computation. However, under array-wise low-bit uniform quantization, sparse weight outliers can limit the resolution available to densely clustered small-magnitude weights. Increasing integer precision typically requires finer RRAM conductance control or additional bit-sliced cells, imposing stricter device requirements or greater hardware overhead. Although fine-grained group-wise quantization improves local resolution, it can fragment analog accumulation and incur scale-dependent peripheral overhead, compromising the efficiency benefits of CIM. We propose Adaptive-Scale Integer Quantization (ASIQ), a CIM-friendly quantization scheme that combines low-bit integer mantissas with discrete adaptive scales. We introduce a 1FeFET-1RRAM cell that stores scale levels in FeFET threshold-voltage states and mantissas in RRAM conductance states, limiting the RRAM precision requirement to low-bit mantissa storage. Threshold-selective cumulative readout and local shift accumulation support per-weight scales within a shared array. We evaluate ASIQ across 28 models spanning vision, language, and multimodal tasks. Under a 5-bit weight budget, ASIQ reduces $L_2$ quantization error by 24.5% on ViT-Base and 28.4% on Qwen2.5-7B relative to INT5, and lowers Qwen3-8B C4 perplexity from 16.09 to 13.38. Evaluations incorporating CIM simulators and measured FeFET characteristics show improved tolerance to RRAM conductance variation and limited on/off ratios.",
+  "url": "http://arxiv.org/abs/2612.16186v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.16186v1",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "authors": [
+    "Wenshuai Yao",
+    "Wenyong Zhou",
+    "Zhiyuan Ning",
+    "Runteng Zhu",
+    "Yizhe Chen",
+    "Yuannuo Feng",
+    "Yuang Ma",
+    "Hanyong Shao",
+    "Ru Huang",
+    "Kechao Tang"
+  ],
+  "source": "arXiv",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "Accepted at the Design, Automation and Test in Europe Conference (DATE 2027). 7 pages, 12 figures, 1 table",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "quantization"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 7,
+    "rigor": 9,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: quantization",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Analog computing-in-memory (CIM) offers a promising route to energy-efficient Transformer inference through massively parallel in situ computation.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.16186v1",
+      "url": "http://arxiv.org/abs/2612.16186v1"
+    }
+  ]
+}

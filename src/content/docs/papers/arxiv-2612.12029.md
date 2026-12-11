@@ -3,7 +3,7 @@ title: "Rearchitecting the KV Cache for On-CPU LLM Serving"
 description: "We present TileKV, a new KV cache for prefix caching in LLM serving on CPUs with matrix engines."
 ---
 
-**评分：44/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
+**评分：49/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
 
 [论文原文](https://arxiv.org/abs/2612.12029) · [PDF](https://arxiv.org/pdf/2612.12029)
 
@@ -27,19 +27,19 @@ We present TileKV, a new KV cache for prefix caching in LLM serving on CPUs with
 | novelty | 6 |
 | rigor | 7 |
 | practical impact | 8 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: kv cache, prefix caching
 - quantitative claim detected
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Gyuyeong Kim, Soobin Cho
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-07；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/GyuyeongKim/TileKV-public](https://github.com/GyuyeongKim/TileKV-public)
 - 阅读深度：metadata

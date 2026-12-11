@@ -4,7 +4,7 @@
   "abstract": "Task-specific fine-tuning improves the practical utility of large language models, but training on the full task dataset can be computationally expensive. Data selection aims to reduce this cost while preserving downstream performance by selecting a compact training subset. However, existing methods often rely on costly procedures, whose overhead can offset or even exceed the savings from reduced fine-tuning. To reduce selection overhead while preserving the benefits of data selection, we introduce TAIL, an efficient task-specific fine-tuning data selection framework based on **T**oken-level **A**ttention-guided **I**n-context **L**earning. TAIL scores each candidate sample by comparing the target model's teacher-forced log-likelihood of a query response with and without the candidate as a demonstration. This forward-only comparison utilizes in-context learning as a probe to provide a lightweight token-level utility signal. Since response tokens differ in their dependence on the candidate demonstration and informativeness, TAIL further aggregates token-level utilities with attention-guided weights, emphasizing response tokens that attend more strongly to the candidate demonstration. Extensive experiments across various settings show that TAIL improves or matches downstream performance compared with state-of-the-art baselines. TAIL also substantially improves selection efficiency, achieving a 7.16$\\times$ speedup in data selection and reducing peak GPU memory usage by 51.45\\% in a representative setting.",
   "url": "https://arxiv.org/abs/2612.11042",
   "pdf_url": "https://arxiv.org/pdf/2612.11042",
-  "published": "2026-12-08",
+  "published": "2026-12-07",
   "updated": "2026-12-08",
   "authors": [
     "Kaiyuan Tian",
@@ -17,13 +17,13 @@
   "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
-    "cs.CL",
-    "cs.AI"
+    "cs.AI",
+    "cs.CL"
   ],
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "Accepted by AAAI 2027",
   "code_url": "",
   "primary_category": {
     "domain_id": "efficient-inference",
@@ -60,9 +60,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-09T04:41:02+00:00",
-  "last_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.11042v1",
+      "url": "http://arxiv.org/abs/2612.11042v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.11042",

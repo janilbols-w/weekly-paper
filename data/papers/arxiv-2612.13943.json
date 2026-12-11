@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2612.13943",
+  "title": "Understanding the Effectiveness and Limitations of Resource-Aware Routing in LLM Serving",
+  "abstract": "The effectiveness of a routing decision in distributed LLM serving depends on the availability of cached context and the inference load at each serving instance. However, external resource pressure can affect inference performance independently of these routing metrics. We develop PressureCache, an experimental framework that integrates external resource pressure with KV-cache locality and inference load. Through four controlled studies comprising 320 runs and 169,908 requests, we characterize routing effectiveness across contention detection, routing response, and latency improvement. We examine these dimensions alongside execution variability using policy-equivalent configurations under homogeneous resource conditions. External CPU pressure changes between 16.7% and 30.0% of routing decisions during contention, but only one of the four primary comparisons satisfies the predefined latency improvement criteria. Independent executions of equivalent routing policies exhibit relative within-seed P95 latency standard deviations of 3.6% for Qwen2.5-7B and 12.5% for Mistral-7B. Our analysis characterizes the relationship between resource measurements, routing behavior, and serving performance, and examines the statistical resolution required to establish dependable latency improvements. These results indicate that evaluating resource-aware routing requires accounting for execution variability in addition to measuring contention, routing response, and latency differences.",
+  "url": "https://arxiv.org/abs/2612.13943",
+  "pdf_url": "https://arxiv.org/pdf/2612.13943",
+  "published": "2026-12-08",
+  "updated": "2026-12-10",
+  "authors": [
+    "Srinivasan Subramanian"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.OS",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "15 pages, 4 figures",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "The effectiveness of a routing decision in distributed LLM serving depends on the availability of cached context and the inference load at each serving instance.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.13943v1",
+      "url": "http://arxiv.org/abs/2612.13943v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.13943",
+      "url": "https://arxiv.org/abs/2612.13943"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "arxiv:2612.14823",
+  "title": "Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics",
+  "abstract": "Agentic video analytics systems answer queries over long videos via iterative evidence retrieval and vision-language model (VLM) inference. Serving concurrent queries over shared video corpora incurs substantial compute and GPU memory costs for visual encoding and LLM prefilling. Yet our characterization reveals that much of this work is redundant: even distinct queries frequently converge on overlapping video intervals across timescales from seconds to minutes. However, existing evidence organization can yield different visual inputs even for overlapping events, limiting computation sharing, while caching intermediate states competes with active queries for GPU memory. Our key insight is that video codecs already expose frame organization and prediction dependencies to guide execution: keyframes (anchors) delimit query-independent frame ranges, while motion vectors and residuals (deltas) encode how dependent frames derive from their references. We present Pylon, an agentic video analytics system that extends the codec anchor-delta abstraction for visual computation sharing and on-demand state recovery. Pylon builds semantic events over keyframe-aligned execution units, preserving activity-level context while aligning semantic retrieval with physical execution. Through this mapping, Pylon identifies shared units across concurrent queries and encodes them once while keeping independent LLM contexts. Under limited GPU memory, Pylon retains keyframe states as reusable anchors and uses codec deltas to recover dependent-frame visual and key-value states on demand via motion transport and learned correction. Across two VLM families and three long-video benchmarks, Pylon achieves 29% higher goodput, a 1.9x end-to-end query speedup, and a 1-percentage-point accuracy gain on average over the best baseline for each metric.",
+  "url": "https://arxiv.org/abs/2612.14823",
+  "pdf_url": "https://arxiv.org/pdf/2612.14823",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Wenyan Chen",
+    "Yulin Zou",
+    "Francisco Romero",
+    "Dmitrii Ustiugov"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CV",
+    "cs.DC",
+    "cs.MM",
+    "eess.IV"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "17 pages, 20 figures, 2 tables",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Agentic video analytics systems answer queries over long videos via iterative evidence retrieval and vision-language model (VLM) inference.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.14823v1",
+      "url": "http://arxiv.org/abs/2612.14823v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.14823",
+      "url": "https://arxiv.org/abs/2612.14823"
+    }
+  ]
+}

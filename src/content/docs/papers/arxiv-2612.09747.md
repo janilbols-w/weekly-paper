@@ -39,7 +39,7 @@ Recent advances in omni-modal large language models (Omni LLMs) offer unpreceden
 ## 元数据
 
 - 作者：Xuan Lu, Haohang Huang, Qiang Li, Weixiong Lin, Anhao Zhao, Junlong Tong, Yuxuan Zhang, Rui Meng, Xiaoyu Shen
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-06；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/EIT-NLP/Omni2Vec](https://github.com/EIT-NLP/Omni2Vec)
 - 阅读深度：metadata

@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2607.00760",
+  "title": "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Compression",
+  "abstract": "Long-context inference with large language models (LLMs) maintains a growing key-value (KV) cache that limits request concurrency, GPU-resident context length, and decode performance. Existing works introduce KV cache sparsity to select important elements for attention computation along either the sequence or channel dimension. Operating along a single dimension limits achievable memory savings as context windows continue to scale. Na\\\"ively combining both dimensions, however, causes significant accuracy loss. This paper introduces MosaicKV, a system that accelerates extremely long-context serving with dynamic two-D (dimensional) KV cache sparsity. It combines per-vector channel selection with query-dependent token selection to exploit sparsity along both dimensions, while adapting sparsity strategies to individual KV cache segments to preserve accuracy at high sparsity levels. Packed sparse attention computes directly on the sparse KV cache, while heterogeneous double compression buffering offloads incremental strategy generation and asynchronous KV recompression to the CPU. Across multiple LLMs and deployment settings, MosaicKV incurs only 2.3% average accuracy loss. Forcloud-side serving, MosaicKV achieves up to 7.8x higher throughput than vLLM; for device-side serving, it supports 3x longer contexts than Quest.",
+  "url": "https://arxiv.org/abs/2607.00760",
+  "pdf_url": "https://arxiv.org/pdf/2607.00760",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "authors": [
+    "Sheng Qiang",
+    "Ruiwei Chen",
+    "Yinpeng Wu",
+    "Jinyu Gu",
+    "Zhichao Hua",
+    "Yubin Xia",
+    "Binyu Zang",
+    "Haibo Chen"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Long-context inference with large language models (LLMs) maintains a growing key-value (KV) cache that limits request concurrency, GPU-resident context length, and decode performance.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2607.00760",
+      "url": "https://arxiv.org/abs/2607.00760"
+    }
+  ]
+}

@@ -39,7 +39,7 @@ LLM inference is deterministic when the same model checkpoint, prompt, and seed 
 ## 元数据
 
 - 作者：Yifei Wang, Jianxing Qin, Hancheng Ye, Qinsi Wang, Tingjun Chen, Hai "Helen" Li, Danyang Zhuo, Yiran Chen
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-07；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Afterglow231/SamePath](https://github.com/Afterglow231/SamePath)
 - 阅读深度：metadata

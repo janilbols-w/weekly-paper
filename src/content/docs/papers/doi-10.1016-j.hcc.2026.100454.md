@@ -39,7 +39,7 @@ Early identification of students at risk is an important yet inherently uncertai
 ## 元数据
 
 - 作者：Anca Muresan, Mihaela Cardei, Ionut Cardei
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-05；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -39,7 +39,7 @@ Large language models are often bottlenecked by memory bandwidth and storage, mo
 ## 元数据
 
 - 作者：Marina Neseem, Ganesh Ajjanagadde, Sweta Priyadarshi, Vikram Suresh, Rangharajan Venkatesan, Ben Keller, Aniket Shivam, Pradeep Ramani, Andrii Skliar, Luke Alonso, Tijmen Blankevoort, Brucek Khailany
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-07；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

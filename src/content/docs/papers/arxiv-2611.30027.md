@@ -1,15 +1,15 @@
 ---
-title: "Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware"
-description: "On Hopper GPUs, which have no FP4 hardware, a 4-bit KV cache is slower than FP8 in today's serving stacks: on H200 the FlashInfer kernel behind vLLM's NVFP4 KV cache reaches only 10-19% of memory bandwidth."
+title: "Faster than FP8 Without FP4 Hardware: 4-bit KV-Cache Decoding on Hopper GPUs"
+description: "Hopper GPUs (H100, H200, H20) are widely deployed for LLM inference but have no FP4 hardware, and on them the 4-bit KV caches that vLLM ships decode more slowly than FP8."
 ---
 
-**评分：43/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
+**评分：44/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
 
 [论文原文](https://arxiv.org/abs/2611.30027) · [PDF](https://arxiv.org/pdf/2611.30027)
 
 ## 一句话摘要
 
-On Hopper GPUs, which have no FP4 hardware, a 4-bit KV cache is slower than FP8 in today's serving stacks: on H200 the FlashInfer kernel behind vLLM's NVFP4 KV cache reaches only 10-19% of memory bandwidth.
+Hopper GPUs (H100, H200, H20) are widely deployed for LLM inference but have no FP4 hardware, and on them the 4-bit KV caches that vLLM ships decode more slowly than FP8.
 
 ## 为什么值得关注
 
@@ -17,29 +17,29 @@ On Hopper GPUs, which have no FP4 hardware, a 4-bit KV cache is slower than FP8 
 
 ## 摘要原文
 
-On Hopper GPUs, which have no FP4 hardware, a 4-bit KV cache is slower than FP8 in today's serving stacks: on H200 the FlashInfer kernel behind vLLM's NVFP4 KV cache reaches only 10-19% of memory bandwidth. We show that this is a property of current implementations, not of the format. NVBit instruction counts against Hopper's issue budget, about 7 thread instructions per byte on H200, give two causes: the kernels behind vLLM's 4-bit paths execute 2-6x that budget, and the kernels we counted serialize loading, decoding and matrix multiplies. A decode kernel that stays within the budget and overlaps decoding with loading (a TMA producer warp, a cache layout that feeds decoded values to the tensor cores from registers, swapped operands for small query groups) is, as a bare kernel, 1.10-1.48x faster than the faster of TensorRT-LLM's XQA and FlashAttention-4's native FP8 kernels at all 11 shapes we measured, and 1.22-1.76x when the 4-bit K and V run on FP8 tensor cores. In vLLM, with K mean removal, K rotation, four BF16 sinks and layer 0 in BF16, a decode step on Llama-3.1-8B is 1.12-1.64x faster than with FlashInfer FP8 at batch 8 and above (on par at batch 1; 1.04-1.18x on 32B and 72B models), the cache holds 1.63x as many tokens, and on five models the 95% intervals exclude accuracy losses larger than about 3.5 points against BF16 KV. At 120K tokens on Llama-3.1-8B our cache loses 15 points against BF16 KV, about as much as vLLM's default FP8 path, while offline FP8 storage alone loses 3 and our cache 10. One H200 absorbed 1.23-2.20x FP8's request rate in 600-s bursts from an empty cache (mostly one seed); a higher sustained rate we examined but did not establish. In Qwen2-family models that collapse under FP8 KV, keeping layer 0 (whose key mean comes from the key-projection bias) in BF16 restores them, one only partly.
+Hopper GPUs (H100, H200, H20) are widely deployed for LLM inference but have no FP4 hardware, and on them the 4-bit KV caches that vLLM ships decode more slowly than FP8. We show that this is a property of current kernels, not of the formats. At full memory bandwidth an H200 can issue only about 7 thread instructions per byte, and NVBit counts show that vLLM's 4-bit kernels execute 2--6$\times$ that. Before the runs, this budget predicted that FlashInfer's NVFP4 kernel would keep its H200 time on an H100 (same issue rate, 30\% less bandwidth) while FP8 slows down; both held. A kernel that cuts the instruction count to about the budget and overlaps loading with decoding is 1.10--1.48$\times$ faster than the fastest FP8 kernels we found (TensorRT-LLM's XQA and FlashAttention-4's native FP8) at 11 shapes with the best split count per shape (1.00--1.47$\times$ with the fixed split rule of our vLLM plugin). Because every E2M1 value is exactly an E4M3 value, K and V can also run on FP8 tensor cores; regrouping NVFP4's non-power-of-two block scale to one scale per 32-dimension step raises the margin to 1.22--1.76$\times$. In vLLM on Llama-3.1-8B, decode steps are 1.12--1.64$\times$ faster than FlashInfer FP8 at batch 8 and above and the cache holds 1.63$\times$ the tokens; on Qwen3-32B one H200 sustains at least 1.20$\times$ FP8's request rate in a test fixed in advance. Accuracy losses against BF16 KV above about 3.5 points are excluded on five models. The speed gains are for decode-dominated serving. At 120K tokens our 4-bit cache loses 15 points against BF16 KV, about as much as vLLM's default FP8 path.
 
 ## 质量评分
 
 | 维度 | 得分 |
 |---|---:|
-| relevance | 18 |
+| relevance | 22 |
 | novelty | 5 |
 | rigor | 5 |
-| practical impact | 10 |
+| practical impact | 7 |
 | reproducibility | 2 |
 | credibility | 3 |
 
 ## 证据与限制
 
-- taxonomy keywords: kv cache, kv-cache
-- quantitative claim detected
+- taxonomy keywords: fp4, fp8
+- no quantitative claim in metadata
 - no code link detected in metadata
 
 ## 元数据
 
 - 作者：Jian Zhang
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-12-01；更新：2026-12-10
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

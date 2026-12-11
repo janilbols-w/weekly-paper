@@ -1,0 +1,77 @@
+{
+  "id": "arxiv:2612.14413",
+  "title": "TimelyRT: Compiling LLM Serving Engines with Explicit Time",
+  "abstract": "Large language model (LLM) serving performance depends jointly on model architecture, inference method, and hardware. General-purpose frameworks split a host scheduler from a model runner behind a fixed boundary, adding cross-layer porting effort, hybrid-state waste, and GPU resource conflicts. Stateless graph compilers and kernel languages optimize only within single steps or individual kernels, leaving state lifecycles and cross-stream timing in handwritten host code. We present TimelyRT, a compiler for programming bespoke LLM serving engines from modular model, method, and hardware specifications. Above individual operators, the Timely language pairs single-request math and per-axis state formats with explicit logical time ($t$), checked statically for well-formedness across readiness, slice safety, and deadlock freedom. Over a unified intermediate representation (TimelyRT IR), TimelyRT removes the scheduler-runner split by co-generating a single-table host runtime and fused kernels. From $t$ and hardware rules, the compiler derives buffer lifetimes and stream events while co-optimizing memory, compute partitions, and batch schedules. Across dense, mixture-of-experts (MoE), and hybrid models, TimelyRT compiles engines from 113-150 lines of Timely in 13-23 s (23-55x less porting code), achieving up to 1.85x higher throughput and 7.6x lower p95 latency than vLLM and SGLang.",
+  "url": "https://arxiv.org/abs/2612.14413",
+  "pdf_url": "https://arxiv.org/pdf/2612.14413",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Zhuohang Bian",
+    "Xuxiao Yang",
+    "Zhuoran Li",
+    "Ruiyang Ma",
+    "Teng Ma",
+    "Zhe Zhou",
+    "Youwei Zhuo"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "15 pages, 14 figures, 4 tables",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large language model (LLM) serving performance depends jointly on model architecture, inference method, and hardware.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.14413v1",
+      "url": "http://arxiv.org/abs/2612.14413v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.14413",
+      "url": "https://arxiv.org/abs/2612.14413"
+    }
+  ]
+}

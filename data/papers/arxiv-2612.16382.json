@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2612.16382",
+  "title": "RFold: Flexible ML Job placement by Co-adapting Job Shape and Cluster Topology",
+  "abstract": "Allocating resources to distributed machine learning jobs in multi-tenant torus clusters must meet each job's placement and communication requirements, which are typically described using shapes. There is an inherent tension between minimizing network contention and maximizing cluster utilization: honoring a job's shape leaves accelerators (XPUs) stranded, while scattering the job slows its collective communication. We show that it is possible to achieve both goals simultaneously. Our proposed approach, RFold, adapts both job shapes and the cluster topology at runtime by combining two techniques: (1) folding a job into homomorphic shapes that preserve its communication pattern, and (2) reconfiguring optical circuit switches at a finer granularity than production systems exercise today to support more diverse shapes. A ranking function then selects the placement that needs the least reconfiguration and leaves the least fragmentation for future jobs. On a hardware testbed, folding keeps training iteration time within 3.5% of that under the ideal placement. On a simulated reconfigurable 3D torus of 4096 XPUs, RFold sustains an offered load 2.2- 3.3x higher than that of the baselines under first-in-first-out admission and improves effective utilization by 2-3x over the baselines, even under severe failures.",
+  "url": "http://arxiv.org/abs/2612.16382v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.16382v1",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "authors": [
+    "Shawn Shuoshuo Chen",
+    "Eric Ding",
+    "Ziyue Qiu",
+    "Barry Lyu",
+    "Rachee Singh",
+    "Minlan Yu",
+    "Peter Steenkiste",
+    "Srinivasan Seshan"
+  ],
+  "source": "arXiv",
+  "source_type": "preprint",
+  "categories": [
+    "cs.NI",
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "multitenancy-slo-reliability",
+    "leaf": "Multi-tenancy, SLO & Reliability",
+    "leaf_zh": "多租户、SLO 与可靠性"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "multi-tenant"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: multi-tenant",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Allocating resources to distributed machine learning jobs in multi-tenant torus clusters must meet each job's placement and communication requirements, which are typically described using shapes.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.16382v1",
+      "url": "http://arxiv.org/abs/2612.16382v1"
+    }
+  ]
+}

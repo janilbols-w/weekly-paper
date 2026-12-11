@@ -39,7 +39,7 @@ LLM agents increasingly face long-horizon tasks requiring sustained reasoning ov
 ## 元数据
 
 - 作者：Huanming Shen, Mengyao Xu, Jiahao Wang, Yifan Zhang, Hongtao Chen, Chen Lin, Peilin LI, Ziwei Yuan, Yongwei Wu, Mingxing Zhang
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-07；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/kvcache-ai/FlashMEM](https://github.com/kvcache-ai/FlashMEM)
 - 阅读深度：metadata

@@ -39,7 +39,7 @@ Linear layers account for much of the parameter count and memory traffic in larg
 ## 元数据
 
 - 作者：Jonathan Pilault, Atah Nuh Mih, Filip Grigorov, Zhan Su
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/PrizmalAi/RASP](https://github.com/PrizmalAi/RASP)
 - 阅读深度：metadata

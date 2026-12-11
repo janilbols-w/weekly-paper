@@ -4,7 +4,7 @@
   "abstract": "Efficient large language model (LLM) inference is crucial to meeting the growing demand for generative AI applications. LLM inference typically consists of two types of computations: prefill, which is compute-intensive, and decode, which is memory-intensive. The schedulers typically batch decodes from several prompts to improve GPU utilization. Earlier, they interleaved prefill and decode phases, which introduced decode stalls and switching-delay overheads. Recent works have proposed simultaneous prefill and decode, which eliminate decode stalls and switching overheads, thereby improving system throughput. However, determining the appropriate batch composition remains challenging since a GPU batch's execution time depends on the prefill-decode split. Existing LLM inference engines heuristically compute the prefill-decode split subject to resource constraints. In this article, we propose a measurement-driven analytical framework that predicts the optimal prefill-decode split, thereby maximizing system throughput while minimizing resource waste. We formulate a linear program whose solution guides the construction of our batch-composition-aware scheduling policy. In experiments, we observe up to a 50% gain in throughput over the baseline scheduling policy.",
   "url": "https://arxiv.org/abs/2612.08824",
   "pdf_url": "https://arxiv.org/pdf/2612.08824",
-  "published": "2026-12-08",
+  "published": "2026-12-05",
   "updated": "2026-12-08",
   "authors": [
     "Moonmoon Mohanty",
@@ -59,9 +59,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-09T04:41:02+00:00",
-  "last_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.08824v1",
+      "url": "http://arxiv.org/abs/2612.08824v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.08824",

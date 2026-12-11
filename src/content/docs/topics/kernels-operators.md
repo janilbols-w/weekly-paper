@@ -5,11 +5,13 @@ description: "Kernels & Operator Fusion"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合**
 
-累计收录 **53** 篇。
+累计收录 **55** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Architecture-aware Kimi Delta Attention Inference on AMX CPUs](../../papers/arxiv-2612.12960/) | 2026-12-09 | 40 |
+| [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](../../papers/arxiv-2612.16993/) | 2026-12-10 | 43 |
+| [Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation](../../papers/arxiv-2612.15895/) | 2026-12-09 | 43 |
+| [Architecture-aware Kimi Delta Attention Inference on AMX CPUs](../../papers/arxiv-2612.12960/) | 2026-12-08 | 40 |
 | [SKS: Speculative Kernel Search with Budget-Aware Backup Valuation](../../papers/arxiv-2612.07459/) | 2026-12-07 | 40 |
 | [KernelShift: Benchmarking Kernel Optimization Across Evolving Hardware](../../papers/arxiv-2611.29590/) | 2026-11-22 | 48 |
 | [Polymorph: Operating System Kernel Optimization Through Artificial Intelligence](../../papers/arxiv-2611.23644/) | 2026-11-18 | 46 |

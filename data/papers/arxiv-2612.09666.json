@@ -4,7 +4,7 @@
   "abstract": "Outcome-based reinforcement learning with group-relative advantages is a common approach to improving reasoning in vision-language models. In GRPO with binary correctness rewards, only mixed groups containing both correct and incorrect responses provide a relative correctness signal. Dynamic sampling keeps these groups and generates more to fill each training batch. We formalize how queries that keep producing mixed groups accumulate more updates, creating a hidden curriculum that can shift the task mixture used for updates even when the nominal data mixture stays fixed. To predict this persistence before RL, we propose response demand: the median thinking-token length from a fixed probe VLM. Demand predicts persistence beyond the target model's initial success rate. Greater persistence, however, does not guarantee greater learning gains. In matched three-seed interventions on Qwen3-VL-2B-Thinking, high-demand pools pass the filter more often and consume 1.68-2.12 times as many generated tokens as low-demand pools at the same update budget. Starting from the base checkpoint, low-demand training yields 2.17 percentage points greater held-out pass@1 gains. To make allocation an explicit choice, we propose a lightweight inverse-acceptance controller that adjusts sampling using past acceptance rates, without changing the filter. It reduces deviation from a chosen target allocation by 55-62% across three seeds at comparable generation cost. Experiments spanning Qwen and MiMo-VL families and 2B-7B targets reproduce the demand-persistence pattern. Response demand helps anticipate persistence and generation cost, while measured learning gains are needed to assess the value of any allocation.",
   "url": "https://arxiv.org/abs/2612.09666",
   "pdf_url": "https://arxiv.org/pdf/2612.09666",
-  "published": "2026-12-08",
+  "published": "2026-12-06",
   "updated": "2026-12-08",
   "authors": [
     "Yujin Jo",
@@ -16,13 +16,13 @@
   "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
-    "cs.LG",
-    "cs.AI"
+    "cs.AI",
+    "cs.LG"
   ],
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
+  "comment": "Extended version of our paper accepted to the VLM4RWD and Pre to Post workshops at NeurIPS 2026",
   "code_url": "",
   "primary_category": {
     "domain_id": "ai-infrastructure",
@@ -59,9 +59,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-09T04:41:02+00:00",
-  "last_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.09666v1",
+      "url": "http://arxiv.org/abs/2612.09666v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.09666",

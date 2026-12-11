@@ -5,18 +5,33 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **190** 篇。
+累计收录 **205** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Octopus: Unlocking SSD Parallelism for Sparse KVCache Retrieval](../../papers/arxiv-2603.17803/) | 2026-12-10 | 52 |
+| [SPES: Memory-Efficient Decentralized Pretraining of Mixture-of-Experts Language Models](../../papers/arxiv-2602.11543/) | 2026-12-10 | 42 |
+| [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](../../papers/arxiv-2612.17137/) | 2026-12-10 | 42 |
+| [Acceptance Rules in Local-First Prompt-Evolution Loops: Permutation Floors, Record Anchors, and Noise Margins](../../papers/arxiv-2611.40944/) | 2026-12-10 | 42 |
+| [Decomposition-Adaptive 2-FWL: Efficient Graph Representation Learning via Cut Vertices and Separation Pairs](../../papers/arxiv-2612.15180/) | 2026-12-10 | 41 |
+| [Deadline-Aware LLM-Assisted Task Offloading for Multi-access Edge Computing](../../papers/arxiv-2612.17007/) | 2026-12-10 | 39 |
+| [DAM: Accelerating Out-of-Core GNN Training by Co-Optimizing Feature Access Shaping and NVMe Command Formation](../../papers/arxiv-2612.16987/) | 2026-12-10 | 39 |
+| [TESS: Template-Enhanced Speculative Sampling for High-Performance LLM Inference](../../papers/arxiv-2612.14213/) | 2026-12-09 | 46 |
+| [Ferry: Coordinated Expert Movement in Lossless Batched MoE Offloading](../../papers/arxiv-2612.14885/) | 2026-12-09 | 46 |
+| [Pylon: Exploiting Video Codec Structure for Efficient Agentic Video Analytics](../../papers/arxiv-2612.14823/) | 2026-12-09 | 45 |
+| [DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training](../../papers/arxiv-2612.15224/) | 2026-12-09 | 45 |
 | [IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents](../../papers/arxiv-2612.11747/) | 2026-12-09 | 43 |
-| [Repurposing Microcontroller Graphics Engines for Deep Learning Inference](../../papers/arxiv-2612.10988/) | 2026-12-08 | 48 |
-| [Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division](../../papers/arxiv-2612.11315/) | 2026-12-08 | 46 |
-| [TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning](../../papers/arxiv-2612.11042/) | 2026-12-08 | 45 |
-| [StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits](../../papers/arxiv-2612.11707/) | 2026-12-08 | 42 |
+| [Authorizing Agent Tool Calls on Clean Model State](../../papers/arxiv-2612.15274/) | 2026-12-09 | 41 |
+| [Clasp: Communication-Layer Address-Stable Pooling for Colocated RL Post-Training](../../papers/arxiv-2612.14743/) | 2026-12-09 | 40 |
+| [CARTA: Coordinating Session Admission, Context Compaction, and Cache Eviction for Memory-Constrained LLM Agent Serving](../../papers/arxiv-2612.14381/) | 2026-12-09 | 40 |
+| [Tandem: Keeping Every Agent Program Fast with Program-Aware KV Reuse](../../papers/arxiv-2612.14344/) | 2026-12-09 | 38 |
 | [DOGMA: Weaving Structural Information into Data-centric Single-cell Transcriptomics Analysis](../../papers/arxiv-2602.01839/) | 2026-12-08 | 39 |
-| [MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](../../papers/arxiv-2612.09588/) | 2026-12-08 | 38 |
+| [Repurposing Microcontroller Graphics Engines for Deep Learning Inference](../../papers/arxiv-2612.10988/) | 2026-12-07 | 48 |
+| [Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division](../../papers/arxiv-2612.11315/) | 2026-12-07 | 46 |
+| [TAIL: Efficient Task-Specific Fine-Tuning Data Selection via Token-Level Attention-Guided In-Context Learning](../../papers/arxiv-2612.11042/) | 2026-12-07 | 45 |
+| [StayPut: Activation Offloading on CPU--GPU Superchips Under Write-Out, CPU and Read-Back Limits](../../papers/arxiv-2612.11707/) | 2026-12-07 | 42 |
 | [Loop2Vec: Depth-Recurrent LLMs as Reasoning Retrievers](../../papers/arxiv-2612.07682/) | 2026-12-07 | 40 |
+| [MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving](../../papers/arxiv-2612.09588/) | 2026-12-06 | 38 |
 | [Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?](../../papers/arxiv-2612.03585/) | 2026-12-02 | 40 |
 | [Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning](../../papers/arxiv-2507.03305/) | 2026-12-01 | 50 |
 | [Emotion-Disentangled Memory Management Framework for LLM Agents](../../papers/arxiv-2612.01725/) | 2026-12-01 | 49 |

@@ -1,0 +1,86 @@
+{
+  "id": "arxiv:2612.15224",
+  "title": "DModel: Scheduling Communication-Computation Overlap for Hybrid-Parallel Foundation Model Training",
+  "abstract": "Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token contexts. Training them requires fast architectural iteration and high cluster throughput. Exposed communication stalls computation, while overlapped collectives can contend with computation for streaming multiprocessors (SMs). We present DModel, a distributed training framework that jointly schedules communication and memory transfers across data, expert, and context parallelism. It combines FSDP2 with prefetched SM-free all-gather and low-SM multi-buffered reduce-scatter over a unified memory pool, pipelined and megakernel expert parallelism, dependency-aware asynchronous context parallelism, and contention-aware offloading with selective activation checkpointing. DModel configures parallelism layouts externally and routes custom kernels through a configurable dispatcher, keeping model definitions independent of backend optimizations. On Nex N3-266B, DModel achieves 97.7% weak scaling efficiency and 94.8% strong scaling efficiency from 256 to 1,024 GPUs. It scales models up to 744B parameters to 1M-token sequences on 256 GPUs while retaining 74.9% to 85.6% of their 8K throughput. On 256 to 1,024 GPUs, DModel delivers 2.13 to 2.14 times the throughput of TorchTitan and 2.58 to 2.64 times that of Megatron-LM on Nex N3-266B. In steady-state traces, it sustains 94.2% compute-stream utilization with only 0.79% exposed communication. DModel has powered the pretraining of Nex N3-30B and Nex N3-266B and the post-training of Nex N2.6.",
+  "url": "https://arxiv.org/abs/2612.15224",
+  "pdf_url": "https://arxiv.org/pdf/2612.15224",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Zhixin Wang",
+    "Junwei Chen",
+    "Lantian Zhang",
+    "Hanning Wang",
+    "Zhaocheng Li",
+    "Yaling Liang",
+    "Shun Ye",
+    "Ruihang Zhang",
+    "Tianyi Zhou",
+    "Kang Yu",
+    "Xiaohe Hu",
+    "Siyuan Feng"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [
+    "distributed-training-checkpoint"
+  ],
+  "keyword_evidence": [
+    "memory pool",
+    "offloading",
+    "unified memory"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: memory pool, offloading, unified memory",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Modern foundation models combine mixture-of-experts (MoE) layers, diverse attention mechanisms, multimodal encoders, and million-token contexts.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.15224v1",
+      "url": "http://arxiv.org/abs/2612.15224v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.15224",
+      "url": "https://arxiv.org/abs/2612.15224"
+    }
+  ]
+}

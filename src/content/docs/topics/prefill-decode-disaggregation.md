@@ -5,13 +5,14 @@ description: "Prefill-Decode Disaggregation"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > Prefill-Decode 解耦**
 
-累计收录 **14** 篇。
+累计收录 **15** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Throughput optimal batching of tokens for LLM Inference](../../papers/arxiv-2612.08824/) | 2026-12-08 | 43 |
+| [HeteroLLM: Efficient Deployment Framework for Fine-grained Disaggregated LLM Inference](../../papers/arxiv-2612.15731/) | 2026-12-09 | 44 |
 | [DepthPivot: Moving the Prefill-Decode Boundary in LLM Serving](../../papers/arxiv-2612.07221/) | 2026-12-07 | 42 |
 | [Sangam: Efficiently Serving Diffusion LLMs with the AR Stack](../../papers/arxiv-2607.04206/) | 2026-12-07 | 41 |
+| [Throughput optimal batching of tokens for LLM Inference](../../papers/arxiv-2612.08824/) | 2026-12-05 | 43 |
 | [SiblingAttention: Efficient Prefill-Decode Attention Parallelism via Tensor-Vector Specialization](../../papers/arxiv-2612.05716/) | 2026-12-03 | 53 |
 | [What Sets the Serving Speed of Looped Language Models? Measurements and Optimizations Graded by Exactness](../../papers/arxiv-2611.05150/) | 2026-11-04 | 39 |
 | [A Hybrid GPU and Processing-Near-Memory Architecture with Shared DRAM for Efficient Prefill-Decode Disaggregation](../../papers/arxiv-2610.26131/) | 2026-10-20 | 50 |

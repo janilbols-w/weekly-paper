@@ -39,7 +39,7 @@ Conversational stance detection (CSD) remains challenging as targets are often r
 ## 元数据
 
 - 作者：Kunjie Qian, Hui Ma, Xiaodong Zhang, Jinpeng Hu, Zenglin Shi
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/HFUT-ACCLab/RADI-CSD](https://github.com/HFUT-ACCLab/RADI-CSD)
 - 阅读深度：metadata

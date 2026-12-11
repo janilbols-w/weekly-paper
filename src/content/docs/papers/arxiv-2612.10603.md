@@ -39,7 +39,7 @@ Post-Training Quantization (PTQ) is widely used to reduce the memory and latency
 ## 元数据
 
 - 作者：Emre Bilgili, Arda Yurdakul
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-07；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

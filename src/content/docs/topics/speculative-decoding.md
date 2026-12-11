@@ -5,17 +5,18 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **185** 篇。
+累计收录 **186** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs](../../papers/arxiv-2612.08874/) | 2026-12-08 | 49 |
-| [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](../../papers/arxiv-2612.10513/) | 2026-12-08 | 47 |
+| [ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum](../../papers/arxiv-2612.13901/) | 2026-12-08 | 50 |
 | [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](../../papers/arxiv-2612.11346/) | 2026-12-08 | 45 |
 | [Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models](../../papers/arxiv-2612.08309/) | 2026-12-08 | 43 |
 | [SPIRIT: Speed-Driven Online Adaptation for Self-Speculative Decoding](../../papers/arxiv-2612.08211/) | 2026-12-08 | 43 |
 | [CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding](../../papers/arxiv-2612.06332/) | 2026-12-07 | 52 |
+| [LoopSeer: Budgeted Forest Verification for Looped Mixture-of-Experts Language Models](../../papers/arxiv-2612.10513/) | 2026-12-07 | 47 |
 | [Coordination or Conditioning? What Parallel Decoding Loses in Diffusion Language Models](../../papers/arxiv-2612.06600/) | 2026-12-07 | 40 |
+| [LoopTransX: Lossless Acceleration of Looped Transformer Decoding on Mobile NPUs](../../papers/arxiv-2612.08874/) | 2026-12-05 | 49 |
 | [LOON: Efficient Self-Speculative Decoding for Looped Language Models on Mobile NPUs](../../papers/arxiv-2612.05572/) | 2026-12-03 | 52 |
 | [CurveK: Throughput-Curve Estimation for Batched Speculative Decoding](../../papers/arxiv-2612.05252/) | 2026-12-03 | 52 |
 | [Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets](../../papers/arxiv-2612.05672/) | 2026-12-03 | 49 |

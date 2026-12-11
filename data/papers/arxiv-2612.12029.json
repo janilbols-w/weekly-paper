@@ -4,7 +4,7 @@
   "abstract": "We present TileKV, a new KV cache for prefix caching in LLM serving on CPUs with matrix engines. Unlike existing KV caches for GPUs, TileKV targets the time of reading cached KV, not only its size, because CPUs read cached KV at a far lower rate than GPUs. On such CPUs, 1) a hit request is expensive because existing attention kernels read its cached prefix many times, and 2) a quantized KV format is not always faster because of type conversion at every read. Specifically, TileKV first ensures that the attention computations of a hit request share each read of its cached prefix, so that the request reads the prefix only a few times. Second, to reduce the number of bytes to read, TileKV stores cached KV as INT8, a type that the matrix engine can multiply directly without type conversion. Lastly, TileKV forms each step based on the predicted time of reading cached KV, to keep decode requests within their TPOT SLO. We implement TileKV in vLLM on CPUs with Intel AMX. Experiments show that TileKV improves goodput over vLLM by up to 48.3x.",
   "url": "https://arxiv.org/abs/2612.12029",
   "pdf_url": "https://arxiv.org/pdf/2612.12029",
-  "published": "2026-12-09",
+  "published": "2026-12-07",
   "updated": "2026-12-09",
   "authors": [
     "Gyuyeong Kim",
@@ -13,14 +13,14 @@
   "source": "arXiv RSS",
   "source_type": "preprint",
   "categories": [
-    "cs.OS",
-    "cs.AI"
+    "cs.AI",
+    "cs.OS"
   ],
   "doi": "",
   "venue": "",
   "journal_ref": "",
-  "comment": "",
-  "code_url": "",
+  "comment": "Code: https://github.com/GyuyeongKim/TileKV-public",
+  "code_url": "https://github.com/GyuyeongKim/TileKV-public",
   "primary_category": {
     "domain_id": "efficient-inference",
     "domain": "LLM Efficient Inference",
@@ -40,19 +40,19 @@
     "kv cache",
     "prefix caching"
   ],
-  "score": 44,
+  "score": 49,
   "score_components": {
     "relevance": 18,
     "novelty": 6,
     "rigor": 7,
     "practical_impact": 8,
-    "reproducibility": 2,
+    "reproducibility": 7,
     "credibility": 3
   },
   "score_evidence": [
     "taxonomy keywords: kv cache, prefix caching",
     "quantitative claim detected",
-    "no code link detected in metadata"
+    "code/artifact link detected"
   ],
   "summary_en": "We present TileKV, a new KV cache for prefix caching in LLM serving on CPUs with matrix engines.",
   "summary_zh": "",
@@ -60,9 +60,14 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-10T04:41:38+00:00",
-  "last_seen": "2026-12-10T04:41:38+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [],
   "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.12029v1",
+      "url": "http://arxiv.org/abs/2612.12029v1"
+    },
     {
       "source": "arXiv RSS",
       "id": "2612.12029",

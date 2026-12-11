@@ -3,7 +3,7 @@ title: "QUILL: Query-Induced Readout Leverage for Long-Context Cache Eviction"
 description: "Key--Value (KV) cache eviction is a powerful technique for long-context inference in large language models, bounding the memory and latency of decoding by keeping only a fixed budget of cached pairs."
 ---
 
-**评分：46/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
+**评分：51/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
 
 [论文原文](https://arxiv.org/abs/2612.08713) · [PDF](https://arxiv.org/pdf/2612.08713)
 
@@ -27,19 +27,19 @@ Key--Value (KV) cache eviction is a powerful technique for long-context inferenc
 | novelty | 5 |
 | rigor | 9 |
 | practical impact | 11 |
-| reproducibility | 2 |
+| reproducibility | 7 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: context cache
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：Bao Nguyen, Hieu Trung Nguyen, Dimitris Tsaras, Ruifeng She, Wenao Ma, Xiaojin Fu
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-05；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/nguyenngocbaocmt02/QUILL](https://github.com/nguyenngocbaocmt02/QUILL)
 - 阅读深度：metadata

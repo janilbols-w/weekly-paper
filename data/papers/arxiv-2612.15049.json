@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2612.15049",
+  "title": "KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs",
+  "abstract": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity. When both share the same flash banks, one KV write can stall an entire weight scan for milliseconds. The serving runtime knows which bank a write will lock, while only the kernel knows which tiles it still needs from that bank and which it can read earlier. Meanwhile, GPU compilers keep HBF reads in HBM-tuned pipelines, where deep prefetching exhausts GPU miss tracking and independent consumers re-fetch the same page. We present KFC, a compiler and scheduler that decouples an operator's logical I/O schedule from GPU buffers and flash bank placement. Operators declare tile transfers and their consumers once in a Python-embedded DSL. The compiler lowers this schedule to bounded rings in shared memory or HBM, filled by GPU SMs or base-die DMA, and retains each tile until its last consumer finishes. At launch, the scheduler uses the runtime's page-to-bank map to interleave commutative reads across banks and releases each write once the last tile needed from its target banks reaches staging, so writes overlap the rest of the scan without extra base-die SRAM or FTL changes. Using physical A100 measurements with calibrated HBF and serving simulation, KFC retains 98.3% of write-free read throughput under erases, and in six-stack H100 serving of the 229 GB MiniMax-M2.5 it cuts p99 TPOT by up to $2.69\\times$ over sequential execution and p99 TTFT by up to $2.84\\times$ over SlipStream.",
+  "url": "https://arxiv.org/abs/2612.15049",
+  "pdf_url": "https://arxiv.org/pdf/2612.15049",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Zhuoran Li",
+    "Wei Kong",
+    "Xuxiao Yang",
+    "Zhuohang Bian",
+    "Yibo Zhao",
+    "Ling Liang",
+    "Guangyu Sun",
+    "Teng Ma",
+    "Youwei Zhuo"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.PL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "13 pages, 12 figures, 1 code listing",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving",
+    "serving runtime"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving, serving runtime",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "High Bandwidth Flash (HBF) adds terabyte-scale 3D NAND to the GPU package at HBM-class peak read bandwidth, letting LLM serving keep weights and spilled KV caches on package beyond HBM capacity.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.15049v1",
+      "url": "http://arxiv.org/abs/2612.15049v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.15049",
+      "url": "https://arxiv.org/abs/2612.15049"
+    }
+  ]
+}

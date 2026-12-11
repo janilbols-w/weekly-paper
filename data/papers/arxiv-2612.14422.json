@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2612.14422",
+  "title": "Rhapsody: Efficient LLM Decoding at Scale via GPU-CSD Orchestration",
+  "abstract": "LLM decoding at million-token scale faces complementary hardware limitations: GPUs provide sufficient compute but lack KV cache capacity, while computational storage devices (CSDs) can hold much larger KV caches but suffer from limited compute for attention. We observe that long-context LLMs often adopt sparse attention, whose two operators exhibit complementary resource demands: Lightning Indexer (IDX) is compute-intensive with a compact cache, and Sparse Flash Attention (SFA) is storage-intensive with bounded computation. This match between operator demands and device capabilities motivate us to propose Rhapsody, a GPU-CSD orchestration system that executes IDX on GPUs and SFA on CSDs for efficient LLM decoding at scale. Rhapsody further integrates KV caching, KV placement, and pipelining to improve throughput. At million-token context and near-trillion-parameter model scales, Rhapsody achieves 5.8$\\times$ and 23$\\times$ the decoding throughput of the GPU-only and CSD-only baselines, respectively.",
+  "url": "https://arxiv.org/abs/2612.14422",
+  "pdf_url": "https://arxiv.org/pdf/2612.14422",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Chenxuan Yao",
+    "Hua Cheng",
+    "Mingqi Li",
+    "Feifan Liu",
+    "Lin Wang",
+    "Yuchong Hu",
+    "Chuang Gan",
+    "Dan Feng",
+    "Shai Aviram Bergman",
+    "Ji Zhang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "flash attention",
+    "kv cache"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: flash attention, kv cache",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "LLM decoding at million-token scale faces complementary hardware limitations: GPUs provide sufficient compute but lack KV cache capacity, while computational storage devices (CSDs) can hold much larger KV caches but suffer from limited compute for attention.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.14422v1",
+      "url": "http://arxiv.org/abs/2612.14422v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.14422",
+      "url": "https://arxiv.org/abs/2612.14422"
+    }
+  ]
+}

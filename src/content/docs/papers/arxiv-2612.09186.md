@@ -39,7 +39,7 @@ While we have decades of experience with making conventional computing "fault-to
 ## 元数据
 
 - 作者：Reem Shehayib, Xianling Mu, Peter Kogge
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-05；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

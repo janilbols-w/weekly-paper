@@ -1,0 +1,80 @@
+{
+  "id": "arxiv:2612.14543",
+  "title": "Jumpin' Jack Flash: Enabling Long-context Decoding at Scale with ASU",
+  "abstract": "Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM. Sparse attention reduces decode-time KV-read bandwidth demand by accessing only a small subset of historical KV entries at each step, making SSD offloading feasible while storing the full attention KV cache. However, existing work falls short at datacenter scale because of insufficient SSD IOPS, high tail latency, and limited scale-out efficiency. In this paper, we present ASU (AI Storage Unit) and its companion runtime, co-designed for datacenter-scale sparse KV serving. On the hardware side, we build a storage unit that combines a high-throughput controller with a flash backend that uses intra-device replication and contention-aware routing to sustain multi-million-IOPS KV accesses while mitigating tail latency. On the software side, ASU Runtime includes a connector that directly submits batched KV requests to the device and a scheduler that uses dual micro-batch pipelining to overlap KV retrieval with decode-time computation. We build ASU as a custom storage device and integrate its runtime with vLLM. Microbenchmarks show that ASU sustains up to 8~MIOPS while keeping P99.99 read latency below 289~$\\mu$s. On end-to-end evaluation, ASU achieves up to $6.25\\times$ higher throughput than HBM-only serving under long-context workloads",
+  "url": "https://arxiv.org/abs/2612.14543",
+  "pdf_url": "https://arxiv.org/pdf/2612.14543",
+  "published": "2026-12-09",
+  "updated": "2026-12-10",
+  "authors": [
+    "Chenxuan Yao",
+    "Longfei Luo",
+    "Erci Xu",
+    "Yuchong Hu",
+    "Yixiao Gao",
+    "Jun Liu",
+    "Gong Zhang",
+    "Shai Aviram Bergman",
+    "Ji Zhang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv cache",
+    "kv-cache"
+  ],
+  "score": 44,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache, kv-cache",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Long-context LLM serving requires substantial KV-cache capacity, making SSDs an attractive storage tier beyond HBM and DRAM.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-11T04:41:14+00:00",
+  "last_seen": "2026-12-11T04:41:14+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv",
+      "id": "http://arxiv.org/abs/2612.14543v1",
+      "url": "http://arxiv.org/abs/2612.14543v1"
+    },
+    {
+      "source": "arXiv RSS",
+      "id": "2612.14543",
+      "url": "https://arxiv.org/abs/2612.14543"
+    }
+  ]
+}

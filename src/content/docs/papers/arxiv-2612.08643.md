@@ -39,7 +39,7 @@ Agentic AI workloads for coding, math, and science are increasingly hosted as lo
 ## 元数据
 
 - 作者：Jinghua Wang, Asser Tantawi, Vishakha Ramani, Srinivasan Parthasarathy, Alaa S. Youssef, Chen Wang, Yue Zhu, Fabio Oliveira, Tamar Eilam, Jiaxi Li, Klara Nahrstedt, Deming Chen
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-05；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

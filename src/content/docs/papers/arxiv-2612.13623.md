@@ -3,7 +3,7 @@ title: "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, 
 description: "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech."
 ---
 
-**评分：40/100** · AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint
+**评分：45/100** · AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint
 
 [论文原文](https://arxiv.org/abs/2612.13623) · [PDF](https://arxiv.org/pdf/2612.13623)
 
@@ -27,19 +27,19 @@ Researchers increasingly use automated toxicity scores from Perspective API, mod
 | novelty | 6 |
 | rigor | 11 |
 | practical impact | 5 |
-| reproducibility | 3 |
+| reproducibility | 8 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: checkpoint
 - no quantitative claim in metadata
-- no code link detected in metadata
+- code/artifact link detected
 
 ## 元数据
 
 - 作者：David Hartmann, Anna Ricarda Luther, LK Seiling, Dimitri Staufer, Manuel Tonneau, Jan Batzner
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
-- 代码：未发现
+- 代码：[https://github.com/dawiethart/mismeasure-of-toxicity](https://github.com/dawiethart/mismeasure-of-toxicity)
 - 阅读深度：metadata

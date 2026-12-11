@@ -39,7 +39,7 @@ We propose Column-wise Mixture of Experts (CMoE) to tackle the problem of reduci
 ## 元数据
 
 - 作者：Ga-Chun Lin, Toshiyuki Ichiba, Sameer Deshmukh, Takumi Honda, Takahide Yoshikawa, Tarek S. Abdelrahman
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-06；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

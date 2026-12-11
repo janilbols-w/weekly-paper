@@ -39,7 +39,7 @@ Domain-specific distillation often regenerates a teacher's answers with a strong
 ## 元数据
 
 - 作者：Jiawei Xin, Minjie Chen
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-08；更新：2026-12-10
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

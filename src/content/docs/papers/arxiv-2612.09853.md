@@ -39,7 +39,7 @@ Knowledge editing (KE) aims to update knowledge according to new facts in large 
 ## 元数据
 
 - 作者：Wei Wu, Yuwei Wu, Xiaomeng Fan, Mingyang Gao, Chunbai Wu, Zhi Gao, Che Sun
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-06；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/WeiWu2025/LinkEdit](https://github.com/WeiWu2025/LinkEdit)
 - 阅读深度：metadata

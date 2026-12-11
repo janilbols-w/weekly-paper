@@ -39,7 +39,7 @@ Memory capacity limits the size of language models that can be trained and serve
 ## 元数据
 
 - 作者：Zhongyi Kurt Gu, Vikram Iyer, Mark Oskin
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-07；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

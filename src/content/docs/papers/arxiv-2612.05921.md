@@ -5,7 +5,7 @@ description: "Native sparse attention reduces per-step computation and KV reads,
 
 **评分：43/100** · AI 基础设施 > 服务平台 > Serving Engine 与 Runtime
 
-[论文原文](http://arxiv.org/abs/2612.05921v1) · [PDF](https://arxiv.org/pdf/2612.05921v1)
+[论文原文](https://arxiv.org/abs/2612.05921) · [PDF](https://arxiv.org/pdf/2612.05921)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ Native sparse attention reduces per-step computation and KV reads, yet still ret
 ## 元数据
 
 - 作者：DongHua Jiang, YuQing Yang, YangJia Hu, Wei Liu, Kai Liu, JianChen Zhu
-- 发布：2026-12-03；更新：2026-12-03
-- 来源：arXiv；Venue：未确认
+- 发布：2026-12-03；更新：2026-12-10
+- 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

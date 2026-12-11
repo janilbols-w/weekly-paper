@@ -5,12 +5,16 @@ description: "Network, RDMA & Interconnect"
 
 三级分类：**AI 基础设施 > 集群与资源系统 > 网络、RDMA 与互联**
 
-累计收录 **21** 篇。
+累计收录 **25** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [Building Trust in Large Language Model-Generated Congestion Control at Scale with Fidelity-Preserving Evaluation](../../papers/arxiv-2612.09032/) | 2026-12-08 | 44 |
+| [FuseFlow: Mega Kernel system for General and Efficient Computation and Communication Overlapping](../../papers/arxiv-2612.16414/) | 2026-12-10 | 41 |
+| [LigerMoE: Efficient Expert Parallelism via Warp-Specialized Communication-Compute Fusion](../../papers/arxiv-2612.13720/) | 2026-12-10 | 38 |
+| [Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection](../../papers/arxiv-2612.15449/) | 2026-12-09 | 42 |
+| [Physics-based Analytical+Neural Model of Current-based CiM Arrays for Rapid DNN Accuracy Evaluation and Design Space Exploration](../../papers/arxiv-2612.14123/) | 2026-12-09 | 41 |
 | [CENT$: Cost-Efficient Token Serving at Scale](../../papers/arxiv-2612.07902/) | 2026-12-07 | 40 |
+| [Building Trust in Large Language Model-Generated Congestion Control at Scale with Fidelity-Preserving Evaluation](../../papers/arxiv-2612.09032/) | 2026-12-05 | 44 |
 | [MiniMesh: Breaking Interconnect, DVFS, and Routing Walls for Distributed LLM Inference on Commodity Apple Silicon Clusters](../../papers/arxiv-2612.03838/) | 2026-12-02 | 50 |
 | [L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention](../../papers/arxiv-2611.33691/) | 2026-11-25 | 42 |
 | [Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration](../../papers/arxiv-2611.30191/) | 2026-11-23 | 44 |

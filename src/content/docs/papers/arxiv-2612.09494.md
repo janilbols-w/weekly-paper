@@ -39,7 +39,7 @@ Ternary large language models (LLMs), such as BitNet b1.58, constrain all linear
 ## 元数据
 
 - 作者：Zhihao Zhou, Shengzhe Lyu, Haocong Luo, Zhiheng Yue, Onur Mutlu
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-06；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Jihochau/bitacc_release](https://github.com/Jihochau/bitacc_release)
 - 阅读深度：metadata

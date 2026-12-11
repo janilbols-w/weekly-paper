@@ -5,20 +5,28 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **180** 篇。
+累计收录 **188** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
-| [nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction](../../papers/arxiv-2612.13471/) | 2026-12-09 | 46 |
-| [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](../../papers/arxiv-2612.13623/) | 2026-12-09 | 40 |
-| [SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors](../../papers/arxiv-2612.11575/) | 2026-12-08 | 46 |
-| [TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification](../../papers/arxiv-2612.09765/) | 2026-12-08 | 43 |
-| [Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL](../../papers/arxiv-2612.09666/) | 2026-12-08 | 40 |
-| [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](../../papers/arxiv-2612.11301/) | 2026-12-08 | 40 |
+| [Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa](../../papers/arxiv-2612.16959/) | 2026-12-10 | 42 |
+| [How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns](../../papers/arxiv-2612.16910/) | 2026-12-10 | 42 |
+| [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](../../papers/arxiv-2612.17228/) | 2026-12-10 | 42 |
+| [Can LLMs Survive Analog In-Memory Computing Without Retraining?](../../papers/arxiv-2612.13774/) | 2026-12-10 | 41 |
+| [Poppins: Why Move So Many Bytes? Accelerating Serverless LLM Cold Starts with Lossless Compressio](../../papers/arxiv-2612.15109/) | 2026-12-09 | 44 |
+| [vCheck: Formally Verified Checkpointing for LLM Training](../../papers/arxiv-2612.15803/) | 2026-12-09 | 41 |
+| [ReDefiNER: Rule-Defined Named Entity Recognition](../../papers/arxiv-2612.14592/) | 2026-12-09 | 41 |
+| [nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction](../../papers/arxiv-2612.13471/) | 2026-12-08 | 46 |
+| [The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated](../../papers/arxiv-2612.13623/) | 2026-12-08 | 45 |
 | [Mol-1: Open Frontier Biomolecular Intelligence](../../papers/arxiv-2612.08103/) | 2026-12-08 | 39 |
-| [An Uncertainty-Aware Decision Framework for Academic Risk Prediction Using Conformal Prediction](../../papers/arxiv-2612.09113/) | 2026-12-08 | 39 |
+| [SamePath: Full-Stack Deterministic LLM Inference Across GPU Generations and Vendors](../../papers/arxiv-2612.11575/) | 2026-12-07 | 46 |
 | [Predicting Final Model Behavior with Function Coordinates is Feasible](../../papers/arxiv-2612.07984/) | 2026-12-07 | 44 |
 | [Autoregressive-to-Block-Diffusion Transfer Needs Its Anchor](../../papers/arxiv-2612.07364/) | 2026-12-07 | 43 |
+| [Checkpoints and Rollbacks: Towards Operational Governance in Agentic AI Networking in 6G](../../papers/arxiv-2612.11301/) | 2026-12-07 | 40 |
+| [TableJEV: Evaluating and Adapting Typed-Decision Models for Tabular Classification](../../papers/arxiv-2612.09765/) | 2026-12-06 | 43 |
+| [SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions](../../papers/arxiv-2612.10113/) | 2026-12-06 | 41 |
+| [Gradient Eligibility Is Not Learning Utility: Hidden Curricula in Vision-Language RL](../../papers/arxiv-2612.09666/) | 2026-12-06 | 40 |
+| [An Uncertainty-Aware Decision Framework for Academic Risk Prediction Using Conformal Prediction](../../papers/doi-10.1016-j.hcc.2026.100454/) | 2026-12-05 | 39 |
 | [GraphDDR: Divide-Distill-Route Framework for Large-Scale Graphs](../../papers/arxiv-2612.05204/) | 2026-12-03 | 41 |
 | [Shots Are Not Enough: Mask Coverage and Shot Precision in Adversarial Evaluation of Stochastic Quantum Neural Networks](../../papers/arxiv-2612.04756/) | 2026-12-03 | 38 |
 | [ReCoVer: Resilient LLM Pre-Training System via Fault-Tolerant Collective and Versatile Workload](../../papers/arxiv-2605.11215/) | 2026-12-02 | 41 |

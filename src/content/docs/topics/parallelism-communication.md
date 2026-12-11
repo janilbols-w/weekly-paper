@@ -5,10 +5,11 @@ description: "Parallelism & Communication"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 并行与通信**
 
-累计收录 **23** 篇。
+累计收录 **24** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [A New Lens on Multi-GPU Communication: API-Level Memory Models for Portable Optimization](../../papers/arxiv-2610.16190/) | 2026-12-10 | 40 |
 | [Distributed Inference of Mixers via Pipelined Lookup-table Encoding](../../papers/arxiv-2611.39396/) | 2026-11-29 | 41 |
 | [Communicate the Change: Efficient Expert Parallelism via Activation Compression](../../papers/arxiv-2611.22215/) | 2026-11-17 | 43 |
 | [Network-Native DNN Architecture Synthesis for Distributed Inference](../../papers/arxiv-2611.20824/) | 2026-11-16 | 48 |
