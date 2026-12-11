@@ -398,5 +398,5 @@ Vortex 以 Python 内嵌 vFlow 和 page-centric vTensor 表达稀疏 Attention�
 - [AXIOM official workshop site and program](https://axiom-neurips2026.github.io/)（核验于 2026-12-04）。
 - [Resource-Aware Agentic AI official schedule](https://resource-aware-workshop.github.io/)（核验于 2026-12-04）。
 - 论文元数据：NeurIPS official Downloads and virtual poster program；原始覆盖 9141 篇，主题过滤后保留 155 篇。
-- 触发类型：`awards_released`；来源摘要：`8e77b3b31e1b`。
+- 触发类型：`event_week`；来源摘要：`8e77b3b31e1b`。
 - 精选不是奖项预测；评分只反映本站主题相关性、证据完整性和潜在工程影响。
