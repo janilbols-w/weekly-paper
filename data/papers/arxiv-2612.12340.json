@@ -54,10 +54,10 @@
     "code/artifact link detected"
   ],
   "summary_en": "Linear layers account for much of the parameter count and memory traffic in large language models (LLMs).",
-  "summary_zh": "",
-  "why_it_matters_zh": "",
-  "limitations_zh": "",
-  "reading_depth": "metadata",
+  "summary_zh": "提出免训练的残差感知稀疏与剪枝方法 RASP：先保留权重矩阵的低秩主成分，再只对残差施加掩码，以减少通道级稀疏对主导奇异方向的破坏。论文给出由残差奇异值尾部控制的误差界，并在 Llama、Gemma 评测及 H100 投影基准中展示生成质量和稀疏内核延迟收益。",
+  "why_it_matters_zh": "RASP 把精度保护机制与稀疏权重加载、低秩修正内核结合，为已有剪枝或激活稀疏方案提供可插拔增强路径；它尤其适合需要在不再训练模型的前提下权衡显存流量、推理质量与内核效率的场景。",
+  "limitations_zh": "收益取决于低秩阶数、掩码方法和专用稀疏内核；摘要中的性能证据包含 H100 线性投影基准，尚不足以证明完整服务链路在不同批量、序列长度和硬件上的端到端收益。",
+  "reading_depth": "abstract",
   "first_seen": "2026-12-10T04:41:38+00:00",
   "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [

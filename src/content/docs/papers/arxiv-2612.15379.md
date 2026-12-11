@@ -1,6 +1,6 @@
 ---
 title: "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs"
-description: "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability."
+description: "通过对多种 FP4 量化方案进行位翻转故障注入，分析低精度 LLM 对硬件故障的敏感性，并据此设计兼顾数值精度与容错性的 FR-FP4 格式。在 LLaMA-3.1-8B 的 3% 缩放值或权重受故障设置下，论文报告其困惑度退化指标优于所比较的 FP4 方案。"
 ---
 
 **评分：54/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
@@ -9,11 +9,11 @@ description: "The rapid deployment of Large Language Models (LLMs) in safety-cri
 
 ## 一句话摘要
 
-The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability.
+通过对多种 FP4 量化方案进行位翻转故障注入，分析低精度 LLM 对硬件故障的敏感性，并据此设计兼顾数值精度与容错性的 FR-FP4 格式。在 LLaMA-3.1-8B 的 3% 缩放值或权重受故障设置下，论文报告其困惑度退化指标优于所比较的 FP4 方案。
 
 ## 为什么值得关注
 
-待编辑增强。
+低精度推理通常聚焦吞吐和显存，却较少把软错误与可靠性纳入格式设计；FR-FP4 试图在不依赖高开销 ECC 的情况下提升故障韧性，为安全关键或大规模部署中的量化格式选择补充了可靠性维度。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ The rapid deployment of Large Language Models (LLMs) in safety-critical applicat
 - taxonomy keywords: fp4, quantization, quantized
 - no quantitative claim in metadata
 - no code link detected in metadata
+- 限制：现有证据集中在 LLaMA-3.1-8B 和人工注入的 3% 故障条件，摘要未报告真实硬件故障、端到端时延、能耗或存储开销，也未提供代码链接；对其他模型、故障率和设备的泛化仍待验证。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ The rapid deployment of Large Language Models (LLMs) in safety-critical applicat
 - 发布：2026-12-09；更新：2026-12-10
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
-- 阅读深度：metadata
+- 阅读深度：abstract

@@ -1,6 +1,6 @@
 ---
 title: "Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment"
-description: "Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge devices such as phones and embedded boards."
+description: "在统一协议下比较 BiLSTM 情感分类器的剪枝、词嵌入压缩、蒸馏和 INT8 量化，发现高稀疏率并不必然缩小存储模型，而词表缩减能更直接压低由嵌入表主导的体积。实验中，词表缩减结合 INT8 的简单流水线优于完整组合方案，并通过 ONNX 获得更低的单线程 CPU 推理延迟。"
 ---
 
 **评分：60/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
@@ -9,11 +9,11 @@ description: "Deep learning models perform well across many tasks, but they are 
 
 ## 一句话摘要
 
-Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge devices such as phones and embedded boards.
+在统一协议下比较 BiLSTM 情感分类器的剪枝、词嵌入压缩、蒸馏和 INT8 量化，发现高稀疏率并不必然缩小存储模型，而词表缩减能更直接压低由嵌入表主导的体积。实验中，词表缩减结合 INT8 的简单流水线优于完整组合方案，并通过 ONNX 获得更低的单线程 CPU 推理延迟。
 
 ## 为什么值得关注
 
-待编辑增强。
+这项工作强调部署优化应以实际文件大小、精度和端侧延迟衡量，而不是只看稀疏率等代理指标；对嵌入占比高的模型，先识别参数与访存的真实主导项，可能比叠加多种压缩技术更有效。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ Deep learning models perform well across many tasks, but they are computationall
 - taxonomy keywords: distillation, pruning, sparsity
 - quantitative claim detected
 - code/artifact link detected
+- 限制：评测对象是 Amazon 评论上的 BiLSTM 分类器，而非 Transformer 或大语言模型，且延迟结果来自单线程 CPU；因此对现代 LLM、不同任务和硬件的可迁移性仍需单独验证。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ Deep learning models perform well across many tasks, but they are computationall
 - 发布：2026-12-07；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Bipin-km/bilstm-sentiment-compression](https://github.com/Bipin-km/bilstm-sentiment-compression)
-- 阅读深度：metadata
+- 阅读深度：abstract

@@ -1,6 +1,6 @@
 ---
 title: "AI Token Economics: A Cross-Layer Cost Model for LLM Inference on GPU, Optical, and CXL Memory Infrastructure"
-description: "Investment in AI serving infrastructure is justified by two outcomes: the productivity generative AI adds to the economy and the return the infrastructure earns."
+description: "提出一个贯通架构、系统与硬件层的 LLM 推理单位 Token 成本模型，把步时、吞吐、资本开支、运营开支和利用率纳入统一方程，并用 DeepSeek 生产数据及既有论文结果进行校验。模型进一步比较 GPU 基线与光学处理单元、CXL 内存池和近存计算方案，指出不同扩展只有在缓解工作负载的主导瓶颈时才具备成本效益。"
 ---
 
 **评分：51/100** · AI 基础设施 > 集群与资源系统 > 资源解耦
@@ -9,11 +9,11 @@ description: "Investment in AI serving infrastructure is justified by two outcom
 
 ## 一句话摘要
 
-Investment in AI serving infrastructure is justified by two outcomes: the productivity generative AI adds to the economy and the return the infrastructure earns.
+提出一个贯通架构、系统与硬件层的 LLM 推理单位 Token 成本模型，把步时、吞吐、资本开支、运营开支和利用率纳入统一方程，并用 DeepSeek 生产数据及既有论文结果进行校验。模型进一步比较 GPU 基线与光学处理单元、CXL 内存池和近存计算方案，指出不同扩展只有在缓解工作负载的主导瓶颈时才具备成本效益。
 
 ## 为什么值得关注
 
-待编辑增强。
+它把并发、前缀缓存、Prefill 容量规划和资源解耦等技术选择直接映射到单位 Token 成本，适合用于服务系统优化排序和基础设施投资评估，也提醒团队利用率、设备价格与服役周期可能不亚于单项硬件改进。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ Investment in AI serving infrastructure is justified by two outcomes: the produc
 - taxonomy keywords: cxl memory
 - no quantitative claim in metadata
 - no code link detected in metadata
+- 限制：结论来自解析模型和公开数据，且对上下文长度、并发度、设备价格与性能假设敏感；当对比论文依赖各自基线时复现偏差更大，因此不能替代目标业务上的端到端测量与成本核算。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ Investment in AI serving infrastructure is justified by two outcomes: the produc
 - 发布：2026-12-07；更新：2026-12-08
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
-- 阅读深度：metadata
+- 阅读深度：abstract

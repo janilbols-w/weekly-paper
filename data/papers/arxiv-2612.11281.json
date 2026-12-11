@@ -58,10 +58,10 @@
     "code/artifact link detected"
   ],
   "summary_en": "Deep learning models perform well across many tasks, but they are computationally heavy and memory-hungry, which makes them difficult to deploy on edge devices such as phones and embedded boards.",
-  "summary_zh": "",
-  "why_it_matters_zh": "",
-  "limitations_zh": "",
-  "reading_depth": "metadata",
+  "summary_zh": "在统一协议下比较 BiLSTM 情感分类器的剪枝、词嵌入压缩、蒸馏和 INT8 量化，发现高稀疏率并不必然缩小存储模型，而词表缩减能更直接压低由嵌入表主导的体积。实验中，词表缩减结合 INT8 的简单流水线优于完整组合方案，并通过 ONNX 获得更低的单线程 CPU 推理延迟。",
+  "why_it_matters_zh": "这项工作强调部署优化应以实际文件大小、精度和端侧延迟衡量，而不是只看稀疏率等代理指标；对嵌入占比高的模型，先识别参数与访存的真实主导项，可能比叠加多种压缩技术更有效。",
+  "limitations_zh": "评测对象是 Amazon 评论上的 BiLSTM 分类器，而非 Transformer 或大语言模型，且延迟结果来自单线程 CPU；因此对现代 LLM、不同任务和硬件的可迁移性仍需单独验证。",
+  "reading_depth": "abstract",
   "first_seen": "2026-12-09T04:41:02+00:00",
   "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [

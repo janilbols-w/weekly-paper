@@ -60,10 +60,10 @@
     "no code link detected in metadata"
   ],
   "summary_en": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability.",
-  "summary_zh": "",
-  "why_it_matters_zh": "",
-  "limitations_zh": "",
-  "reading_depth": "metadata",
+  "summary_zh": "通过对多种 FP4 量化方案进行位翻转故障注入，分析低精度 LLM 对硬件故障的敏感性，并据此设计兼顾数值精度与容错性的 FR-FP4 格式。在 LLaMA-3.1-8B 的 3% 缩放值或权重受故障设置下，论文报告其困惑度退化指标优于所比较的 FP4 方案。",
+  "why_it_matters_zh": "低精度推理通常聚焦吞吐和显存，却较少把软错误与可靠性纳入格式设计；FR-FP4 试图在不依赖高开销 ECC 的情况下提升故障韧性，为安全关键或大规模部署中的量化格式选择补充了可靠性维度。",
+  "limitations_zh": "现有证据集中在 LLaMA-3.1-8B 和人工注入的 3% 故障条件，摘要未报告真实硬件故障、端到端时延、能耗或存储开销，也未提供代码链接；对其他模型、故障率和设备的泛化仍待验证。",
+  "reading_depth": "abstract",
   "first_seen": "2026-12-11T04:41:14+00:00",
   "last_seen": "2026-12-11T04:41:14+00:00",
   "featured_weeks": [

@@ -1,6 +1,6 @@
 ---
 title: "Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning"
-description: "Linear layers account for much of the parameter count and memory traffic in large language models (LLMs)."
+description: "提出免训练的残差感知稀疏与剪枝方法 RASP：先保留权重矩阵的低秩主成分，再只对残差施加掩码，以减少通道级稀疏对主导奇异方向的破坏。论文给出由残差奇异值尾部控制的误差界，并在 Llama、Gemma 评测及 H100 投影基准中展示生成质量和稀疏内核延迟收益。"
 ---
 
 **评分：56/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
@@ -9,11 +9,11 @@ description: "Linear layers account for much of the parameter count and memory t
 
 ## 一句话摘要
 
-Linear layers account for much of the parameter count and memory traffic in large language models (LLMs).
+提出免训练的残差感知稀疏与剪枝方法 RASP：先保留权重矩阵的低秩主成分，再只对残差施加掩码，以减少通道级稀疏对主导奇异方向的破坏。论文给出由残差奇异值尾部控制的误差界，并在 Llama、Gemma 评测及 H100 投影基准中展示生成质量和稀疏内核延迟收益。
 
 ## 为什么值得关注
 
-待编辑增强。
+RASP 把精度保护机制与稀疏权重加载、低秩修正内核结合，为已有剪枝或激活稀疏方案提供可插拔增强路径；它尤其适合需要在不再训练模型的前提下权衡显存流量、推理质量与内核效率的场景。
 
 ## 摘要原文
 
@@ -35,6 +35,7 @@ Linear layers account for much of the parameter count and memory traffic in larg
 - taxonomy keywords: pruning, sparsity
 - no quantitative claim in metadata
 - code/artifact link detected
+- 限制：收益取决于低秩阶数、掩码方法和专用稀疏内核；摘要中的性能证据包含 H100 线性投影基准，尚不足以证明完整服务链路在不同批量、序列长度和硬件上的端到端收益。
 
 ## 元数据
 
@@ -42,4 +43,4 @@ Linear layers account for much of the parameter count and memory traffic in larg
 - 发布：2026-12-08；更新：2026-12-09
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/PrizmalAi/RASP](https://github.com/PrizmalAi/RASP)
-- 阅读深度：metadata
+- 阅读深度：abstract
