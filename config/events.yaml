@@ -741,6 +741,7 @@ events:
     accepted_papers_url: https://neurips.cc/Downloads/2026
     workshops_url: https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/
     openreview_url: https://openreview.net/group?id=NeurIPS.cc/2026/Conference
+    awards_url: https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/
     collector: neurips_program
     program_released_date: 2026-11-04
     publication_date: 2026-10-16
@@ -749,16 +750,45 @@ events:
     selection_cap: 12
     selection_requires_editorial: true
     official_totals:
-      official_poster_entries: 9142
-      downloads_events: 9276
+      official_poster_entries: 9141
+      downloads_events: 9282
       accepted_workshops: 102
       accepted_tutorials: 19
       invited_speakers: 13
       mlrc_accepted_papers: 16
-    summary_zh: NeurIPS 2026 已进入三地会期：Sydney 于 12 月 6 日开始，Atlanta 和 Paris 于 12 月 9 日开始，最后一批 workshop 于 12 月 13 日结束。官方 Downloads 当前列出 9,276 个活动入口；采集器去重得到 9,142 个主 poster 条目，其中 155 篇与 LLM 高效推理或 AI Infra 直接相关，11 篇精选保持不变。
-    relevance_zh: 会前最强的工程信号是算法与系统议程已合流：主会论文覆盖 KV Cache、长上下文 sparse attention、推测解码、量化、diffusion LM、多模型路由和 agent serving；同周 workshop 又把 agent runtime、分布式训练、边端推理、kernel 生成和 AI-for-chip 设计连成完整基础设施链路。
-    current_stage_zh: 本次新增命中 `event_week`。RUN_DATE 为 12 月 4 日，已进入 Sydney 开始前 3 天的触发窗口；官方要求三地日程在 12 月 2 日前定稿。本轮重抓主 poster 语料，相关集合由 149 篇增至 155 篇，但新增条目均未超过现有精选证据阈值，因此不扩大 PDF 深读范围；官方尚未公布本届主会奖项结果，不触发 `awards_released`。
+      best_paper_awards: 5
+      best_paper_runner_up_awards: 4
+      sejnowski_hinton_prizes: 1
+    summary_zh: NeurIPS 2026 已进入三地会期并正式公布奖项：主轨与 Evaluations and Datasets 轨共选出 5 篇 Best Paper 和 4 篇 Runner-Up，另将 2026 Sejnowski–Hinton Prize 授予 2017 年的弹性权重固化工作。现有 155 篇主题相关论文和 11 篇精选保持不变。
+    relevance_zh: 与 LLM 高效推理或 AI Infra 最接近的获奖信号是 Nemotron-Cascade：它用分领域串行 RL 缓解响应长度与验证时延的异质性，但没有给出训练吞吐、资源成本或基础设施层实测，因此记录为重要奖项信号而不强行加入本站精选。其余获奖工作主要属于理论、生态、机器人与评测数据集。
+    current_stage_zh: 本次新增命中 `awards_released`。NeurIPS 官方于 12 月 7 日公布 Sejnowski–Hinton Prize，12 月 8 日在 Sydney 开幕时公布 5 篇 Best Paper 与 4 篇 Runner-Up；本页只采用官方列名和轨道归属。对唯一与本站主题相邻的 Nemotron-Cascade 复核官方摘要与作者项目页后，仍不满足直接高效推理 / AI Infra 精选阈值，不扩大 PDF 深读或精选数量。
+    award_results:
+      - award: Main Track Best Papers（4）
+        winners:
+          - Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds
+          - "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models"
+          - "Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale"
+          - "Targeted Review for AI-Assisted Biodiversity Surveys: Active Continuous-Score Occupancy Modeling"
+      - award: Main Track Best Paper Runner-Ups（2）
+        winners:
+          - "Prediction Under Imperfect Compression: A Theory of Approximate MDL"
+          - Uniform-in-Time Weak Propagation of Chaos in Shallow Neural Networks
+      - award: Evaluations and Datasets Best Paper（1）
+        winners:
+          - "MOVEBENCH: A Benchmark for Global-Scale Wildlife Movement Forecasting"
+      - award: Evaluations and Datasets Best Paper Runner-Ups（2）
+        winners:
+          - "Are Evaluation Outcomes Artifacts of Design Choices? Evidence from 1,134 Counterfactual Resume Screening Studies"
+          - "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation"
+      - award: 2026 Sejnowski–Hinton Prize
+        winners:
+          - Overcoming catastrophic forgetting in neural networks
     key_programs:
+      - title: NeurIPS 2026 Best Paper Awards
+        date: 2026-12-08
+        location: Sydney / Paris / Atlanta
+        url: https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/
+        focus_zh: 官方公布主轨 4 篇 Best Paper、2 篇 Runner-Up，以及 Evaluations and Datasets 轨 1 篇 Best Paper、2 篇 Runner-Up；本页不把奖项自动等同于高效推理相关性。
       - title: MLRC 2026 — Accepted Papers Poster Session
         date: 2026-12-10 17:00-20:00 local time
         location: Sydney
@@ -835,8 +865,8 @@ events:
         note_zh: 核验三地 Expo、tutorial、main conference 和 workshop 分日安排，以及 12 月 2 日日程定稿截止点
       - label: NeurIPS 2026 official Downloads and poster program
         url: https://neurips.cc/Downloads/2026
-        checked_at: 2026-12-04
-        note_zh: 官方页面列出 9,276 个活动入口；采集器去重得到 9,142 个 Poster 条目，经 taxonomy 重跑保留 155 篇相关论文和 11 篇精选
+        checked_at: 2026-12-11
+        note_zh: 官方页面当前列出 9,282 个虚拟活动入口；采集器去重得到 9,141 个 Poster 条目，经 taxonomy 重跑仍保留 155 篇相关论文和 11 篇精选
       - label: NeurIPS 2026 OpenReview venue
         url: https://openreview.net/group?id=NeurIPS.cc/2026/Conference
         checked_at: 2026-10-30
@@ -853,6 +883,18 @@ events:
         url: https://blog.neurips.cc/2026/11/04/mlrc-2026-announcing-the-accepted-papers/
         checked_at: 2026-11-06
         note_zh: 核验 16 篇正式录用、TMLR 前置录用与 compatibility review 机制，以及 12 月 10 日 Sydney poster session
+      - label: NeurIPS 2026 official Best Paper Awards
+        url: https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/
+        checked_at: 2026-12-11
+        note_zh: 核验 5 篇 Best Paper、4 篇 Runner-Up、主轨与 Evaluations and Datasets 轨归属及三地报告安排
+      - label: NeurIPS 2026 official Sejnowski–Hinton Prize announcement
+        url: https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/
+        checked_at: 2026-12-11
+        note_zh: 核验 2026 年奖项授予 2017 年 Overcoming catastrophic forgetting in neural networks 及完整作者列表
+      - label: NVIDIA Nemotron-Cascade official project page
+        url: https://research.nvidia.com/labs/nemotron/nemotron-cascade/
+        checked_at: 2026-12-11
+        note_zh: 定向复核分领域 Cascade RL、14B 模型结果、公开模型与训练配方；页面未报告训练吞吐、资源成本或基础设施层对照
       - label: NeurIPS workshop guidance
         url: https://neurips.cc/Conferences/2026/WorkshopsGuidance
         checked_at: 2026-08-14
@@ -867,8 +909,9 @@ events:
       - {label: AXIOM official workshop site and program, url: https://axiom-neurips2026.github.io/, checked_at: 2026-12-04}
       - {label: Resource-Aware Agentic AI official schedule, url: https://resource-aware-workshop.github.io/, checked_at: 2026-12-04}
     program_methodology_notes_zh:
-      - 本轮 `event_week` 重新采集 9,142 个主 poster 条目；相较 11 月 6 日快照，相关集合新增 9 个条目、移除 3 个条目，净增至 155 篇，并吸收了若干官方标题和摘要修订。
-      - 全体只读标题、摘要和 track；新增候选均未同时满足评分阈值与中文编辑证据要求，因此 11 篇精选不变，不额外扩大 PDF 深读范围。
-      - workshop 日程来自各主办方最终页面；这些活动多为非归档 workshop，本页只摘录日期、地点和工程主题，不把 workshop 论文混入主会 9,142 篇语料或视为 NeurIPS proceedings。
+      - 本轮以官方 Best Paper Awards 与 Sejnowski–Hinton Prize 公告为唯一奖项事实来源，不把 oral、高分评审或第三方综述解释为奖项。
+      - 对 9 篇 Best Paper / Runner-Up 先核验官方标题、轨道与摘要；只有 Nemotron-Cascade 与 LLM 训练工程相邻，但证据不支持直接的吞吐、成本或基础设施收益，因此不扩大 11 篇精选的 PDF 深读范围。
+      - 本轮重抓得到 9,141 个主 Poster 条目，较 12 月 4 日快照少 1 个；相关集仍为 155 篇、精选仍为 11 篇，不因全量语料的无关条目漂移改变结论。
+      - workshop 日程来自各主办方最终页面；这些活动多为非归档 workshop，本页只摘录日期、地点和工程主题，不把 workshop 论文混入主会 9,141 篇语料或视为 NeurIPS proceedings。
       - 13 场 invited talk 全部来自 NeurIPS 官方博客；本页突出三场与 efficient model、data center 基础设施和产业学习闭环直接相关的报告，不把演讲预告或 workshop 摘要当作经同行评审的结果。
       - Sydney、Paris 与 Atlanta 的时间均为举办地当地时间；LIGHT 主办方页仍只给出 12 月 12 至 13 日的 Paris 两日窗口，本页保留该不确定性，不根据第三方日程强行缩窄。

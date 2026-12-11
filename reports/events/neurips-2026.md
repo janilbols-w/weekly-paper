@@ -1,38 +1,52 @@
 ---
 title: "NeurIPS 2026 · 高效推理与 AI Infra 精选"
-description: "NeurIPS 2026 已进入三地会期：Sydney 于 12 月 6 日开始，Atlanta 和 Paris 于 12 月 9 日开始，最后一批 workshop 于 12 月 13 日结束。官方 Downloads 当前列出 9,276 个活动入口；采集器去重得到 9,142 个主 poster 条目，其中 155 篇与 LLM 高效推理或 AI Infra 直接相关，11 篇精选保持不变。"
+description: "NeurIPS 2026 已进入三地会期并正式公布奖项：主轨与 Evaluations and Datasets 轨共选出 5 篇 Best Paper 和 4 篇 Runner-Up，另将 2026 Sejnowski–Hinton Prize 授予 2017 年的弹性权重固化工作。现有 155 篇主题相关论文和 11 篇精选保持不变。"
 ---
 
 > **2026-12-06 — 2026-12-13 · Sydney, Australia / Atlanta, United States / Paris, France**
-> 状态：<span class="event-status event-status--upcoming"><span aria-hidden="true">🟡</span> 即将举行</span> · 相关论文 155 篇 · 精选 11 篇 · 更新于 2026-12-04
+> 状态：<span class="event-status event-status--active"><span aria-hidden="true">🟢</span> 进行中</span> · 相关论文 155 篇 · 精选 11 篇 · 更新于 2026-12-11
 
 [会议官网](https://neurips.cc/Conferences/2026) · [会议议程](https://neurips.cc/Downloads/2026) · [官方录用列表](https://neurips.cc/Downloads/2026)
 
 ## 一分钟结论
 
-NeurIPS 2026 已进入三地会期：Sydney 于 12 月 6 日开始，Atlanta 和 Paris 于 12 月 9 日开始，最后一批 workshop 于 12 月 13 日结束。官方 Downloads 当前列出 9,276 个活动入口；采集器去重得到 9,142 个主 poster 条目，其中 155 篇与 LLM 高效推理或 AI Infra 直接相关，11 篇精选保持不变。
+NeurIPS 2026 已进入三地会期并正式公布奖项：主轨与 Evaluations and Datasets 轨共选出 5 篇 Best Paper 和 4 篇 Runner-Up，另将 2026 Sejnowski–Hinton Prize 授予 2017 年的弹性权重固化工作。现有 155 篇主题相关论文和 11 篇精选保持不变。
 
-会前最强的工程信号是算法与系统议程已合流：主会论文覆盖 KV Cache、长上下文 sparse attention、推测解码、量化、diffusion LM、多模型路由和 agent serving；同周 workshop 又把 agent runtime、分布式训练、边端推理、kernel 生成和 AI-for-chip 设计连成完整基础设施链路。
+与 LLM 高效推理或 AI Infra 最接近的获奖信号是 Nemotron-Cascade：它用分领域串行 RL 缓解响应长度与验证时延的异质性，但没有给出训练吞吐、资源成本或基础设施层实测，因此记录为重要奖项信号而不强行加入本站精选。其余获奖工作主要属于理论、生态、机器人与评测数据集。
 
 ## 当前阶段
 
-本次新增命中 `event_week`。RUN_DATE 为 12 月 4 日，已进入 Sydney 开始前 3 天的触发窗口；官方要求三地日程在 12 月 2 日前定稿。本轮重抓主 poster 语料，相关集合由 149 篇增至 155 篇，但新增条目均未超过现有精选证据阈值，因此不扩大 PDF 深读范围；官方尚未公布本届主会奖项结果，不触发 `awards_released`。
+本次新增命中 `awards_released`。NeurIPS 官方于 12 月 7 日公布 Sejnowski–Hinton Prize，12 月 8 日在 Sydney 开幕时公布 5 篇 Best Paper 与 4 篇 Runner-Up；本页只采用官方列名和轨道归属。对唯一与本站主题相邻的 Nemotron-Cascade 复核官方摘要与作者项目页后，仍不满足直接高效推理 / AI Infra 精选阈值，不扩大 PDF 深读或精选数量。
 
 ## 会议规模
 
 | 指标 | 官方数据 |
 |---|---:|
-| 官方 Poster 条目 | 9142 |
-| Downloads Events | 9276 |
+| 官方 Poster 条目 | 9141 |
+| Downloads Events | 9282 |
 | Accepted Workshops | 102 |
 | Accepted Tutorials | 19 |
 | Invited Speakers | 13 |
 | Mlrc Accepted Papers | 16 |
+| Best Paper | 5 |
+| Best Paper Runner Up Awards | 4 |
+| Sejnowski Hinton Prizes | 1 |
+
+## 官方奖项
+
+| 奖项 | 获奖论文 / 获奖者 |
+|---|---|
+| Main Track Best Papers（4） | Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds<br>Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models<br>Scale-Sensitive Shattering: Learnability and Evaluability at Optimal Scale<br>Targeted Review for AI-Assisted Biodiversity Surveys: Active Continuous-Score Occupancy Modeling |
+| Main Track Best Paper Runner-Ups（2） | Prediction Under Imperfect Compression: A Theory of Approximate MDL<br>Uniform-in-Time Weak Propagation of Chaos in Shallow Neural Networks |
+| Evaluations and Datasets Best Paper（1） | MOVEBENCH: A Benchmark for Global-Scale Wildlife Movement Forecasting |
+| Evaluations and Datasets Best Paper Runner-Ups（2） | Are Evaluation Outcomes Artifacts of Design Choices? Evidence from 1,134 Counterfactual Resume Screening Studies<br>HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation |
+| 2026 Sejnowski–Hinton Prize | Overcoming catastrophic forgetting in neural networks |
 
 ## 关键议程
 
 | 环节 | 日期 |
 |---|---|
+| [NeurIPS 2026 Best Paper Awards](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/) | 2026-12-08 |
 | [MLRC 2026 — Accepted Papers Poster Session](https://blog.neurips.cc/2026/11/04/mlrc-2026-announcing-the-accepted-papers/) | 2026-12-10 17:00-20:00 local time |
 | [Invited Talk — Building AI under constraint](https://blog.neurips.cc/2026/10/25/neurips-2026-invited-speaker-topics/) | 2026-12-11 10:30 local time |
 | [Invited Talk — AI data centers, communities and energy grids](https://blog.neurips.cc/2026/10/25/neurips-2026-invited-speaker-topics/) | 2026-12-11 09:00 local time |
@@ -365,11 +379,14 @@ Vortex 以 Python 内嵌 vFlow 和 page-centric vTensor 表达稀疏 Attention�
 
 - [NeurIPS 2026 conference page](https://neurips.cc/Conferences/2026)（核验于 2026-12-04）。
 - [NeurIPS 2026 official dates and final schedule deadline](https://neurips.cc/Conferences/2026/Dates)（核验于 2026-12-04）。
-- [NeurIPS 2026 official Downloads and poster program](https://neurips.cc/Downloads/2026)（核验于 2026-12-04）。
+- [NeurIPS 2026 official Downloads and poster program](https://neurips.cc/Downloads/2026)（核验于 2026-12-11）。
 - [NeurIPS 2026 OpenReview venue](https://openreview.net/group?id=NeurIPS.cc/2026/Conference)（核验于 2026-10-30）。
 - [Official workshop announcement](https://blog.neurips.cc/2026/08/10/announcing-the-neurips-2026-workshops/)（核验于 2026-08-14）。
 - [NeurIPS 2026 official invited speaker topics](https://blog.neurips.cc/2026/10/25/neurips-2026-invited-speaker-topics/)（核验于 2026-10-30）。
 - [NeurIPS 2026 official MLRC accepted papers announcement](https://blog.neurips.cc/2026/11/04/mlrc-2026-announcing-the-accepted-papers/)（核验于 2026-11-06）。
+- [NeurIPS 2026 official Best Paper Awards](https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/)（核验于 2026-12-11）。
+- [NeurIPS 2026 official Sejnowski–Hinton Prize announcement](https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/)（核验于 2026-12-11）。
+- [NVIDIA Nemotron-Cascade official project page](https://research.nvidia.com/labs/nemotron/nemotron-cascade/)（核验于 2026-12-11）。
 - [NeurIPS workshop guidance](https://neurips.cc/Conferences/2026/WorkshopsGuidance)（核验于 2026-08-14）。
 - [DiffuLM official workshop site](https://7amin.github.io/diffulm-neurips2026/)（核验于 2026-12-04）。
 - [On-Device Intelligence official workshop site](https://odi2026.github.io/)（核验于 2026-12-04）。
@@ -380,6 +397,6 @@ Vortex 以 Python 内嵌 vFlow 和 page-centric vTensor 表达稀疏 Attention�
 - [AI for Chip Design final workshop schedule](https://neurips-ai-for-chip-design-2026.github.io/)（核验于 2026-12-04）。
 - [AXIOM official workshop site and program](https://axiom-neurips2026.github.io/)（核验于 2026-12-04）。
 - [Resource-Aware Agentic AI official schedule](https://resource-aware-workshop.github.io/)（核验于 2026-12-04）。
-- 论文元数据：NeurIPS official Downloads and virtual poster program；原始覆盖 9142 篇，主题过滤后保留 155 篇。
-- 触发类型：`event_week`；来源摘要：`64a3af35361f`。
+- 论文元数据：NeurIPS official Downloads and virtual poster program；原始覆盖 9141 篇，主题过滤后保留 155 篇。
+- 触发类型：`awards_released`；来源摘要：`8e77b3b31e1b`。
 - 精选不是奖项预测；评分只反映本站主题相关性、证据完整性和潜在工程影响。
