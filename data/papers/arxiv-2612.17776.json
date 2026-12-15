@@ -1,0 +1,85 @@
+{
+  "id": "arxiv:2612.17776",
+  "title": "Premix: Towards Optimal Caching for Hybrid LLM Serving",
+  "abstract": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention. Reusing a prefix requires the caches of all layers, but existing serving systems manage the key-value (KV) cache and the recurrent state separately, so much of their memory holds data that no request can reuse. Co-scheduling the two is fundamentally harder than managing a single KV cache, because the value of each cached object depends on which other objects are cached. We present Premix, a serving system that co-schedules all caches of a hybrid LLM on RadixGraph to serve agentic workloads efficiently. RadixGraph models the dependencies among different caches and the cost of recovering each of them, which enables provably near-optimal cache eviction. Premix further extends RadixGraph to tiered memory, request scheduling, and data-parallel replicas, closing the gaps between this theory. On three hybrid LLMs and realistic agentic workloads, Premix achieves 2.8--7.1$\\times$ higher throughput, 1.9--2.0$\\times$ lower mean time-to-first-token (TTFT), and 2.2--3.5$\\times$ lower P99 TTFT on average than state-of-the-art LLM serving systems. In terms of cache miss penalty, it closes 59--99\\% of the gap between vLLM and an offline optimal cache.",
+  "url": "https://arxiv.org/abs/2612.17776",
+  "pdf_url": "https://arxiv.org/pdf/2612.17776",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "authors": [
+    "Yi Pan",
+    "Yibo Wu",
+    "Kan Zhu",
+    "Ziming Mao",
+    "Shu Liu",
+    "Hanfei Yu",
+    "Yiyu Liu",
+    "William X. Zheng",
+    "Ziyun Chen",
+    "Xingyang Li",
+    "Hongtao Zhang",
+    "Yichuan Wang",
+    "Yibo Peng",
+    "Kunjun Li",
+    "Baris Kasikci",
+    "Ion Stoica"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [
+    "attention-kv-cache"
+  ],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Prefix caching is essential for serving agentic workloads, yet it remains inefficient for hybrid LLMs, which combine standard attention with linear or sliding-window attention.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-15T04:42:03+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.17776",
+      "url": "https://arxiv.org/abs/2612.17776"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 ---
-title: "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures"
+title: "RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architecture"
 description: "Extreme low-bit post-training quantization is key to serving large-scale mixture-of-experts (MoE) language models, yet reasoning models quantized to around two bits often collapse on long-horizon reasoning tasks."
 ---
 
@@ -39,7 +39,7 @@ Extreme low-bit post-training quantization is key to serving large-scale mixture
 ## 元数据
 
 - 作者：Minjae Choi, Seung-gyeom Kim, Sukmin Yun, Insu Han
-- 发布：2026-11-30；更新：2026-11-30
+- 发布：2026-11-30；更新：2026-12-14
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -5,15 +5,21 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **367** 篇。
+累计收录 **373** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection](../../papers/arxiv-2612.18394/) | 2026-12-14 | 51 |
+| [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](../../papers/arxiv-2612.17570/) | 2026-12-14 | 48 |
+| [FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference](../../papers/arxiv-2612.17470/) | 2026-12-14 | 47 |
+| [Treecode Attention: Multipole Far-Field Approximations for Sub-Linear Long-Context LLM Decoding on GPUs](../../papers/arxiv-2612.18616/) | 2026-12-14 | 42 |
+| [BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving](../../papers/arxiv-2612.17590/) | 2026-12-14 | 42 |
+| [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](../../papers/arxiv-2612.18111/) | 2026-12-14 | 39 |
 | [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](../../papers/arxiv-2612.16243/) | 2026-12-10 | 48 |
 | [Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks](../../papers/arxiv-2612.16402/) | 2026-12-10 | 48 |
 | [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](../../papers/arxiv-2612.17080/) | 2026-12-10 | 47 |
 | [Async Attention](../../papers/arxiv-2612.13771/) | 2026-12-10 | 44 |
-| [MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Compression](../../papers/arxiv-2607.00760/) | 2026-12-10 | 43 |
+| [MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity](../../papers/arxiv-2607.00760/) | 2026-12-10 | 43 |
 | [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](../../papers/arxiv-2612.16206/) | 2026-12-10 | 41 |
 | [BraidKV: Bandwidth-Demand-Aware KV Cache Placement for Agentic LLM Serving](../../papers/arxiv-2612.16196/) | 2026-12-10 | 38 |
 | [AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference](../../papers/arxiv-2612.14279/) | 2026-12-09 | 51 |

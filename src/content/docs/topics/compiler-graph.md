@@ -5,10 +5,11 @@ description: "Compiler & Graph Optimization"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化**
 
-累计收录 **164** 篇。
+累计收录 **165** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](../../papers/arxiv-2612.18701/) | 2026-12-14 | 41 |
 | [VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation](../../papers/arxiv-2612.15841/) | 2026-12-09 | 41 |
 | [Do Prompt-Elicited Trajectories Reflect Training-Time Reward Hacking? A Systematic Study on Monitoring Training-Time Reward Hacking in Code Generation](../../papers/arxiv-2604.23488/) | 2026-12-08 | 44 |
 | [Trace Triage: Learning to Route Recovery for Failed Agent Executions](../../papers/arxiv-2612.09291/) | 2026-12-08 | 41 |

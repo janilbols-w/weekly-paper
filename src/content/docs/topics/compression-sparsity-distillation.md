@@ -5,10 +5,16 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **958** 篇。
+累计收录 **964** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses](../../papers/arxiv-2612.18491/) | 2026-12-14 | 50 |
+| [EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations](../../papers/arxiv-2612.17597/) | 2026-12-14 | 43 |
+| [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](../../papers/arxiv-2612.17722/) | 2026-12-14 | 41 |
+| [Budget-Constrained Pruning through a Bilevel Continuous Relaxation](../../papers/arxiv-2612.18138/) | 2026-12-14 | 41 |
+| [Luxical 2.0: Upgraded Lexical-Dense Embeddings](../../papers/arxiv-2612.17639/) | 2026-12-14 | 40 |
+| [EO-DINO: Self-Distillation with No Labels for Earth Observation](../../papers/arxiv-2612.18500/) | 2026-12-14 | 39 |
 | [Aligning Denoising Generative Models with Reinforcement Learning for Structure-based Drug Design](../../papers/arxiv-2612.15018/) | 2026-12-10 | 45 |
 | [Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity](../../papers/arxiv-2612.15336/) | 2026-12-10 | 44 |
 | [Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models](../../papers/arxiv-2612.17189/) | 2026-12-10 | 43 |

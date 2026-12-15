@@ -39,7 +39,7 @@ In agent-driven Recursive Self-Improvement (RSI), coding agents iteratively prob
 ## 元数据
 
 - 作者：Tianyuan Wu, Wei Gao, Ruibo Fan, Chaokun Chang, Hanfeng Lu, Yuechen Tao, Yinghao Yu, Wei Wang
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-08；更新：2026-12-14
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

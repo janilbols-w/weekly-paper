@@ -39,7 +39,7 @@ Universities face growing demand for generative AI while managing constraints in
 ## 元数据
 
 - 作者：Nathan Elger, Jun Zhou, Ben Torkian, Adam Frederiksen, Myk Milligan, Bob Doran, David Reddy, Beth Woods, Harry Jenkins, Chris Drake, Austin Blackwell, Paul Sagona
-- 发布：2026-12-03；更新：2026-12-08
+- 发布：2026-12-03；更新：2026-12-14
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

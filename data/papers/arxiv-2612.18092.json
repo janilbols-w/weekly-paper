@@ -1,0 +1,80 @@
+{
+  "id": "arxiv:2612.18092",
+  "title": "Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool",
+  "abstract": "Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout workers must obtain the updated weights after every update. We observe that the weight transfer in existing RL systems is highly inefficient: it moves bytes that the reader does not need, moves weights that do not change, and moves offloaded bytes unnecessarily. We argue that weight synchronization should be treated as a weight sharing problem, not a weight transfer problem. We present Unison, a unified weight pool: one copy of the weights in a CXL memory pool serving as both the trainer's offload tier and weight sharing tier. The trainer updates the copy in place, and each rollout worker reads only its own shard of each tensor, or only the changed elements, without the need of building a communication group or a predetermined transfer plan. We implement Unison and evaluate it on a multi-node GPU cluster with a real CXL memory pool. Compared to state-of-the-art weight transfer systems, Unison shortens the weight synchronization time by up to 4.0x with 400 Gbps RDMA and 5.2x with 200 Gbps RDMA on full weight synchronization, and by up to 7.8x and 109x on sparse weight synchronization.",
+  "url": "https://arxiv.org/abs/2612.18092",
+  "pdf_url": "https://arxiv.org/pdf/2612.18092",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "authors": [
+    "Xi Wang",
+    "Yizhuo Liang",
+    "Taeyoon Kim",
+    "Vinicius Petrucci",
+    "Felippe Vieira Zacarias",
+    "Myeongjae Jeon",
+    "Seo Jin Park",
+    "Dong Li"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [
+    "resource-disaggregation"
+  ],
+  "keyword_evidence": [
+    "memory pool",
+    "offloading"
+  ],
+  "score": 49,
+  "score_components": {
+    "relevance": 22,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: memory pool, offloading",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Reinforcement learning (RL) post-training of large language models runs a trainer and rollout workers on dedicated GPUs, so the rollout workers must obtain the updated weights after every update.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-15T04:42:03+00:00",
+  "featured_weeks": [
+    "2026-W51"
+  ],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.18092",
+      "url": "https://arxiv.org/abs/2612.18092"
+    }
+  ]
+}

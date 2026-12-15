@@ -39,7 +39,7 @@ Next-generation open radio access network (O-RAN) systems must improve energy ef
 ## 元数据
 
 - 作者：Lingyan Bao, Seong-Lyun Kim, Riku J\"antti, Jemin Lee
-- 发布：2026-12-10；更新：2026-12-10
+- 发布：2026-12-10；更新：2026-12-14
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

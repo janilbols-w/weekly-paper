@@ -1,5 +1,5 @@
 ---
-title: "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Compression"
+title: "MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity"
 description: "Long-context inference with large language models (LLMs) maintains a growing key-value (KV) cache that limits request concurrency, GPU-resident context length, and decode performance."
 ---
 
@@ -39,7 +39,7 @@ Long-context inference with large language models (LLMs) maintains a growing key
 ## 元数据
 
 - 作者：Sheng Qiang, Ruiwei Chen, Yinpeng Wu, Jinyu Gu, Zhichao Hua, Yubin Xia, Binyu Zang, Haibo Chen
-- 发布：2026-12-10；更新：2026-12-10
+- 发布：2026-12-10；更新：2026-12-14
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.17639",
+  "title": "Luxical 2.0: Upgraded Lexical-Dense Embeddings",
+  "abstract": "The release of Luxical introduced general-purpose lexical-dense text embedding models lightweight enough to run on commodity CPUs. Luxical showed that the flexibility of pretrained embeddings can be paired with the speed of lexical bag-of-ngrams models, and that distillation can transfer the semantic priors from large transformer embedding models to students operating on dramatically different featurizations of text. With Luxical 2.0 we upgrade the Luxical approach along three distinct axes -- software, architecture, and training -- and release a new open-weights model, Luxical-Two, generalized beyond the English-only domain of Luxical-One. On the software side, the luxical 2.0 release moves the stack onto a single PyTorch runtime for simpler checkpointing and native GPU support, while faster subword tokenization increases end-to-end CPU throughput by over 60%. On the architecture side, we introduce frequency-aware block-sparse n-gram embedding tables that more effectively allocate a fixed parameter budget -- assigning wider vectors to frequent n-grams while keeping co-occurring features separated before the dense network -- and tune the model's core shape parameters to substantially improve downstream quality. On the training side, we broaden the training data distribution across multilingual prose, source code, and technical text while ensembling four complementary teacher models for a higher-quality distillation signal. All code and model weights -- including luxical 2.0, Luxical-Two, and a fine-tuned programming language identification classifier -- are released under the Apache-2.0 license. Embedding Model: https://huggingface.co/DatologyAI/luxical-two Code LangID Classifier: https://huggingface.co/DatologyAI/luxical-two-code-langid Code: https://github.com/datologyai/luxical",
+  "url": "https://arxiv.org/abs/2612.17639",
+  "pdf_url": "https://arxiv.org/pdf/2612.17639",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "authors": [
+    "DatologyAI Team",
+    "Luke Merrick",
+    "Troy Dutton",
+    "Anshuman Suri"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.IR",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/datologyai/luxical",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distillation"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 5,
+    "practical_impact": 7,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distillation",
+    "no quantitative claim in metadata",
+    "code/artifact link detected"
+  ],
+  "summary_en": "The release of Luxical introduced general-purpose lexical-dense text embedding models lightweight enough to run on commodity CPUs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-15T04:42:03+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.17639",
+      "url": "https://arxiv.org/abs/2612.17639"
+    }
+  ]
+}

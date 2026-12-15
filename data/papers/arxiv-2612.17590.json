@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2612.17590",
+  "title": "BRACE: Distortion-Budgeted KV-Cache Communication and Repair for Efficient Multi-Agent LLM Serving",
+  "abstract": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed. Reusing those caches unchanged saves work but can change a receiver's answer under a different context. We present BRACE, built on a read-level distortion model that measures normalized, attention-weighted value error under cross-context KV reuse. We validate the model against executed repairs. Offline, BRACE trains a token scorer from sender-side statistics and fits a read-specific distortion predictor using context signatures and repair profiles. At runtime, it uses these estimates to choose text transfer or selective KV repair for each message read, minimizing estimated communication and recomputation cost under per-read and average predicted-distortion limits. In a Llama-3.1-8B debate, repairing only 10% of message tokens achieves 77.3% accuracy versus 77.7% with text prefill. In a loaded A100 prefill pool with the same model, BRACE raises peak SLO goodput by 1.73x against prefix-cached text and reduces p95 time to first token from 341 to 117 ms at 18.7 offered requests/s, a 66% reduction.",
+  "url": "https://arxiv.org/abs/2612.17590",
+  "pdf_url": "https://arxiv.org/pdf/2612.17590",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "authors": [
+    "Xiangchen Li",
+    "Falong Fan",
+    "Saeid Ghafouri",
+    "Farhana Amin",
+    "Mona Moghadampanah",
+    "Harpreet Dhillon",
+    "Dimitrios S. Nikolopoulos"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [
+    "serving-engine"
+  ],
+  "keyword_evidence": [
+    "kv-cache"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 5,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv-cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Multi-agent LLMs repeatedly prefill messages whose KV caches their senders have already computed.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-15T04:42:03+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.17590",
+      "url": "https://arxiv.org/abs/2612.17590"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+---
+title: "Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs"
+description: "Mixture-of-Experts (MoE) models offer substantial computational efficiency via sparse activation, but suffer from systematic over-activation."
+---
+
+**评分：44/100** · AI 基础设施 > 服务平台 > Gateway、路由与弹性
+
+[论文原文](https://arxiv.org/abs/2612.18209) · [PDF](https://arxiv.org/pdf/2612.18209)
+
+## 一句话摘要
+
+Mixture-of-Experts (MoE) models offer substantial computational efficiency via sparse activation, but suffer from systematic over-activation.
+
+## 为什么值得关注
+
+待编辑增强。
+
+## 摘要原文
+
+Mixture-of-Experts (MoE) models offer substantial computational efficiency via sparse activation, but suffer from systematic over-activation. Although fixed Top-K routing imposes a uniform compute budget, the predetermined K is often over-provisioned, leaving several selected experts to contribute negligibly to the final output. Existing training-free methods decide which experts to drop predominantly from the router's gating scores. We argue this signal is insufficient on its own: these scores are optimized for load balancing and stability, not to reflect how much each expert actually contributes to the output. A more faithful criterion is the marginal change in the output induced by skipping an expert, yet this quantity appears intractable, as it depends on the very expert output we seek to avoid computing. We propose CASE (Contribution-Aware Skipping of Experts), a plug-and-play method that estimates this marginal effect via a lightweight local approximation around the layer output. The estimator uses only quantities already available in the forward pass together with a lightweight surrogate for the expert evaluation. It yields an accurate per-activated-expert importance ranking while adding about 2\% of Full-$K$ expert-projection FLOPs, and is realized as a fused Triton kernel with negligible overhead. Requiring no training, calibration, or model modification, CASE skips 50\% of exact expert evaluations across 10 math, code, and reasoning benchmarks while retaining 99\% of full-model accuracy on most models, delivering up to 1.5x end-to-end throughput speedup.
+
+## 质量评分
+
+| 维度 | 得分 |
+|---|---:|
+| relevance | 12 |
+| novelty | 6 |
+| rigor | 9 |
+| practical impact | 12 |
+| reproducibility | 2 |
+| credibility | 3 |
+
+## 证据与限制
+
+- taxonomy keywords: load balancing
+- quantitative claim detected
+- no code link detected in metadata
+
+## 元数据
+
+- 作者：Zeliang Zong, Kai Zhang, Xin Fang, Qi Zhao, Yuchao Xu, Lixing Shen, Bo Huang, Wenming Tan, Ye Ren, Wenqi Ren, Jilin Hu
+- 发布：2026-12-14；更新：2026-12-14
+- 来源：arXiv RSS；Venue：未确认
+- 代码：未发现
+- 阅读深度：metadata

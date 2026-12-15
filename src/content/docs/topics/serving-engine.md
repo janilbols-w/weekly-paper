@@ -5,10 +5,14 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **192** 篇。
+累计收录 **196** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Premix: Towards Optimal Caching for Hybrid LLM Serving](../../papers/arxiv-2612.17776/) | 2026-12-14 | 45 |
+| [LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling](../../papers/arxiv-2612.17465/) | 2026-12-14 | 44 |
+| [CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching](../../papers/arxiv-2612.17357/) | 2026-12-14 | 43 |
+| [Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision](../../papers/arxiv-2612.18060/) | 2026-12-14 | 42 |
 | [SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse](../../papers/arxiv-2612.16000/) | 2026-12-10 | 43 |
 | [CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training](../../papers/arxiv-2612.16393/) | 2026-12-10 | 41 |
 | [Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving](../../papers/arxiv-2612.15982/) | 2026-12-10 | 40 |

@@ -1,0 +1,84 @@
+{
+  "id": "arxiv:2604.26779",
+  "title": "Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding",
+  "abstract": "Reinforcement learning (RL) post-training of frontier language models is increasingly bottlenecked by autoregressive rollout generation, and most rollout accelerators gain throughput by changing the sampling or optimization regime. We describe the design, implementation, and evaluation of speculative decoding as a lossless rollout accelerator in NeMo RL, an open-source RL post-training framework with a vLLM rollout engine and a Megatron learner. The integration works with both synchronous and asynchronous pipelines and supports EAGLE-3 draft heads, standalone draft models, and native multi-token-prediction (MTP) heads. In a reasoning post-training workload at 8B scale, speculative decoding speeds up rollout generation by up to 1.8$\\times$ and the overall RL step by up to 1.4$\\times$ without changing learning dynamics, and the gains carry over to a 30B mixture-of-experts policy. Our measurements show that acceptance length alone does not determine speedup, since standalone and $n$-gram drafts are slower than autoregressive decoding despite non-trivial acceptance lengths, and that under asynchronous RL speculative decoding shifts the optimal GPU allocation toward training, making the best speculative configuration up to 2.0$\\times$ faster than the best non-speculative one at a fixed GPU budget. Using a performance simulator, we project up to 2.2$\\times$ end-to-end training speedup at 235B scale.",
+  "url": "https://arxiv.org/abs/2604.26779",
+  "pdf_url": "https://arxiv.org/pdf/2604.26779",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "authors": [
+    "Hayate Iso",
+    "Tiyasa Mitra",
+    "Sudipta Mondal",
+    "Rasoul Shafipour",
+    "Venmugil Elango",
+    "Terry Kong",
+    "Yuki Huang",
+    "Seonjin Na",
+    "Izzy Putterman",
+    "Benjamin Chislett",
+    "Maor Ashkenazi",
+    "Joseph Guman",
+    "Gerald Shen",
+    "Tugrul Konuk",
+    "Ashwath Aithal",
+    "Ritika Borkar",
+    "Ran Zilberstein",
+    "Bita Rouhani"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "speculative-decoding",
+    "leaf": "Speculative Decoding",
+    "leaf_zh": "推测解码"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "speculative decoding"
+  ],
+  "score": 44,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: speculative decoding",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Reinforcement learning (RL) post-training of frontier language models is increasingly bottlenecked by autoregressive rollout generation, and most rollout accelerators gain throughput by changing the sampling or optimization regime.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-15T04:42:03+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2604.26779",
+      "url": "https://arxiv.org/abs/2604.26779"
+    }
+  ]
+}

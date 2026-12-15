@@ -5,10 +5,14 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **533** 篇。
+累计收录 **537** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](../../papers/arxiv-2612.17862/) | 2026-12-14 | 51 |
+| [Bias in Quantized MLLMs: Abstention Shifts and Output Instability](../../papers/arxiv-2612.18591/) | 2026-12-14 | 44 |
+| [Not All Linguistic Capabilities Degrade Equally Under Quantization](../../papers/arxiv-2612.17349/) | 2026-12-14 | 42 |
+| [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](../../papers/arxiv-2612.18699/) | 2026-12-14 | 38 |
 | [ASIQ: Adaptive-Scale Integer Quantization and FeFET-RRAM Computing-in-Memory Co-Design for Accurate Low-Bit Transformer Inference](../../papers/arxiv-2612.16186/) | 2026-12-10 | 46 |
 | [Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs](../../papers/arxiv-2609.09867/) | 2026-12-10 | 43 |
 | [Stand Alone, Improve Together: Distributed Error-Aware Collaborative Inference for Edge Large Language Models](../../papers/arxiv-2612.16026/) | 2026-12-10 | 38 |
@@ -51,7 +55,7 @@ description: "Quantization & Low Precision"
 | [jVMC 2.0: A modular and scalable library for neural quantum states](../../papers/arxiv-2611.41541/) | 2026-12-01 | 38 |
 | [WEAVE: Compressing State Changes Along Native Evolution in Linear Attention LLMs](../../papers/arxiv-2611.36893/) | 2026-11-30 | 49 |
 | [Diff4Diff: Differential Activation Quantization for Diffusion Transformers](../../papers/arxiv-2611.36272/) | 2026-11-30 | 46 |
-| [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architectures](../../papers/arxiv-2611.37751/) | 2026-11-30 | 45 |
+| [RTAQ: Reasoning Termination Aware Quantization for Mixture of Experts Architecture](../../papers/arxiv-2611.37751/) | 2026-11-30 | 45 |
 | [Quantization Everywhere with Rotated Fourier Surrogate](../../papers/arxiv-2612.00568/) | 2026-11-30 | 45 |
 | [LoRAP: Low-Rank Aggregation Prompting for Quantized Graph Neural Networks Training](../../papers/arxiv-2601.15079/) | 2026-11-30 | 44 |
 | [Does Positional Encoding Matter for Semantic ID-based Generative Recommendation?](../../papers/arxiv-2611.40349/) | 2026-11-30 | 42 |

@@ -5,10 +5,12 @@ description: "Gateway, Routing & Autoscaling"
 
 三级分类：**AI 基础设施 > 服务平台 > Gateway、路由与弹性**
 
-累计收录 **57** 篇。
+累计收录 **59** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router](../../papers/arxiv-2612.18311/) | 2026-12-14 | 49 |
+| [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](../../papers/arxiv-2612.18209/) | 2026-12-14 | 44 |
 | [CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants](../../papers/arxiv-2612.15189/) | 2026-12-10 | 39 |
 | [An AI-Native Multi-Agent Resource Provisioning Framework for Right-Sizing Agentic AI Workloads on Kubernetes](../../papers/arxiv-2612.08643/) | 2026-12-05 | 45 |
 | [xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference](../../papers/arxiv-2612.05145/) | 2026-12-03 | 52 |

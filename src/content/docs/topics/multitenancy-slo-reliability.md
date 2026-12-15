@@ -37,8 +37,8 @@ description: "Multi-tenancy, SLO & Reliability"
 | [Token Latency Fairness: Performance Isolation for Multi-Tenant LLM Serving](../../papers/arxiv-2609.18112/) | 2026-09-16 | 47 |
 | [DeepShare: Assurance-Driven Deep Learning Job Scheduling for Multi-Tenant Clusters](../../papers/arxiv-2609.16682/) | 2026-09-16 | 44 |
 | [SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling](../../papers/arxiv-2607.08565/) | 2026-09-15 | 43 |
+| [Efficient Vision-Language-Action Management and Serving for Robot Factories](../../papers/arxiv-2609.12075/) | 2026-09-14 | 44 |
 | [ETCInfer: An Energy-efficient Thermal-aware Cooling-joint Scheduler for LLM Inference in AI Datacenters](../../papers/arxiv-2609.15230/) | 2026-09-14 | 42 |
-| [Efficient Vision-Language-Action Management and Serving for Robot Factories](../../papers/arxiv-2609.12075/) | 2026-09-14 | 41 |
 | [HELIOS: Guardrailed LLM-Driven Evolution of Autonomous Resource Orchestration Policies for Multi-Cloud Distributed Systems](../../papers/arxiv-2609.09164/) | 2026-09-10 | 43 |
 | [Atlas: Optimizing Deployment of Compound AI Workflows on Heterogeneous Clusters](../../papers/arxiv-2609.04513/) | 2026-09-07 | 38 |
 | [Characterizing the Scalability and Performance of Large-Scale AI Training Under Multi-Tenancy](../../papers/arxiv-2609.00817/) | 2026-09-02 | 40 |

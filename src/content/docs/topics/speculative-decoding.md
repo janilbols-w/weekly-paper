@@ -5,10 +5,13 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **186** 篇。
+累计收录 **189** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Millrace: Efficient Pipelined Training for Speculative Decoding](../../papers/arxiv-2612.17468/) | 2026-12-14 | 44 |
+| [Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding](../../papers/arxiv-2604.26779/) | 2026-12-14 | 44 |
+| [Kafila: Serving Large Language Models on a Trusted Set of Heterogeneous Commodity Machines](../../papers/arxiv-2609.34045/) | 2026-12-14 | 41 |
 | [ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum](../../papers/arxiv-2612.13901/) | 2026-12-08 | 50 |
 | [cd1: Reinforcing Causal Diffusion Language Models with Exact Likelihood Policy Optimization over Contiguous Parallel Decoding](../../papers/arxiv-2612.11346/) | 2026-12-08 | 45 |
 | [Training-Free Correlation-Aware Parallel Decoding for Diffusion Language Models](../../papers/arxiv-2612.08309/) | 2026-12-08 | 43 |

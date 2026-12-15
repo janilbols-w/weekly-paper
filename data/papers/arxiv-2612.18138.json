@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.18138",
+  "title": "Budget-Constrained Pruning through a Bilevel Continuous Relaxation",
+  "abstract": "Structured pruning cuts the inference cost of a neural network by removing entire structures, such as neurons, convolutional filters, channels or attention heads. Choosing which structures to remove under a FLOP budget is a combinatorial problem: the number of subnetworks that fit the budget grows exponentially with network size. We study a bilevel continuous relaxation of this problem. Each structure carries a score in $[0,1]$, and the scores range over the budget polytope, the convex hull of the feasible binary masks. A single parameter couples the scores to the weights: it leaves a structure untouched when its score is one, and drives its weights to zero as the score approaches zero. Minimizing over the weights leaves a continuous objective on the polytope that lower-bounds the combinatorial problem at every value of the parameter. As the coupling grows the bound becomes tight and the minimizers concentrate on vertices, so the limit is a feasible binary mask. Inspired by this theory, we propose an algorithm, which anneals the coupling over a few iterations, at each step training the weights and moving the scores by a Frank--Wolfe step toward the feasible mask that keeps the structures with the highest importance per FLOP. The pruned network it returns meets the specified budget exactly. Across a range of architectures and datasets, and over a wide range of compression levels, our algorithm matches the strongest competing method under a matched training protocol, with its margin over existing pruners widening as compression increases.",
+  "url": "https://arxiv.org/abs/2612.18138",
+  "pdf_url": "https://arxiv.org/pdf/2612.18138",
+  "published": "2026-12-14",
+  "updated": "2026-12-14",
+  "authors": [
+    "Anant Mathur",
+    "Zdravko Botev",
+    "Sarat Babu Moka"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "stat.ML"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "pruning"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: pruning",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Structured pruning cuts the inference cost of a neural network by removing entire structures, such as neurons, convolutional filters, channels or attention heads.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-15T04:42:03+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.18138",
+      "url": "https://arxiv.org/abs/2612.18138"
+    }
+  ]
+}

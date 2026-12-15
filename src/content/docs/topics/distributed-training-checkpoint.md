@@ -5,10 +5,11 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **188** 篇。
+累计收录 **189** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy](../../papers/arxiv-2612.17505/) | 2026-12-14 | 44 |
 | [Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa](../../papers/arxiv-2612.16959/) | 2026-12-10 | 42 |
 | [How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns](../../papers/arxiv-2612.16910/) | 2026-12-10 | 42 |
 | [AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems](../../papers/arxiv-2612.17228/) | 2026-12-10 | 42 |

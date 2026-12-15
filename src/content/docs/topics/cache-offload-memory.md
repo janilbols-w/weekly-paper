@@ -5,10 +5,13 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **205** 篇。
+累计收录 **208** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool](../../papers/arxiv-2612.18092/) | 2026-12-14 | 49 |
+| [Fast Log-Domain Sinkhorn Optimal Transport with Warp-Level GPU Reductions](../../papers/arxiv-2605.00837/) | 2026-12-14 | 43 |
+| [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](../../papers/arxiv-2612.18459/) | 2026-12-14 | 40 |
 | [Octopus: Unlocking SSD Parallelism for Sparse KVCache Retrieval](../../papers/arxiv-2603.17803/) | 2026-12-10 | 52 |
 | [SPES: Memory-Efficient Decentralized Pretraining of Mixture-of-Experts Language Models](../../papers/arxiv-2602.11543/) | 2026-12-10 | 42 |
 | [Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference on a Single GPU](../../papers/arxiv-2612.17137/) | 2026-12-10 | 42 |
