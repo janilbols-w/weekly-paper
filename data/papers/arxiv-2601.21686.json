@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2601.21686",
+  "title": "AfterMath: KV Cache Compression Is More Than Attention Reconstruction",
+  "abstract": "Long sequences enlarge the key value (KV) cache in large language models (LLMs). Each decoding step reads this growing history. Leading low-rank methods reduce this cost by approximating the key and value projections. The resulting errors can propagate beyond attention through the residual connections and MLP. We introduce AfterMath, a post-training framework that reconstructs the output of each original decoder block. We use the same reconstruction loss to fit the compressed attention parameters at fixed ranks and decide which block updates to keep. Across five models from the Qwen3, Llama-3, and Phi-4 families, spanning different sizes and attention configurations, AfterMath lowers perplexity relative to the best state-of-the-art algorithm, PALU, on WikiText-2 and C4 at every tested budget. At half the cache, Qwen3-14B WikiText-2 perplexity is reduced from $21.90$ to $10.16$. On Qwen3-8B at $70\\%$ retention, fitting the decoder block's output lowers perplexity on both datasets compared with attention-output fitting under the same initialization, optimization budget, and acceptance rule. On RULER at 32K tokens, Qwen3-32B at $70\\%$ retention nearly matches the full-cache average ($89.82$ vs. $89.85$), gaining $6.17$ points over PALU.",
+  "url": "https://arxiv.org/abs/2601.21686",
+  "pdf_url": "https://arxiv.org/pdf/2601.21686",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Luca Benfenati",
+    "Matteo Risso",
+    "Michele Magno",
+    "Andrea Vannozzi",
+    "Ahmet Caner Y\\\"uz\\\"ug\\\"uler",
+    "Lukas Cavigelli",
+    "Daniele Jahier Pagliari",
+    "Alessio Burrello"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Long sequences enlarge the key value (KV) cache in large language models (LLMs).",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2601.21686",
+      "url": "https://arxiv.org/abs/2601.21686"
+    }
+  ]
+}

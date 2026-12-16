@@ -5,10 +5,28 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **964** 篇。
+累计收录 **982** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](../../papers/arxiv-2612.19204/) | 2026-12-15 | 48 |
+| [DP-OPD: Differentially Private On-Policy Distillation for Language Models](../../papers/arxiv-2604.04461/) | 2026-12-15 | 46 |
+| [Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models](../../papers/arxiv-2607.14552/) | 2026-12-15 | 46 |
+| [Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents](../../papers/arxiv-2612.22025/) | 2026-12-15 | 45 |
+| [IPD: Iterative-Prompt Distillation for Online Domain Adaptation](../../papers/arxiv-2612.10844/) | 2026-12-15 | 44 |
+| [FLEx: Learning from Few Verified Explanations through Prompting and Context Distillation](../../papers/arxiv-2601.04157/) | 2026-12-15 | 44 |
+| [Contrastive Reinforced Policy Optimization via Privileged Self-Distillation](../../papers/arxiv-2607.28026/) | 2026-12-15 | 43 |
+| [Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse](../../papers/arxiv-2612.20324/) | 2026-12-15 | 42 |
+| [The Cost of Pruning Looped Language Models](../../papers/arxiv-2612.20448/) | 2026-12-15 | 42 |
+| [MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery](../../papers/arxiv-2612.21466/) | 2026-12-15 | 42 |
+| [Delay-Aware Online Distillation Scheduling for Continual Adaptation of Edge LLMs](../../papers/arxiv-2612.19665/) | 2026-12-15 | 41 |
+| [Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication](../../papers/arxiv-2612.22645/) | 2026-12-15 | 40 |
+| [EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models](../../papers/arxiv-2612.20735/) | 2026-12-15 | 40 |
+| [Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models](../../papers/arxiv-2612.21229/) | 2026-12-15 | 40 |
+| [Bayesian-RUA: Posterior-Guided Epistemic Control Across Robot-Use Agents](../../papers/arxiv-2612.22791/) | 2026-12-15 | 40 |
+| [MIND: A Naturalistic Corpus of Longitudinal Dialogues for Mental State Inference about Non-Ideal Agents](../../papers/arxiv-2612.22303/) | 2026-12-15 | 39 |
+| [ECBind: Discrete Electron-Density Tokens for Protein-Ligand Binding Affinity](../../papers/arxiv-2505.19014/) | 2026-12-15 | 39 |
+| [Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation](../../papers/arxiv-2612.19098/) | 2026-12-15 | 38 |
 | [Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses](../../papers/arxiv-2612.18491/) | 2026-12-14 | 50 |
 | [EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations](../../papers/arxiv-2612.17597/) | 2026-12-14 | 43 |
 | [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](../../papers/arxiv-2612.17722/) | 2026-12-14 | 41 |

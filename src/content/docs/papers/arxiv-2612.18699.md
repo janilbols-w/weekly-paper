@@ -39,7 +39,7 @@ Scaling laws reliably predict pretraining loss of large language models (LLMs). 
 ## 元数据
 
 - 作者：Gennaro Gala, Johannes C. Thiele, Xin Wang
-- 发布：2026-12-14；更新：2026-12-14
+- 发布：2026-12-14；更新：2026-12-15
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

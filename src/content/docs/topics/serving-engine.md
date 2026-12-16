@@ -5,10 +5,15 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **196** 篇。
+累计收录 **201** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [BOLT-KV: Rethinking KV Movement in Confidential LLM Serving](../../papers/arxiv-2612.22447/) | 2026-12-15 | 46 |
+| [White-Box Model Serving at Scale](../../papers/arxiv-2612.21589/) | 2026-12-15 | 43 |
+| [ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints](../../papers/arxiv-2612.20654/) | 2026-12-15 | 41 |
+| [LoopServe: Efficient Serving of Looped Language Models at Loop-Step Granularity](../../papers/arxiv-2612.20507/) | 2026-12-15 | 41 |
+| [KVStripe: Load-Balanced Execution of Decode Attention in LLM Serving](../../papers/arxiv-2612.20395/) | 2026-12-15 | 38 |
 | [Premix: Towards Optimal Caching for Hybrid LLM Serving](../../papers/arxiv-2612.17776/) | 2026-12-14 | 45 |
 | [LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling](../../papers/arxiv-2612.17465/) | 2026-12-14 | 44 |
 | [CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching](../../papers/arxiv-2612.17357/) | 2026-12-14 | 43 |
@@ -19,7 +24,7 @@ description: "Serving Engines & Runtimes"
 | [Justitia: Fair and Efficient Scheduling of Task-parallel LLM Agents with Selective Pampering](../../papers/arxiv-2510.17015/) | 2026-12-10 | 38 |
 | [Two Birds, One Pass: Unified Prefill and Decode Routing for PD-Disaggregated LLM Serving](../../papers/arxiv-2612.14893/) | 2026-12-09 | 46 |
 | [TimelyRT: Compiling LLM Serving Engines with Explicit Time](../../papers/arxiv-2612.14413/) | 2026-12-09 | 45 |
-| [UnifiedKV: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](../../papers/arxiv-2612.15197/) | 2026-12-09 | 44 |
+| [UnifiedSparse: Cross-Phase KV Pooling for Disaggregated Sparse LLM Serving](../../papers/arxiv-2612.15197/) | 2026-12-09 | 44 |
 | [KFC: A Language and Compiler for Overlapping Compute and I/O on Hybrid HBM-HBF GPUs](../../papers/arxiv-2612.15049/) | 2026-12-09 | 38 |
 | [dLLMSlice: Elastic SM Partitioning and Layer-Preemptible Refresh for Diffusion LLM Serving](../../papers/arxiv-2612.13541/) | 2026-12-08 | 42 |
 | [RSInfer: Rethinking Inference Infrastructure When AI Agents Become the Systems Engineers](../../papers/arxiv-2612.05815/) | 2026-12-08 | 41 |

@@ -5,7 +5,7 @@ description: "Emerging workflows such as recursive self-improvement are driving 
 
 **评分：43/100** · AI 基础设施 > 服务平台 > Serving Engine 与 Runtime
 
-[论文原文](http://arxiv.org/abs/2612.16000v1) · [PDF](https://arxiv.org/pdf/2612.16000v1)
+[论文原文](https://arxiv.org/abs/2612.16000) · [PDF](https://arxiv.org/pdf/2612.16000)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ Emerging workflows such as recursive self-improvement are driving increasingly f
 ## 元数据
 
 - 作者：Rocky Wang, Yuetao Jiang, Bin Liang, Zijie Zhou, Hao Yin, Junping Zhao
-- 发布：2026-12-10；更新：2026-12-10
-- 来源：arXiv；Venue：未确认
+- 发布：2026-12-10；更新：2026-12-15
+- 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

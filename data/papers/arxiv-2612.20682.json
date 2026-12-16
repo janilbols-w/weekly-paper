@@ -1,0 +1,77 @@
+{
+  "id": "arxiv:2612.20682",
+  "title": "PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning",
+  "abstract": "Modern AI workloads often hit GPU power limits before reaching peak compute throughput or memory bandwidth, forcing the GPU to throttle its clock frequency. In this regime, a kernel with fewer cycles is not necessarily faster; performance depends on both cycle count and operating frequency. Existing deep learning compilers and kernel libraries, however, take a cycle-centric view and optimize for cycle count alone. While cycle count is set by the slowest hardware compute and memory pipeline, power draw, which determines frequency, aggregates activity across all pipelines. As a result, cycle-centric approaches cannot reason about both and often pick kernels that are faster on paper but slower in practice. We present PinBeat, a power-centric kernel optimization and execution system. Its cycle-power cost model accounts for cycle count alongside average and transient power draw, letting an analytical planner optimize for actual execution time without costly on-device autotuning. PinBeat decouples kernel scheduling from operator computation and hardware details, enabling the planner to generalize across operators and GPU generations. After planning, a dynamic in-kernel scheduler executes the chosen plan while adapting at runtime to each GPU instance's physical SM layout. Compared to state-of-the-art libraries and compilers on NVIDIA GB200 and Rubin GPUs, PinBeat improves operator performance by 1.28x on average (up to 5.55x) and reduces end-to-end prefill latency by 1.17x on average (up to 1.42x).",
+  "url": "https://arxiv.org/abs/2612.20682",
+  "pdf_url": "https://arxiv.org/pdf/2612.20682",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Ruofan Wu",
+    "Shangdao Li",
+    "Jae-Won Chung",
+    "Bhargava Gopireddy",
+    "Shlok Agarwal",
+    "Zephan Sanghani",
+    "Jeff J. Ma",
+    "Helen Ngo",
+    "Deepak Narayanan",
+    "Sachin Idgunji",
+    "Mosharaf Chowdhury"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "kernels-operators",
+    "leaf": "Kernels & Operator Fusion",
+    "leaf_zh": "Kernel 与算子融合"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kernel optimization"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 16,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kernel optimization",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Modern AI workloads often hit GPU power limits before reaching peak compute throughput or memory bandwidth, forcing the GPU to throttle its clock frequency.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.20682",
+      "url": "https://arxiv.org/abs/2612.20682"
+    }
+  ]
+}

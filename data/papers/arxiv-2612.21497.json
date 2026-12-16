@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.21497",
+  "title": "Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference",
+  "abstract": "Large language model (LLM) inference places high demands on memory capacity and bandwidth through model weights and the key-value (KV) cache. We present Page Parcels, a memory-system organization that stores these data in a compact, bit-exact form and reconstructs native FP8 or BF16 values before computation. A fixed-width exponent code, an outlier stream, and unchanged sign and mantissa fields provide the evaluated lossless codec. The architectural contribution is the organization around that codec: independently decodable, variable-size chunks; chunk-vector indexing; packing of parcels across physical-frame boundaries; and shared metadata for offline-recoded weights and dynamically generated KV entries. Where Linearly Compressed Pages uses fixed-size compressed cache-line slots, Page Parcels uses independently decodable chunks of variable physical length and packs their parcels across frame boundaries. The design targets read-only weights and write-once KV chunks and requires operating-system and allocation support while retaining native inference arithmetic and kernels. Across four LLMs, checkpoint and captured-KV analysis yields net footprints of 70.9-71.2% of native size for BF16 configurations and 84.4-88.2% for mixed-precision configurations with FP8 weights and BF16 KV data. Two-layer DRAM replay reports 24.7-28.7% lower BF16 traffic. Native-A100-calibrated roofline models project 1.26-1.40$\\times$ decode speedup for three models, conditional on sufficient decoder throughput. These projections establish potential under the modeled conditions; they are not measurements of an integrated Page Parcels system.",
+  "url": "https://arxiv.org/abs/2612.21497",
+  "pdf_url": "https://arxiv.org/pdf/2612.21497",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Maxwell Michalec",
+    "Swamit Tannu",
+    "Gurindar S. Sohi"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.AR",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large language model (LLM) inference places high demands on memory capacity and bandwidth through model weights and the key-value (KV) cache.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.21497",
+      "url": "https://arxiv.org/abs/2612.21497"
+    }
+  ]
+}

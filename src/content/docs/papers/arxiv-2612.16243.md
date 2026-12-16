@@ -5,7 +5,7 @@ description: "KV cache optimizations, i.e., methods that modify the shape, data 
 
 **评分：48/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
 
-[论文原文](http://arxiv.org/abs/2612.16243v1) · [PDF](https://arxiv.org/pdf/2612.16243v1)
+[论文原文](https://arxiv.org/abs/2612.16243) · [PDF](https://arxiv.org/pdf/2612.16243)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ KV cache optimizations, i.e., methods that modify the shape, data type, or conte
 ## 元数据
 
 - 作者：Yuyang Huang, Yuhan Liu, Rui Zhang, Junchen Jiang
-- 发布：2026-12-10；更新：2026-12-10
-- 来源：arXiv；Venue：未确认
+- 发布：2026-12-10；更新：2026-12-15
+- 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

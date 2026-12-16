@@ -39,7 +39,7 @@ As model sizes and context lengths grow, high-bandwidth flash (HBF) offers a pro
 ## 元数据
 
 - 作者：Taixin Li, Yuhan Que, Tianyu Liao, Zekai Chen, Xiangqi Dong, Yu Wang, Huazhong Yang, Xueqing Li
-- 发布：2026-12-02；更新：2026-12-03
+- 发布：2026-12-02；更新：2026-12-15
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2610.33719",
-  "title": "ZipFusion: Fusing Lossless KV Decompression with Attention for Efficient LLM Decoding",
-  "abstract": "The key-value (KV) cache places growing demands on GPU memory capacity and bandwidth as large language models serve longer contexts and more concurrent requests. Its footprint limits concurrency, while repeated KV reads during attention can make decoding memory-bandwidth bound. Prior lossless KV cache compression methods reduce transfers between devices but restore the uncompressed KV cache in GPU memory before attention. They therefore leave these repeated KV reads unchanged and require additional work and memory for decompression. We present ZipFusion, which enables attention to consume the losslessly compressed KV cache directly. ZipFusion co-designs the compression format and attention kernel to reduce the bytes read from GPU memory during attention. The kernel reconstructs the original values directly in registers using simple bit operations, avoiding a separate decompression pass and easing the memory-bandwidth bound. ZipFusion also reassigns memory freed by compression across layers to store additional KV cache. Its memory manager reserves space for ongoing generation and makes the remaining capacity available to new requests. We implement ZipFusion on top of FlashInfer and integrate it with SGLang. On an NVIDIA H100, ZipFusion achieves about 1.25x speedup over FlashInfer in decode attention. With 8K context, it improves model decode throughput by up to 26.3% over uncompressed SGLang under the same GPU memory budget. At each method's largest supported batch, it also delivers up to 2.76x the throughput of the best-performing lossless KV cache compression baseline.",
+  "title": "From Memory Savings to Decoding Speedups: Lossless Compression of LLM Weights and KV Cache",
+  "abstract": "Large language model (LLM) decoding is bottlenecked by memory capacity and bandwidth, which are largely consumed by model weights and the key-value (KV) cache. Lossless compression can shrink both without changing the output. Yet, we find that existing methods that mostly target consumer GPUs fall short of delivering decoding speedups on datacenter GPUs with high-bandwidth memory (HBM). Decompressing data in formats optimized for compression ratio requires more 32-bit integer operations per byte than datacenter GPUs can sustain at full HBM bandwidth, making decoding slower than without compression. In addition, the variable-size KV pages after compression break the fixed-size paging assumption that serving systems rely on to avoid fragmentation. We present ZipFusion, an LLM serving system that compresses both weights and the KV cache losslessly. Its unified Nibble encoding enables lightweight decompression within the GPU's integer throughput limit, allowing fused GEMM and attention kernels to decompress data on the fly and translate reduced memory traffic into proportional speedups. To preserve paging for the compressed KV cache, ZipFusion packs compressed KV pages into two-size slabs and shares slabs across layers via CUDA virtual memory. Evaluated across dense and mixture-of-experts (MoE) models on H100 and GB200 GPUs, ZipFusion compresses weights by $\\sim$25% and the KV cache by $\\sim$22% while preserving bit-exact outputs. It expands maximum batch size by up to 3.3$\\times$, improving peak decode throughput by up to 3.33$\\times$ and online SLO goodput by 2.6--13.7$\\times$ over uncompressed SGLang. Compared with the best-performing lossless compression baseline, ZipFusion achieves up to 3.91$\\times$ higher peak decode throughput.",
   "url": "https://arxiv.org/abs/2610.33719",
   "pdf_url": "https://arxiv.org/pdf/2610.33719",
   "published": "2026-10-27",
-  "updated": "2026-10-27",
+  "updated": "2026-12-15",
   "authors": [
     "Yuetao Chen",
     "Peng Wang",
@@ -35,30 +35,29 @@
   },
   "secondary_tags": [],
   "keyword_evidence": [
-    "attention kernel",
     "kv cache"
   ],
-  "score": 45,
+  "score": 46,
   "score_components": {
-    "relevance": 14,
+    "relevance": 16,
     "novelty": 5,
-    "rigor": 7,
-    "practical_impact": 14,
+    "rigor": 9,
+    "practical_impact": 11,
     "reproducibility": 2,
     "credibility": 3
   },
   "score_evidence": [
-    "taxonomy keywords: attention kernel, kv cache",
-    "quantitative claim detected",
+    "taxonomy keywords: kv cache",
+    "no quantitative claim in metadata",
     "no code link detected in metadata"
   ],
-  "summary_en": "The key-value (KV) cache places growing demands on GPU memory capacity and bandwidth as large language models serve longer contexts and more concurrent requests.",
+  "summary_en": "Large language model (LLM) decoding is bottlenecked by memory capacity and bandwidth, which are largely consumed by model weights and the key-value (KV) cache.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-10-27T04:44:55+00:00",
-  "last_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
   "featured_weeks": [],
   "source_records": [
     {

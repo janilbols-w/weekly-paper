@@ -39,7 +39,7 @@ Looped language models (LoopLMs) increase effective depth by repeatedly applying
 ## 元数据
 
 - 作者：Yucheng Zhang, Yuhang Zhou, Bo Peng, Yifan Wu, Zhuokai Zhao, Serena Li, Bruno Ribeiro, Lizhu Zhang, Mingyi Wang
-- 发布：2026-12-09；更新：2026-12-09
+- 发布：2026-12-09；更新：2026-12-15
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

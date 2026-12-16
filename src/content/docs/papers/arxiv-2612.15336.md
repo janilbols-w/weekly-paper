@@ -39,7 +39,7 @@ Weight pruning provides an effective means of deploying vision-language models (
 ## 元数据
 
 - 作者：Hanyun Cui, Fansen Meng, Yuan Meng, Yufeng Yao, Kangye Ji, Zhi Wang
-- 发布：2026-12-10；更新：2026-12-10
+- 发布：2026-12-10；更新：2026-12-15
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

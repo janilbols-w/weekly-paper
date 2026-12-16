@@ -1,0 +1,75 @@
+{
+  "id": "arxiv:2612.19180",
+  "title": "CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design",
+  "abstract": "Mixture-of-Experts Vision Transformers (MoE-ViTs) improve model capacity by sparsely routing tokens to selected experts, but the resulting dynamic token-to-expert assignment introduces irregular workloads that are difficult to execute efficiently on FPGA accelerators. Existing MoE optimization methods are largely developed for decoder-style Transformers, where expert invocation frequency is closely tied to off-chip loading cost. In contrast, encoder-style MoE-ViTs process tokens in parallel and exhibit a fundamentally different execution pattern, making frequency-driven optimization insufficient for jointly capturing quantization sensitivity and hardware cost. In this paper, we propose CoQMoE-FS, a full-stack FPGA acceleration framework for encoder-style MoE-ViTs. On the algorithm side, we build a reparameterization-based post-training quantization pipeline, introduce an expert-wise hybrid sensitivity metric for mixed-precision expert quantization, and further develop a confidence-aware dynamic Top-1/Top-2 routing policy. On the hardware side, we design an Expert-Centric Scheduling (ECS) strategy with a decoupled accelerator architecture, featuring expert-batched execution, fused streaming attention, and hardware-friendly low-bit execution support. As a complete co-designed system, under the MoE-ViT workload, CoQMoE-FS achieves up to 29.8 GOPS/W on U280 and 38.639 GOPS/W on ZCU102, delivering 1.54x-3.25x higher energy efficiency than GPU baselines and 7.99x over prior accelerators. On top of this full-stack baseline, the mixed-precision and dynamic-routing extensions further reduce the MoE workload by about 30% with less than 5% accuracy degradation. Our implementation will be open-sourced.",
+  "url": "https://arxiv.org/abs/2612.19180",
+  "pdf_url": "https://arxiv.org/pdf/2612.19180",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Jiale Dong",
+    "Wenqi Lou",
+    "Hao Wu",
+    "Zihao Wang",
+    "Zhendong Zheng",
+    "Teng Wang",
+    "Lei Gong",
+    "Chao Wang",
+    "Xuehai Zhou"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "energy-cost-thermal",
+    "leaf": "Energy, Cost & Thermal Efficiency",
+    "leaf_zh": "能耗、成本与散热"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "energy efficiency"
+  ],
+  "score": 44,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: energy efficiency",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Mixture-of-Experts Vision Transformers (MoE-ViTs) improve model capacity by sparsely routing tokens to selected experts, but the resulting dynamic token-to-expert assignment introduces irregular workloads that are difficult to execute efficiently on FPGA accelerators.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.19180",
+      "url": "https://arxiv.org/abs/2612.19180"
+    }
+  ]
+}

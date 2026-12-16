@@ -1,0 +1,76 @@
+{
+  "id": "arxiv:2612.20552",
+  "title": "Stage-Wise Deterministic Inference for Vision-Language-Action Models",
+  "abstract": "Batched inference improves the efficiency of vision-language-action (VLA) models in shared serving, parallel evaluation, and policy-learning rollouts. However, changes in batch context can affect tensor shapes and kernel selection, altering the order of floating-point accumulation. Action outputs can therefore differ even when request inputs and sampling noise remain fixed, leading to divergent robot trajectories and changes in task outcomes. To address this reproducibility issue, we propose stage-wise deterministic inference (Stage). Stage groups and pads requests at independently selected fixed widths for vision encoding, language encoding, and action generation, allowing each stage to balance batching efficiency and padding overhead. This organization supports autoregressive decoding, parallel regression, and iterative generation, and extends to dynamic batching with fixed stage widths and per-request noise. Experiments with four VLA models show that Stage maintains byte-identical action outputs across the tested batch contexts. Stage achieves 1.32 to 2.66x LLM-42 throughput at batch size 8 and 0.99 to 1.03x the throughput of the standard batched inference implementation (Native) with stage widths selected for the target batch size, while maintaining comparable task success rates in closed-loop evaluation.",
+  "url": "https://arxiv.org/abs/2612.20552",
+  "pdf_url": "https://arxiv.org/pdf/2612.20552",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Zhenyuan Zhou",
+    "Ao Zhou",
+    "Shiju Zhao",
+    "Yihan Xiao",
+    "Maocheng Zuo",
+    "Can Cheng",
+    "Zhe Wang",
+    "Xiaozheng Shen",
+    "Jianlei Yang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG",
+    "cs.RO"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "batching-scheduling",
+    "leaf": "Batching & Request Scheduling",
+    "leaf_zh": "Batching 与请求调度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "dynamic batching"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: dynamic batching",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Batched inference improves the efficiency of vision-language-action (VLA) models in shared serving, parallel evaluation, and policy-learning rollouts.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.20552",
+      "url": "https://arxiv.org/abs/2612.20552"
+    }
+  ]
+}

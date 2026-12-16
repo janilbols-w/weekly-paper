@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2612.19859",
+  "title": "BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs",
+  "abstract": "Large language models (LLMs) generate tokens autoregressively, making repeated weight reads from off-chip memory a bottleneck for decoding throughput on edge FPGAs. Speculative decoding can ease this bottleneck through parallel verification of candidate tokens, but autoregressive drafting still requires a separate forward pass for each candidate. We present BASIL (Bandwidth-Aware Speculative Inference for LLMs), which unifies prefill, DFlash-based parallel drafting, and target verification on shared token processing engines. By matching the speculative block size to on-chip token parallelism, BASIL reads each model's weights from DDR once per block. Deployment-aligned draft training further increases average acceptance length. At a peak DDR bandwidth of 19.2GB/s, BASIL achieves end-to-end decoding throughputs of 29.4tokens/s on KV260 and 40.1tokens/s on ZCU102 for Qwen3-4B, reaching up to 4.33x the weight-only autoregressive throughput bound.",
+  "url": "https://arxiv.org/abs/2612.19859",
+  "pdf_url": "https://arxiv.org/pdf/2612.19859",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Shaowei Gu",
+    "Qinyan Zhang",
+    "Xuerui Qiu",
+    "Jiabo Tong",
+    "Anjie Hu",
+    "Yu Shi",
+    "Yuanhe Tian",
+    "Mingqiang Huang",
+    "Guoqi Li"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "speculative-decoding",
+    "leaf": "Speculative Decoding",
+    "leaf_zh": "推测解码"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "speculative decoding"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: speculative decoding",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large language models (LLMs) generate tokens autoregressively, making repeated weight reads from off-chip memory a bottleneck for decoding throughput on edge FPGAs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.19859",
+      "url": "https://arxiv.org/abs/2612.19859"
+    }
+  ]
+}

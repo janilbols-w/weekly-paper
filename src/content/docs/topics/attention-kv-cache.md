@@ -5,10 +5,20 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **373** 篇。
+累计收录 **383** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches](../../papers/arxiv-2612.20134/) | 2026-12-15 | 52 |
+| [Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving](../../papers/arxiv-2612.22271/) | 2026-12-15 | 52 |
+| [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](../../papers/arxiv-2612.21580/) | 2026-12-15 | 50 |
+| [Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size](../../papers/arxiv-2612.19087/) | 2026-12-15 | 46 |
+| [DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving](../../papers/arxiv-2612.22714/) | 2026-12-15 | 46 |
+| [Do Linear Layers Really Remember? Disentangling Recurrent Memory from Softmax Free-Riding in Hybrid LLMs](../../papers/arxiv-2612.20573/) | 2026-12-15 | 41 |
+| [AfterMath: KV Cache Compression Is More Than Attention Reconstruction](../../papers/arxiv-2601.21686/) | 2026-12-15 | 41 |
+| [Codec-Gauge: Learning Compression-Friendly Gauges for Transformer KV Caches](../../papers/arxiv-2607.20538/) | 2026-12-15 | 39 |
+| [Clocked HRM: A Two-Timescale Hierarchical Reasoning Model](../../papers/arxiv-2612.20623/) | 2026-12-15 | 39 |
+| [KernelFuser: Automating Kernel Fusion with LLM Agents](../../papers/arxiv-2612.21258/) | 2026-12-15 | 38 |
 | [TailKeep: Query-Agnostic Visual KV-Cache Compression via Spectral-Tail Selection](../../papers/arxiv-2612.18394/) | 2026-12-14 | 51 |
 | [Evaluating Parallelism Strategies in LLM Inference via Performance Modeling and Benchmarking](../../papers/arxiv-2612.17570/) | 2026-12-14 | 48 |
 | [FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference](../../papers/arxiv-2612.17470/) | 2026-12-14 | 47 |
@@ -150,7 +160,7 @@ description: "Attention & KV Cache"
 | [ARK: Avoiding Routing Collisions for KV Cache Transfer in Disaggregated LLM Inference](../../papers/arxiv-2610.41160/) | 2026-11-02 | 40 |
 | [Subquadratic Attention with a Hierarchical Tree-Structured Indexer](../../papers/arxiv-2610.42112/) | 2026-11-02 | 38 |
 | [DCKV: Learned Transform Coding of the Prompt KV Cache in Hybrid Language Models](../../papers/arxiv-2610.36950/) | 2026-10-28 | 44 |
-| [ZipFusion: Fusing Lossless KV Decompression with Attention for Efficient LLM Decoding](../../papers/arxiv-2610.33719/) | 2026-10-27 | 45 |
+| [From Memory Savings to Decoding Speedups: Lossless Compression of LLM Weights and KV Cache](../../papers/arxiv-2610.33719/) | 2026-10-27 | 46 |
 | [MCF: A Memory- and Communication-Aware Co-Designed Framework for Long-Context LLM Inference](../../papers/arxiv-2610.34731/) | 2026-10-27 | 44 |
 | [Fast KVzip: Efficient and Accurate LLM Inference with Gated KV Eviction](../../papers/arxiv-2601.17668/) | 2026-10-27 | 38 |
 | [Gandalf: Flash Shall Not Die! Increasing Flash Storage Lifetime for KV Cache Offloading in LLM Serving](../../papers/arxiv-2610.30791/) | 2026-10-23 | 49 |
@@ -262,7 +272,7 @@ description: "Attention & KV Cache"
 | [MILO: Efficient Many-shot In-Context Learning with Block-wise Low-rank Compression](../../papers/arxiv-2609.29913/) | 2026-09-24 | 47 |
 | [Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs](../../papers/arxiv-2609.29382/) | 2026-09-24 | 38 |
 | [Canopy: Exploiting Piecewise Smooth Tree Priors for Multi-Fidelity Bandits](../../papers/arxiv-2609.30017/) | 2026-09-24 | 38 |
-| [DeltaS: Reading the Gated Linear Attention State for KV Cache Eviction in Streaming Video](../../papers/arxiv-2609.27470/) | 2026-09-23 | 50 |
+| [DeltaS: Reading the Gated Linear Attention State for KV Cache Eviction in Streaming Video](../../papers/arxiv-2609.27470/) | 2026-09-23 | 48 |
 | [PatchKV: Efficient KV Cache Recovery for Dynamically Edited LLM Contexts](../../papers/arxiv-2609.26219/) | 2026-09-23 | 43 |
 | [The KV Cache Working Set: Online Capacity Planning for LLM Inference Systems](../../papers/arxiv-2609.27746/) | 2026-09-23 | 42 |
 | [LatentPort: Beyond KV Cache - Cross-Model Transfer of Recurrent Memory in Hybrid Language Models: A 4B-to-9B Hybrid-State Handoff Without Target Prefix Replay](../../papers/arxiv-2609.25053/) | 2026-09-23 | 39 |

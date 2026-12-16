@@ -5,10 +5,11 @@ description: "Batching & Request Scheduling"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > Batching 与请求调度**
 
-累计收录 **12** 篇。
+累计收录 **13** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Stage-Wise Deterministic Inference for Vision-Language-Action Models](../../papers/arxiv-2612.20552/) | 2026-12-15 | 42 |
 | [ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation](../../papers/arxiv-2612.14428/) | 2026-12-10 | 39 |
 | [Hyperion: Hierarchical Scheduling for Parallel LLM Acceleration in Multi-tier Networks](../../papers/arxiv-2511.14450/) | 2026-11-24 | 43 |
 | [Scaling Shapley Energy Attribution to Large LLM Batches](../../papers/arxiv-2611.13802/) | 2026-11-11 | 41 |

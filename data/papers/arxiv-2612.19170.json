@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.19170",
+  "title": "Hardware Hallucinations: When Code Agents Fabricate Hardware Facts",
+  "abstract": "Code agents are increasingly used to generate architecture-specific code such as GPU kernels and SIMD implementations. However, their effectiveness is limited by the insufficient hardware knowledge encoded in foundation models. In these scenarios, foundation models frequently fabricate hardware properties when making hardware claims, while existing compiler- or unit-test-based approaches may fail to detect such errors, as incorrect hardware claims may neither violate compilation rules nor trigger observable failures under testing. Consequently, such claims are often discovered only after subsequent code generation has been built upon them, leading to costly but unnecessary token consumption during self-evolving repair. We observe that, unlike software bugs that require iterative refinement, hardware-related errors can be efficiently addressed through timely input of verified hardware knowledge into the claims. However, retrieval-augmented generation (RAG) is often triggered reactively after failures occur, and its queries can be guided by hallucinated assumptions, resulting in untimely and inefficient knowledge input. We first propose Hardware Hallucination, a systematic categorization of hardware-related agentic hallucinations, enabling efficient identification and retrieval of relevant hardware facts. Based on this, we propose Selective Fact Grounding (SFG), which monitors the agent workflow, selects high-risk hardware claims by measured risk, and injects verified hardware knowledge when it detects a conflict, reducing the erroneous claims that propagate into subsequent code and thereby reducing token consumption. Evaluations on Claude Code with multiple state-of-the-art foundation models show that SFG achieves up to 76.3% reduction of token consumption relative to test-and-fix, at comparable pass rates and with no significant speedup difference on jointly passed tasks.",
+  "url": "https://arxiv.org/abs/2612.19170",
+  "pdf_url": "https://arxiv.org/pdf/2612.19170",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Yongjie Qian",
+    "Ke Gao",
+    "Yize Wu",
+    "Ling Li"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "compiler-graph",
+    "leaf": "Compiler & Graph Optimization",
+    "leaf_zh": "编译器与计算图优化"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "code generation"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 7,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: code generation",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Code agents are increasingly used to generate architecture-specific code such as GPU kernels and SIMD implementations.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.19170",
+      "url": "https://arxiv.org/abs/2612.19170"
+    }
+  ]
+}

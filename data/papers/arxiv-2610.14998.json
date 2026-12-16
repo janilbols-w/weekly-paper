@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2610.14998",
+  "title": "Recurrent In-Context Learning for Tabular Foundation Models",
+  "abstract": "Tabular foundation models (TFMs) predict unlabeled rows via in-context learning, traditionally scaling by stacking distinct transformer layers, a design that tightly couples compute to model size. In this work, it we ask whether strong tabular performance requires unique parameters at every layer, or simply sufficient computational depth. We introduce Tab-Loop, an architecture that iteratively applies a small set of shared layers in a loop, re-injecting the encoded table at each step and using a single decoder to read out predictions at any depth. Across controlled scaling studies and real-world benchmarks, we find that performance is driven by computational depth rather than distinct parameter count: reducing distinct blocks from 12 to 1 at a fixed depth leaves held-out loss unchanged, while at frontier scale, Tab-Loop matches standard baselines on TabArena and TALENT with 62\\% fewer parameters. This recurrent design also unlocks practical inference gains, allowing models to run additional loops to improve accuracy without retraining, or use adaptive halting to cut average depth from 8 loops down to 3.3 with near-identical accuracy, all while reducing peak GPU memory and storage overhead. These results show that a tabular foundation model's size need not grow with the computation it performs, which makes inference-time depth a practical way to scale smaller models. We will release our models to support future research.",
+  "url": "https://arxiv.org/abs/2610.14998",
+  "pdf_url": "https://arxiv.org/pdf/2610.14998",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Tejas Vaidhya",
+    "Gaurav Sahu",
+    "Ishita Sanjay Hiremath",
+    "Irina Rish"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Tabular foundation models (TFMs) predict unlabeled rows via in-context learning, traditionally scaling by stacking distinct transformer layers, a design that tightly couples compute to model size.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2610.14998",
+      "url": "https://arxiv.org/abs/2610.14998"
+    }
+  ]
+}

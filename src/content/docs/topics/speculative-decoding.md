@@ -5,10 +5,19 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **189** 篇。
+累计收录 **198** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty](../../papers/arxiv-2612.20394/) | 2026-12-15 | 48 |
+| [WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding](../../papers/arxiv-2612.21876/) | 2026-12-15 | 46 |
+| [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](../../papers/arxiv-2612.19820/) | 2026-12-15 | 45 |
+| [Grammar-as-a-Drafter: More Tokens per Speculative Decoding Step on Grammar-Constrained Structured Outputs](../../papers/arxiv-2611.28349/) | 2026-12-15 | 45 |
+| [TRAIL: Trajectory-Retrieval-Augmented Speculative Inference for Efficient Vision-Language-Action Models](../../papers/arxiv-2603.17573/) | 2026-12-15 | 43 |
+| [Keep Feeding: Accelerating AI Agents via Rolling-Horizon Action Speculation](../../papers/arxiv-2612.20946/) | 2026-12-15 | 43 |
+| [Coherent Parallel Drafting for Speculative Decoding in Looped Language Models](../../papers/arxiv-2612.19421/) | 2026-12-15 | 41 |
+| [A Practical Investigation of Training-free Relaxed Speculative Decoding](../../papers/arxiv-2607.08690/) | 2026-12-15 | 40 |
+| [BASIL: Breaking the Autoregressive Bandwidth Limit with Co-Designed Speculative Inference on Edge FPGAs](../../papers/arxiv-2612.19859/) | 2026-12-15 | 39 |
 | [Millrace: Efficient Pipelined Training for Speculative Decoding](../../papers/arxiv-2612.17468/) | 2026-12-14 | 44 |
 | [Accelerating RL Post-Training Rollouts via System-Integrated Speculative Decoding](../../papers/arxiv-2604.26779/) | 2026-12-14 | 44 |
 | [Kafila: Serving Large Language Models on a Trusted Set of Heterogeneous Commodity Machines](../../papers/arxiv-2609.34045/) | 2026-12-14 | 41 |

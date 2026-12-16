@@ -1,0 +1,80 @@
+{
+  "id": "arxiv:2612.21875",
+  "title": "IterSim: Rethinking Training Simulation in the Agent Era",
+  "abstract": "In large-scale LLM training, every bit of GPU performance matters. Achieving high training performance increasingly requires labor-intensive optimizations at the kernel level. Coding agents are beginning to automate this process, but require frequent and inexpensive performance feedback. Training simulation can provide such feedback, yet existing simulators are designed primarily for configuration exploration rather than the continuous evaluation of evolving implementations. We present IterSim, a training simulator designed for agent-driven performance optimization. IterSim evaluates large-scale distributed training using a single physical GPU by emulating local kernel interactions, simulating remote GPU behavior, and adaptively reusing performance measurements across implementation changes. Across 35 training configurations on 32-256 H200 GPUs, IterSim achieves mean absolute percentage errors of 1.75% in step time and 0.66% in peak memory, using $126\\times$ fewer GPU-hours than a state-of-the-art training emulator. Given a kernel optimization task targeting $1.5\\times$ the original training throughput, a coding agent using IterSim reaches the target $7.24\\times$ faster and consumes $155.6\\times$ fewer GPU-hours than the same agent using a state-of-the-art simulator, with a final step-time prediction error of only 2.7% for the resulting implementation.",
+  "url": "https://arxiv.org/abs/2612.21875",
+  "pdf_url": "https://arxiv.org/pdf/2612.21875",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Yanru Li",
+    "Ting Sun",
+    "Xiaojie Huang",
+    "Zeyu Li",
+    "Junfeng Lin",
+    "Zongle Huang",
+    "Xingyi Li",
+    "Zhehao Lin",
+    "Guangrong He",
+    "ChonLam Lao",
+    "Mingyu Gao"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.AR",
+    "cs.DC",
+    "cs.LG",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distributed training"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distributed training",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "In large-scale LLM training, every bit of GPU performance matters.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.21875",
+      "url": "https://arxiv.org/abs/2612.21875"
+    }
+  ]
+}

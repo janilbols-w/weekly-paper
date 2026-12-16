@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2610.12737",
   "title": "Kernelized Parameter Sensitivity Atlases for Amortized Conditional Interpretability",
-  "abstract": "Gradient-based attribution provides input-specific information about model parameters, but computing it via backpropagation for many samples is expensive, while static importance scores discard input dependence. We derive KPSA (Kernelized Parameter Sensitivity Atlas) from a block decomposition of the empirical neural tangent kernel. It measures normalized parameter-group sensitivity, embeds those sources in an explicit query space, and uses a lightweight kernel to estimate sensitivities for unseen inputs. We derive bounds that separate finite-source from irreducible representation error and give margin-based top-$k$ recovery. This paper studies two interpretability applications. Firstly, KPSA identifies parameter groups with high susceptibility to perturbations across vision, forecasting, and protein-modeling setups. Across a fivefold range of parameter budgets ($0.02$-$0.1\\%$), its selected groups attain $39$-$85\\%$ of the perturbation susceptibility of a first-order backpropagation oracle. In vision and forecasting, these parameter groups form sparse sensitivity circuits that extend across depth and vary systematically with the input. Secondly, we use KPSA on an activation-attribution problem for MLP features in transformers. It retains $81\\%$ of the gap between a backpropagation oracle and a constant-sensitivity baseline on vision while increasing batched query-time throughput from 551 to 2,041 images/s and reducing peak GPU memory from 4.55 to 0.44GB. On the protein-modeling task, it recovers $68\\%$ of this gap. An ablation of KPSA's kernel aggregation shows that nearest-neighbor retrieval in KPSA space can remain competitive. The empirics show that compact kernel atlases can store useful input-dependent parameter sensitivity while amortizing repeated gradient attribution, a step toward scalable conditional interpretability. Code can be found at https://github.com/Axym-Labs/kpsa .",
+  "abstract": "Gradient-based attribution provides input-specific information about model parameters, but computing it via backpropagation for many samples is expensive, while static importance scores discard input dependence. We derive KPSA (Kernelized Parameter Sensitivity Atlas) from a block decomposition of the empirical neural tangent kernel. KPSA measures the normalized sensitivity of parameter groups for a functional on a fixed set of source inputs and estimates it for unseen inputs from their representation with a lightweight kernel. We derive bounds that separate finite-source from representation error and give margin-based top-$k$ recovery. In vision, forecasting, and protein models, the parameter groups KPSA selects attain much of the perturbation susceptibility of a first-order backpropagation oracle across a fivefold range of budgets, and in vision and forecasting they form sparse sensitivity circuits that extend across depth and vary systematically with the input. When KPSA localizes MLP features in transformers, it retains 82% of the gap between a backpropagation oracle and a constant-sensitivity baseline on vision and 68% on protein modeling, and on vision it raises batched query throughput 4.2x and lowers peak GPU memory 8.9x. An 800-image vision atlas still recovers 74% of the gap, and with 16 functionals sharing one query space, end-to-end throughput rises to 17x that of attribution. Parameter sensitivity can be estimated from a compact atlas instead of recomputed for every input, a step toward scalable conditional interpretability.",
   "url": "https://arxiv.org/abs/2610.12737",
   "pdf_url": "https://arxiv.org/pdf/2610.12737",
   "published": "2026-10-12",
-  "updated": "2026-11-17",
+  "updated": "2026-12-15",
   "authors": [
     "Davide Wiest",
     "Ahanaf Hasan Ariq",
@@ -38,18 +38,18 @@
   "keyword_evidence": [
     "gpu memory"
   ],
-  "score": 46,
+  "score": 47,
   "score_components": {
     "relevance": 12,
     "novelty": 6,
-    "rigor": 9,
-    "practical_impact": 9,
+    "rigor": 7,
+    "practical_impact": 12,
     "reproducibility": 7,
     "credibility": 3
   },
   "score_evidence": [
     "taxonomy keywords: gpu memory",
-    "no quantitative claim in metadata",
+    "quantitative claim detected",
     "code/artifact link detected"
   ],
   "summary_en": "Gradient-based attribution provides input-specific information about model parameters, but computing it via backpropagation for many samples is expensive, while static importance scores discard input dependence.",
@@ -58,7 +58,7 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-10-12T04:55:46+00:00",
-  "last_seen": "2026-12-15T04:42:03+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
   "featured_weeks": [],
   "source_records": [
     {

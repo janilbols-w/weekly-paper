@@ -1,0 +1,75 @@
+{
+  "id": "arxiv:2612.21969",
+  "title": "Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference",
+  "abstract": "Aggressive quantization and massively parallel tensor engines accelerate linear operations ((general matrix multiplication (GEMM)) in AI inference, increasing the relative importance of non-GEMM operators such as non-linearities. As the set of non-linear functions used in AI models keeps evolving, addressing this shifting bottleneck requires programmable solutions that retain both flexibility and acceleration. However, existing programmable solutions present limitations: some target a single function, others require control and status registers (CSRs) to configure execution, and those that do account for quantization derive their precision allocation empirically, per function and per model, without offering a transferable operator-level criterion. To close this gap, we propose a self-contained RISC-V vector (RVV) instruction set architecture (ISA) extension for seven non-linear primitives across FP32, BF16, and FP16, guided by precision targets set by the storage format for quantized inference and validated against a high-precision mpmath reference across multiple datatypes. We validate our approximations end-to-end on RoBERTa, DeiT-Tiny, and Qwen2-0.5B, where task-level accuracy loss stays under 1% compared to exact functions, while our ISA extension delivers 1.05x-3.45x speedup over optimized RVV software baselines. Energy and area costs lead the state-of-the-art for flexible non-linear function acceleration, achieving 2.4 pJ/Op in a 12 nm node and only 25 kGE area overhead per floating-point unit (FPU) by reusing existing FPU sub-units in parallel.",
+  "url": "https://arxiv.org/abs/2612.21969",
+  "pdf_url": "https://arxiv.org/pdf/2612.21969",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Danilo Cammarata",
+    "Francesco Murande",
+    "Hong Pang",
+    "Arpan Suravi Prasad",
+    "Angelo Garofalo",
+    "Luca Benini"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "quantization",
+    "quantized"
+  ],
+  "score": 50,
+  "score_components": {
+    "relevance": 18,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: quantization, quantized",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Aggressive quantization and massively parallel tensor engines accelerate linear operations ((general matrix multiplication (GEMM)) in AI inference, increasing the relative importance of non-GEMM operators such as non-linearities.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [
+    "2026-W51"
+  ],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.21969",
+      "url": "https://arxiv.org/abs/2612.21969"
+    }
+  ]
+}

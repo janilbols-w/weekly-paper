@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2607.13929",
+  "title": "VAIOM: Continuous-Input, Discrete-Output Decoder-Only Financial Sequence Modeling",
+  "abstract": "We introduce Vector-Input Autoregressive Inference for Ordinal-Return Modeling (VAIOM), a decoder-only Transformer for probabilistic next-return modeling on hourly foreign-exchange bars. Continuous multivariate event inputs preserve numerical structure, while a categorical distribution over the next volatility-normalized return bucket supports likelihood evaluation. The selected 0.9M Hybrid Continuous Input (HybridContIn) model combines continuous features with categorical asset metadata, a Mixture-of-Market-States (MoMS) return head, Gap, volatility-regime and Ordinal auxiliary objectives, and full-sequence supervision (FullSeq). Models and preprocessing are fitted before 2024, selected on 2024H2 Validation and evaluated without refitting on two 2025 Test periods. Across three training seeds, every VAIOM model outperforms Frequency, Markov, context-512 LightGBM and a task-adapted PatchTST in both Test halves. Mean gains over LightGBM512 are 0.0148 and 0.0308 bits per event, with positive synchronous cross-asset time-block intervals. A parameter-matched GRU is competitive. Field-matched three-seed experiments favor HybridContIn over discrete input by 0.0370 bits per event. FullSeq reaches a better observed Validation checkpoint with fewer optimizer steps than historical last-position references. Gap-only improves all three seeds; Ordinal and MoMS effects vary with configuration and seed, while the full auxiliary bundle is nearly tied with NoAux. Proper tail scores and zero-target sensitivity preserve the main predictive advantage. A capacity study favors the 0.9M model over the evaluated 5M and 15M alternatives.",
+  "url": "https://arxiv.org/abs/2607.13929",
+  "pdf_url": "https://arxiv.org/pdf/2607.13929",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "authors": [
+    "Yiming Ma",
+    "Xinyu Chen"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "q-fin.CP"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 11,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "We introduce Vector-Input Autoregressive Inference for Ordinal-Return Modeling (VAIOM), a decoder-only Transformer for probabilistic next-return modeling on hourly foreign-exchange bars.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-16T04:35:23+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2607.13929",
+      "url": "https://arxiv.org/abs/2607.13929"
+    }
+  ]
+}

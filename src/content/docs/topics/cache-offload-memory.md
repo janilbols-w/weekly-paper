@@ -5,10 +5,15 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **208** 篇。
+累计收录 **213** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](../../papers/arxiv-2612.22688/) | 2026-12-15 | 48 |
+| [Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits](../../papers/arxiv-2612.21735/) | 2026-12-15 | 47 |
+| [Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL](../../papers/arxiv-2612.21578/) | 2026-12-15 | 45 |
+| [Joint Token Selection and Resource Optimization for Communication-efficient Split Federated Fine-tuning in Edge Intelligence](../../papers/arxiv-2605.26120/) | 2026-12-15 | 42 |
+| [Recurrent In-Context Learning for Tabular Foundation Models](../../papers/arxiv-2610.14998/) | 2026-12-15 | 39 |
 | [Unison: Unifying Weight Synchronization and Weight Offloading for LLM RL Post-Training via CXL Memory Pool](../../papers/arxiv-2612.18092/) | 2026-12-14 | 49 |
 | [Fast Log-Domain Sinkhorn Optimal Transport with Warp-Level GPU Reductions](../../papers/arxiv-2605.00837/) | 2026-12-14 | 43 |
 | [From Heuristics to Graph Neural Networks: A Systematic Experimental Benchmark of Modularity-Based Graph Clustering](../../papers/arxiv-2612.18459/) | 2026-12-14 | 40 |
@@ -106,7 +111,7 @@ description: "Cache, Offload & Memory Management"
 | [Seeing at the Edge: Energy Characterization of Vision-Language Model Inference on Edge Platforms](../../papers/arxiv-2610.20136/) | 2026-10-14 | 39 |
 | [PAGE404: Breaking GPU Isolation Through Hardware-assisted Page Migration](../../papers/arxiv-2610.20962/) | 2026-10-14 | 38 |
 | [FastEEP: Fast Intra-Instance Elastic Scaling for Expert-Parallel MoE Serving](../../papers/arxiv-2610.18451/) | 2026-10-13 | 43 |
-| [Kernelized Parameter Sensitivity Atlases for Amortized Conditional Interpretability](../../papers/arxiv-2610.12737/) | 2026-10-12 | 46 |
+| [Kernelized Parameter Sensitivity Atlases for Amortized Conditional Interpretability](../../papers/arxiv-2610.12737/) | 2026-10-12 | 47 |
 | [LoongSage: A Production-Grade, High-Efficiency Agentic RL Framework for Frontier LLMs with Validated Recipes](../../papers/arxiv-2610.16352/) | 2026-10-12 | 40 |
 | [Ember: Making Unified Virtual Memory Practical for Discrete-Memory GPUs](../../papers/arxiv-2610.13408/) | 2026-10-12 | 39 |
 | [A Dependency-Aware Multi-GPU Training Framework for Temporal Graph Neural Networks](../../papers/arxiv-2610.15730/) | 2026-10-11 | 41 |

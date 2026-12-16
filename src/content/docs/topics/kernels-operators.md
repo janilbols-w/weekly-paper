@@ -5,10 +5,13 @@ description: "Kernels & Operator Fusion"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合**
 
-累计收录 **56** 篇。
+累计收录 **59** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models](../../papers/arxiv-2510.03760/) | 2026-12-15 | 47 |
+| [PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning](../../papers/arxiv-2612.20682/) | 2026-12-15 | 45 |
+| [PreMortem: Predicting the Payoff of Agentic Code Changes](../../papers/arxiv-2612.21234/) | 2026-12-15 | 41 |
 | [QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation](../../papers/arxiv-2612.18369/) | 2026-12-14 | 48 |
 | [From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM](../../papers/arxiv-2612.16993/) | 2026-12-10 | 43 |
 | [Beyond Speedups: Capability, Correctness, and Coverage in Agentic Kernel Generation](../../papers/arxiv-2612.15895/) | 2026-12-09 | 43 |

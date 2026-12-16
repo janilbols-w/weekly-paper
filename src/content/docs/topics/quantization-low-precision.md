@@ -5,10 +5,16 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **537** 篇。
+累计收录 **542** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference](../../papers/arxiv-2612.21969/) | 2026-12-15 | 50 |
+| [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](../../papers/arxiv-2612.21533/) | 2026-12-15 | 47 |
+| [Digit-Budget Quantization: Cheap Weights for Hardwired Language Models](../../papers/arxiv-2612.20748/) | 2026-12-15 | 45 |
+| [Fisher-Hessian Based Mixed-Format Quantization](../../papers/arxiv-2612.20546/) | 2026-12-15 | 44 |
+| [What It Costs to Remember: The Energy of Cached Context in LLM Agents](../../papers/arxiv-2612.20495/) | 2026-12-15 | 39 |
+| [Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics](../../papers/arxiv-2612.19091/) | 2026-12-15 | 39 |
 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](../../papers/arxiv-2612.17862/) | 2026-12-14 | 51 |
 | [Bias in Quantized MLLMs: Abstention Shifts and Output Instability](../../papers/arxiv-2612.18591/) | 2026-12-14 | 44 |
 | [Not All Linguistic Capabilities Degrade Equally Under Quantization](../../papers/arxiv-2612.17349/) | 2026-12-14 | 42 |
@@ -257,7 +263,6 @@ description: "Quantization & Low Precision"
 | [FidelityQ: Preserving Predictive Fidelity in Ultra-Low-Bit Language Model Quantization](../../papers/arxiv-2610.14934/) | 2026-10-10 | 45 |
 | [When Dynamic Scaling Fails: A Scale-State Feedback Governs Recurrent-State Quantization in Linear-Attention and SSM LLMs](../../papers/arxiv-2610.15139/) | 2026-10-10 | 41 |
 | [Is a 9B Decision Foundation Model Needed for Symptom-to-Disease Classification? Fine-Tuning Clef-Flash Against TF-IDF Baselines](../../papers/arxiv-2610.15029/) | 2026-10-10 | 38 |
-| [Evaluating Local Language Model Agents for Reproducible Data Engineering: An Empirical Software Engineering Study of Mobility Workflows](../../papers/arxiv-2610.11482/) | 2026-10-09 | 45 |
 | [When Lower Reconstruction Loss Hurts: Distributionally Robust Refinement for Low-Bit LLM Quantization](../../papers/arxiv-2610.11226/) | 2026-10-09 | 43 |
 | [Fair-GPTQ: Bias-Aware Quantization for Large Language Models](../../papers/arxiv-2509.15206/) | 2026-10-09 | 43 |
 | [Coverage-Aware Reasoning with Medical Tokens for Diagnosis Prediction](../../papers/arxiv-2610.10641/) | 2026-10-09 | 41 |

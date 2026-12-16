@@ -5,10 +5,11 @@ description: "Multi-tenancy, SLO & Reliability"
 
 三级分类：**AI 基础设施 > 服务平台 > 多租户、SLO 与可靠性**
 
-累计收录 **49** 篇。
+累计收录 **50** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?](../../papers/arxiv-2612.19471/) | 2026-12-15 | 38 |
 | [Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving](../../papers/arxiv-2612.16457/) | 2026-12-10 | 41 |
 | [RFold: Flexible ML Job placement by Co-adapting Job Shape and Cluster Topology](../../papers/arxiv-2612.16382/) | 2026-12-10 | 40 |
 | [Twinkle: A Composable Training-as-a-Service Infrastructure for Multi-Tenant Post-Training](../../papers/arxiv-2612.07153/) | 2026-12-07 | 45 |
@@ -52,8 +53,8 @@ description: "Multi-tenancy, SLO & Reliability"
 | [Benchmarking LLM-Guided Control-Plane Policies for Backend Fault Isolation in HAProxy](../../papers/arxiv-2608.10532/) | 2026-08-11 | 44 |
 | [Cascade: Exploiting SLO-Aware latency budget for fair and high goodput LLM inference serving](../../papers/arxiv-2608.06557/) | 2026-08-10 | 45 |
 | [SpecBox: Speculative Sandbox Scheduling for Efficient LLM Agent Serving](../../papers/arxiv-2607.23933/) | 2026-08-06 | 47 |
-| [Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving](../../papers/arxiv-2608.03579/) | 2026-08-05 | 46 |
 | [Separating Intelligence from Inference: A Standard for Edge-Native AI Computing](../../papers/arxiv-2608.02608/) | 2026-08-05 | 42 |
+| [Pin Once, Swap Light: Subspace-Aligned Centroid-Residual Training for Efficient Ultra-LoRA Serving](../../papers/arxiv-2608.03579/) | 2026-08-05 | 42 |
 | [AFD-Ledger: Deployment Provisioning for Attention--FFN Disaggregation](../../papers/arxiv-2608.04502/) | 2026-08-05 | 38 |
 | [Preserving Admission Responsibility in Multi-Tenant Large Language Model Prefix Caches](../../papers/arxiv-2608.01657/) | 2026-08-03 | 39 |
 | [Unleashing the Potential of Large Language Models: A Blueprint for Real-Time, Enterprise-Ready Deployments](../../papers/doi-10.1109-mc.2026.3664470/) | 2026-08-01 | 41 |

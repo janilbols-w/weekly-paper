@@ -5,10 +5,11 @@ description: "Energy, Cost & Thermal Efficiency"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 能耗、成本与散热**
 
-累计收录 **80** 篇。
+累计收录 **81** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design](../../papers/arxiv-2612.19180/) | 2026-12-15 | 44 |
 | [Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design](../../papers/arxiv-2612.17516/) | 2026-12-14 | 44 |
 | [EdgeEnergyBench Technical Report: Power-Trace Alignment and Energy-Efficiency Analysis for Heterogeneous Mobile SoCs](../../papers/arxiv-2612.13725/) | 2026-12-10 | 45 |
 | [Minute-Scale Forecasting of AI Data-Center Power and Cooling Load Using GPU-Level Telemetry](../../papers/arxiv-2612.15332/) | 2026-12-10 | 41 |

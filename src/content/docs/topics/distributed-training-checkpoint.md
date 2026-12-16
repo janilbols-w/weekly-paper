@@ -5,10 +5,22 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **189** 篇。
+累计收录 **201** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Lightweight Time-Frequency Vibration Sensing for Consumer Device Condition Monitoring](../../papers/arxiv-2610.13040/) | 2026-12-15 | 46 |
+| [D\'edale: Exploring Spatiotemporal DVFS for Concurrent Workloads on Power-Limited GPUs](../../papers/arxiv-2612.19598/) | 2026-12-15 | 44 |
+| [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](../../papers/arxiv-2612.22933/) | 2026-12-15 | 43 |
+| [ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning](../../papers/arxiv-2612.20311/) | 2026-12-15 | 41 |
+| [An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark](../../papers/arxiv-2612.20103/) | 2026-12-15 | 41 |
+| [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](../../papers/arxiv-2612.21497/) | 2026-12-15 | 40 |
+| [IterSim: Rethinking Training Simulation in the Agent Era](../../papers/arxiv-2612.21875/) | 2026-12-15 | 40 |
+| [VAIOM: Continuous-Input, Discrete-Output Decoder-Only Financial Sequence Modeling](../../papers/arxiv-2607.13929/) | 2026-12-15 | 39 |
+| [Humor Tax: Post-Training Improves LLM Humor But At What Cost?](../../papers/arxiv-2612.21459/) | 2026-12-15 | 39 |
+| [The Last Mile of Model Safety: Targeted Model Repair](../../papers/arxiv-2612.19057/) | 2026-12-15 | 38 |
+| [Computation-In-Transit with Programmable Integrated Photonics](../../papers/arxiv-2612.20444/) | 2026-12-15 | 38 |
+| [Checkpoint-selection strategies can strongly impact generalization and hyperparameter selection in molecular machine learning](../../papers/arxiv-2612.19174/) | 2026-12-15 | 38 |
 | [Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy](../../papers/arxiv-2612.17505/) | 2026-12-14 | 44 |
 | [Time-Series Foundation Models for Pre-Season Yield Forecasting in Data-Sparse Sub-Saharan Africa](../../papers/arxiv-2612.16959/) | 2026-12-10 | 42 |
 | [How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns](../../papers/arxiv-2612.16910/) | 2026-12-10 | 42 |

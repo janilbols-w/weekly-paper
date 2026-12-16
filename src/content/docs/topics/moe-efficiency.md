@@ -5,10 +5,12 @@ description: "MoE Efficiency"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化**
 
-累计收录 **49** 篇。
+累计收录 **51** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Enhancing RT-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition](../../papers/arxiv-2612.20065/) | 2026-12-15 | 45 |
+| [Dust: Small Open Models That Write 3D Assets as Code](../../papers/arxiv-2612.20963/) | 2026-12-15 | 40 |
 | [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](../../papers/arxiv-2612.18623/) | 2026-12-14 | 45 |
 | [Dual-Column Tensor Parallelism for MoE Inference](../../papers/arxiv-2612.16928/) | 2026-12-10 | 45 |
 | [DanceMoE: Collaborative MoE Inference at the Edge via Activation-Aware Expert Placement](../../papers/arxiv-2508.12851/) | 2026-12-08 | 55 |
