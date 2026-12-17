@@ -5,10 +5,14 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **383** 篇。
+累计收录 **387** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving](../../papers/arxiv-2612.22988/) | 2026-12-16 | 45 |
+| [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](../../papers/arxiv-2612.24686/) | 2026-12-16 | 43 |
+| [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](../../papers/arxiv-2612.24258/) | 2026-12-16 | 41 |
+| [HelixLoop: Scaling Looped Transformers with Loop Transition Blocks](../../papers/arxiv-2612.24497/) | 2026-12-16 | 39 |
 | [ScaleShift: Shifting Block Scales to Accelerate Decode Attention on NVFP4 KV Caches](../../papers/arxiv-2612.20134/) | 2026-12-15 | 52 |
 | [Plan Before You Deploy: Simulating KV-Cache Management in LLM Serving](../../papers/arxiv-2612.22271/) | 2026-12-15 | 52 |
 | [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](../../papers/arxiv-2612.21580/) | 2026-12-15 | 50 |

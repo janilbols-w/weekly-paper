@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.24905",
+  "title": "FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping",
+  "abstract": "This paper presents FlashFix, a failure recovery system for large-scale training that fails over to hot standbys instead of restarting the job. Existing systems reduce the cost of either checkpointing training state or restarting the training job. Yet each failure still leaves tens of thousands of GPUs stalled for minutes. FlashFix avoids both costs by keeping up-to-date training replicas on the standby nodes that operators already provision, and by failing over to them. To keep the replicas up to date, FlashFix uses SmartNICs to mirror reduced gradients to the standbys off the GPUs' critical path, so that each standby applies the same optimizer updates as the training nodes. A failure that interrupts a step, however, can leave the standby and the surviving nodes with inconsistent training state. FlashFix exploits the reversibility of optimizers such as Adam to undo the interrupted step and return all nodes to a consistent state. It hot-swaps the standby into the running job, repairing only the peer connections affected by the failure. Training thus resumes at full capacity without restoring a checkpoint or restarting the job. Across six vision and language models, FlashFix recovers from a failure in 0.4-14.1s, 3.2-38$\\times$ faster than existing systems, while adding less than 4% overhead to failure-free training.",
+  "url": "https://arxiv.org/abs/2612.24905",
+  "pdf_url": "https://arxiv.org/pdf/2612.24905",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "authors": [
+    "Gohar Irfan Chaudhry",
+    "Ankit Bhardwaj"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [
+    "fault-tolerance-elasticity"
+  ],
+  "keyword_evidence": [
+    "checkpoint",
+    "checkpointing",
+    "distributed training"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 20,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint, checkpointing, distributed training",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "This paper presents FlashFix, a failure recovery system for large-scale training that fails over to hot standbys instead of restarting the job.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-17T04:36:02+00:00",
+  "last_seen": "2026-12-17T04:36:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.24905",
+      "url": "https://arxiv.org/abs/2612.24905"
+    }
+  ]
+}

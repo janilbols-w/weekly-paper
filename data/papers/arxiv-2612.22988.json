@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.22988",
+  "title": "Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving",
+  "abstract": "Large Language Model (LLM) inference engines avoid redundant prompt computation by caching Key-Value (KV) activations across shared sequence prefixes. While prefix caching reduces latency on a single GPU instance, its hit rate drops when multiple workers sit behind a stateless load balancer. Because round-robin and least-connection proxies assign each HTTP request independently, a multi-turn request reaches the replica holding its prior KV cache with probability $P = 1/K$ across $K$ workers. In an 8-replica cluster, 87.5% of multi-turn requests miss the local cache, forcing the assigned GPU to recompute prior prompt tokens and increasing Time-To-First-Token (TTFT). We present Episod, an asynchronous reverse-proxy gateway in Rust that routes multi-turn requests to the replica holding their cached KV state. Episod hashes session identifiers (x-episod-session) or shared prompt prefixes onto a consistent hash ring of weighted virtual nodes. Under stable cluster membership, Episod maintains replica affinity ($P \\approx 1 - \\epsilon$) and uses health-checking circuit breakers to route around failed workers. In a 4-worker analytical model with a 4,096-token shared prefix and 512 tokens per turn, Episod raises prefix cache hit rates from 25.0% to 98.2%, reduces Turn 2 TTFT from 865 ms to 104 ms (-88.0%), and cuts prefill FLOPs by 75.9%. In live HTTP/SSE socket benchmarks against a local inference engine, Episod adds 1 ms of proxy latency while reducing Turn 2 and Turn 3 TTFT by 47.5% and 54.5%.",
+  "url": "https://arxiv.org/abs/2612.22988",
+  "pdf_url": "https://arxiv.org/pdf/2612.22988",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "authors": [
+    "Hemanth HM"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [
+    "serving-engine"
+  ],
+  "keyword_evidence": [
+    "kv cache",
+    "kv-cache",
+    "prefix caching"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 20,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache, kv-cache, prefix caching",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large Language Model (LLM) inference engines avoid redundant prompt computation by caching Key-Value (KV) activations across shared sequence prefixes.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-17T04:36:02+00:00",
+  "last_seen": "2026-12-17T04:36:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.22988",
+      "url": "https://arxiv.org/abs/2612.22988"
+    }
+  ]
+}

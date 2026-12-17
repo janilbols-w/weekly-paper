@@ -5,10 +5,15 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **982** 篇。
+累计收录 **985** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling](../../papers/arxiv-2612.23878/) | 2026-12-16 | 42 |
+| [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](../../papers/arxiv-2612.25139/) | 2026-12-16 | 42 |
+| [CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](../../papers/arxiv-2612.23219/) | 2026-12-16 | 41 |
+| [SPECTER3: Embeddings for Scientific Search and Patent Retrieval](../../papers/arxiv-2612.23488/) | 2026-12-16 | 39 |
+| [Likelihood-guided Regularization in Attention Based Models](../../papers/arxiv-2511.13221/) | 2026-12-16 | 39 |
 | [LuckySpec: Window-Aware Expert Pruning for Speculative Decoding in Sparse Mixture-of-Experts Models](../../papers/arxiv-2612.19204/) | 2026-12-15 | 48 |
 | [DP-OPD: Differentially Private On-Policy Distillation for Language Models](../../papers/arxiv-2604.04461/) | 2026-12-15 | 46 |
 | [Answer-Conditioned Chains of Thought Degrade Verifiable-Reasoning Distillation in Large Language Models](../../papers/arxiv-2607.14552/) | 2026-12-15 | 46 |
@@ -28,7 +33,7 @@ description: "Compression, Sparsity & Distillation"
 | [ECBind: Discrete Electron-Density Tokens for Protein-Ligand Binding Affinity](../../papers/arxiv-2505.19014/) | 2026-12-15 | 39 |
 | [Superposition and Dilution of Language-Model Watermarks under Multi-Teacher Distillation](../../papers/arxiv-2612.19098/) | 2026-12-15 | 38 |
 | [Elements to Blocks: Extending RISC-V Vector Memory Operations for Efficient Indexed-Block Accesses](../../papers/arxiv-2612.18491/) | 2026-12-14 | 50 |
-| [EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations](../../papers/arxiv-2612.17597/) | 2026-12-14 | 43 |
+| [EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents](../../papers/arxiv-2612.17597/) | 2026-12-14 | 43 |
 | [The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient](../../papers/arxiv-2612.17722/) | 2026-12-14 | 41 |
 | [Budget-Constrained Pruning through a Bilevel Continuous Relaxation](../../papers/arxiv-2612.18138/) | 2026-12-14 | 41 |
 | [Luxical 2.0: Upgraded Lexical-Dense Embeddings](../../papers/arxiv-2612.17639/) | 2026-12-14 | 40 |
@@ -380,7 +385,6 @@ description: "Compression, Sparsity & Distillation"
 | [Locking Pretrained Weights via Deep Low-Rank Residual Distillation](../../papers/arxiv-2605.10777/) | 2026-10-16 | 42 |
 | [LLMR: Knowledge Distillation with a Large Language Model-Induced Reward](../../papers/arxiv-2409.12500/) | 2026-10-16 | 42 |
 | [Enhancing Knowledge Density via Hierarchical Context Pruning for Retrieval-Augmented Repository-Level Code Completion](../../papers/arxiv-2508.10068/) | 2026-10-16 | 42 |
-| [GSM: Efficient Language Modeling with Shared Global State](../../papers/arxiv-2609.33465/) | 2026-10-16 | 41 |
 | [Do As I Do, Not As I Say: On-Policy Distillation Inherits the Teacher in Vision-Language Models](../../papers/arxiv-2610.20989/) | 2026-10-16 | 41 |
 | [Calibration Language Shapes Block-Influence Pruning in Multilingual Language Models](../../papers/arxiv-2610.21383/) | 2026-10-16 | 38 |
 | [PSA: A Pruning-Friendly Sparse-Aware Accelerator for Efficient Sparse Convolution in SNNs](../../papers/arxiv-2610.21313/) | 2026-10-15 | 51 |
@@ -986,7 +990,6 @@ description: "Compression, Sparsity & Distillation"
 | [DiffusionGemma Technical Report](../../papers/arxiv-2608.00146/) | 2026-08-04 | 38 |
 | [ET-Prune: Evidence-Aware Dynamic Budgeting for Visual Token Pruning in Text-Rich MLLMs](../../papers/arxiv-2608.01979/) | 2026-08-03 | 47 |
 | [Self-Improving Large Language Models via Progressive Experience Evolution](../../papers/arxiv-2608.02139/) | 2026-08-03 | 45 |
-| [OPTD: On-Policy Transition Distillation with Consistency-Guided Adaptive Compression for Few-Step Diffusion Language Models](../../papers/arxiv-2608.02942/) | 2026-08-03 | 43 |
 | [DAVET: Denoising-Aware Visual Evidence Trajectory Allocation for Diffusion Vision-Language Models](../../papers/arxiv-2608.01821/) | 2026-08-03 | 40 |
 | [ATFlash: Per-RoPE-Wavelength Attention Windows for Compute/Memory-Efficient LLM Inference](../../papers/arxiv-2608.02947/) | 2026-08-03 | 39 |
 | [CRISP: Critical Step Perception for Training Efficient Deep Search Agents](../../papers/arxiv-2608.01867/) | 2026-08-03 | 38 |

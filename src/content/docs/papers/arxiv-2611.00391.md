@@ -39,7 +39,7 @@ Key-value (KV) caches impose substantial memory pressure on large language model
 ## 元数据
 
 - 作者：Jiakun Fan, Han Meng, Yuxuan Xia, Hao Mark Chen, Dong Li, Dimitrios S. Nikolopoulos
-- 发布：2026-11-03；更新：2026-11-03
+- 发布：2026-11-03；更新：2026-12-16
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

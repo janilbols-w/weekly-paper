@@ -5,10 +5,14 @@ description: "Observability & Benchmarking"
 
 三级分类：**AI 基础设施 > 服务平台 > 可观测性与 Benchmark**
 
-累计收录 **49** 篇。
+累计收录 **53** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection](../../papers/arxiv-2612.24386/) | 2026-12-16 | 42 |
+| [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](../../papers/arxiv-2602.17954/) | 2026-12-16 | 42 |
+| [SIEVE: Scalable Interpretability & EValuation Engine](../../papers/arxiv-2612.24307/) | 2026-12-16 | 39 |
+| [Activation-Steered Personas in Task-Oriented LLM Agent Simulations](../../papers/arxiv-2612.25072/) | 2026-12-16 | 38 |
 | [Enabling Performant and Flexible Model-Internal Observability for LLM Inference](../../papers/arxiv-2605.11093/) | 2026-12-10 | 49 |
 | [MGraph: A Multi-Level Graph-Based System for Observing, Diagnosing, and Simulating Large-Scale LLM Training](../../papers/arxiv-2612.11421/) | 2026-12-08 | 38 |
 | [UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments](../../papers/arxiv-2612.07105/) | 2026-12-07 | 38 |

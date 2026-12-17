@@ -5,10 +5,17 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **213** 篇。
+累计收录 **220** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM](../../papers/arxiv-2612.24477/) | 2026-12-16 | 48 |
+| [A Multi-Node Performance Evaluation of Shared Edge AI Inference](../../papers/arxiv-2612.24451/) | 2026-12-16 | 46 |
+| [Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory](../../papers/arxiv-2612.24831/) | 2026-12-16 | 44 |
+| [CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems](../../papers/arxiv-2612.24197/) | 2026-12-16 | 44 |
+| [PACE: PCIe Arbitration for Co-located GPU Execution](../../papers/arxiv-2612.23957/) | 2026-12-16 | 43 |
+| [CoKV: Accelerating Multi-Agent Serving with KV Page Ownership](../../papers/arxiv-2612.23532/) | 2026-12-16 | 42 |
+| [Payoff-Lifted Physics-Informed Deep Operator Networks for Option Pricing under Jump-Diffusion and Stochastic-Volatility Models](../../papers/arxiv-2612.23744/) | 2026-12-16 | 39 |
 | [Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading](../../papers/arxiv-2612.22688/) | 2026-12-15 | 48 |
 | [Virtualizing Long-Context KV Caches with Multipole Far-Field Approximations: Zero-Sync GPU-LRU Offloading Beyond VRAM Limits](../../papers/arxiv-2612.21735/) | 2026-12-15 | 47 |
 | [Mooring: Scaling AI Agent Sandboxing with Memory Tiering and Pooling over CXL](../../papers/arxiv-2612.21578/) | 2026-12-15 | 45 |

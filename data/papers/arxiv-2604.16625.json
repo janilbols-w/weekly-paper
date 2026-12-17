@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2604.16625",
   "title": "AdaExplore: Failure-Driven Adaptation and Diversity-Preserving Search for Efficient Kernel Generation",
-  "abstract": "Recent large language model (LLM) agents have shown promise in using execution feedback for test-time adaptation. However, robust self-improvement remains far from solved: most approaches still treat each problem instance independently, without accumulating reusable knowledge. This limitation is particularly pronounced in domain-specific languages such as Triton, which are underrepresented in LLM pretraining data. Their strict constraints and non-linear optimization landscape further make naive generation and local refinement unreliable. We propose AdaExplore, an agent framework that enables self-improvement via accumulated execution feedback for performance-critical kernel code generation through two complementary stages: failure-driven adaptation and diversity-preserving search, jointly improving correctness and optimization performance without additional fine-tuning or external knowledge. In the adaptation stage, the agent synthesizes tasks and converts recurring failures into a reusable memory of validity rules, helping subsequent generations remain within the feasible set. In the search stage, the agent organizes candidate kernels as a tree and alternates between small local refinements and larger structural regeneration, allowing it to explore the optimization landscape beyond local optima. Experiments on kernel runtime optimization benchmarks validate these gains: AdaExplore achieves 3.11x and 1.62x speedups on KernelBench Level-2 and Level-3, respectively, within 100 steps, and continues to improve with additional computation.",
+  "abstract": "Recent large language model (LLM) agents have shown promise in using execution feedback for test-time adaptation. However, robust self-improvement remains far from solved: most approaches still treat each problem instance independently, without accumulating reusable knowledge. This limitation is particularly pronounced in domain-specific languages such as Triton, which are underrepresented in LLM pretraining data. Their strict constraints and non-linear optimization landscape further make naive generation and local refinement unreliable. We propose AdaExplore, an agent framework that enables self-improvement via accumulated execution feedback for performance-critical kernel code generation through two complementary stages: failure-driven adaptation and diversity-preserving search, jointly improving correctness and optimization performance without additional fine-tuning or external knowledge. In the adaptation stage, the agent synthesizes tasks and converts recurring failures into a reusable memory of validity rules, helping subsequent generations remain within the feasible set. In the search stage, the agent organizes candidate kernels as a tree and alternates between small local refinements and larger structural regeneration, allowing it to explore the optimization landscape beyond local optima. Experiments on kernel runtime optimization benchmarks validate these gains: AdaExplore achieves $2.90 \\pm 0.22\\times$ and $1.70 \\pm 0.16\\times$ mean speedups over three runs on KernelBench Level-2 and Level-3, respectively, within 100 steps and using GPT-5-mini, and continues to improve with additional computation. Our implementation is publicly available at https://github.com/StigLidu/AdaExplore.",
   "url": "https://arxiv.org/abs/2604.16625",
   "pdf_url": "https://arxiv.org/pdf/2604.16625",
   "published": "2026-09-09",
-  "updated": "2026-09-09",
+  "updated": "2026-12-16",
   "authors": [
     "Weihua Du",
     "Jingming Zhuo",
@@ -31,7 +31,7 @@
   "venue": "",
   "journal_ref": "",
   "comment": "",
-  "code_url": "",
+  "code_url": "https://github.com/StigLidu/AdaExplore",
   "primary_category": {
     "domain_id": "efficient-inference",
     "domain": "LLM Efficient Inference",
@@ -47,19 +47,19 @@
   "keyword_evidence": [
     "kernel generation"
   ],
-  "score": 48,
+  "score": 50,
   "score_components": {
     "relevance": 16,
     "novelty": 6,
     "rigor": 9,
-    "practical_impact": 12,
-    "reproducibility": 2,
+    "practical_impact": 9,
+    "reproducibility": 7,
     "credibility": 3
   },
   "score_evidence": [
     "taxonomy keywords: kernel generation",
-    "quantitative claim detected",
-    "no code link detected in metadata"
+    "no quantitative claim in metadata",
+    "code/artifact link detected"
   ],
   "summary_en": "Recent large language model (LLM) agents have shown promise in using execution feedback for test-time adaptation.",
   "summary_zh": "",
@@ -67,7 +67,7 @@
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-09-09T04:40:54+00:00",
-  "last_seen": "2026-12-16T04:35:23+00:00",
+  "last_seen": "2026-12-17T04:36:02+00:00",
   "featured_weeks": [],
   "source_records": [
     {

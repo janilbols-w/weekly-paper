@@ -39,7 +39,7 @@ LLM scheduling is critical to serving, yet how well existing designs fit agentic
 ## 元数据
 
 - 作者：Jiahao Wang, Kaizhan Lin, Kaixi Zhang, Jinbo Han, Xingda Wei, Sijie Shen, Chenguang Fang, Wenyuan Yu, Rong Chen, Haibo Chen
-- 发布：2026-09-15；更新：2026-12-15
+- 发布：2026-09-15；更新：2026-12-16
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

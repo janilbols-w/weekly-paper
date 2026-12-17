@@ -1,5 +1,5 @@
 ---
-title: "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations"
+title: "EfficientJev: Data-Free Typed Decision Acceleration with Binary Balanced Permutations for LLM Agents"
 description: "Typed decisions have emerged for large language model agents to make frequent decisions efficiently in dynamically changing contexts."
 ---
 
@@ -39,7 +39,7 @@ Typed decisions have emerged for large language model agents to make frequent de
 ## 元数据
 
 - 作者：Hyesung Jeon, Horia Margarit, Khushi Gupta, Jinwon Lee, Jae-Joon Kim
-- 发布：2026-12-14；更新：2026-12-14
+- 发布：2026-12-14；更新：2026-12-16
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

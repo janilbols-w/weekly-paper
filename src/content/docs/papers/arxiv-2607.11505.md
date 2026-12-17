@@ -39,7 +39,7 @@ Reward-based reinforcement learning (RL) improves large language models but incu
 ## 元数据
 
 - 作者：Daocheng Fu, Rong Wu, Yu Yang, Jianbiao Mei, Licheng Wen, Pinlong Cai, Xuemeng Yang, Yong Liu, Botian Shi, Yu Qiao
-- 发布：2026-08-11；更新：2026-11-17
+- 发布：2026-08-11；更新：2026-12-16
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

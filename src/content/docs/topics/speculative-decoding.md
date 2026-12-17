@@ -5,10 +5,12 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **198** 篇。
+累计收录 **200** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SpeCo: Unifying Draft Model Training for Speculative Decoding](../../papers/arxiv-2612.23918/) | 2026-12-16 | 58 |
+| [Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding](../../papers/arxiv-2612.23699/) | 2026-12-16 | 40 |
 | [SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty](../../papers/arxiv-2612.20394/) | 2026-12-15 | 48 |
 | [WETAP: Width-Entropy-Aware Token Tree with Probability-Depth Pruning for LLM Speculative Decoding](../../papers/arxiv-2612.21876/) | 2026-12-15 | 46 |
 | [SpecSched: A Coordinated Speculative Decoding Control Plane for Multi-Agent Workflows on Edge GPUs](../../papers/arxiv-2612.19820/) | 2026-12-15 | 45 |

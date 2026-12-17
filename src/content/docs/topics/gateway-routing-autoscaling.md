@@ -5,10 +5,11 @@ description: "Gateway, Routing & Autoscaling"
 
 三级分类：**AI 基础设施 > 服务平台 > Gateway、路由与弹性**
 
-累计收录 **59** 篇。
+累计收录 **60** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving](../../papers/arxiv-2612.23026/) | 2026-12-16 | 45 |
 | [Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router](../../papers/arxiv-2612.18311/) | 2026-12-14 | 49 |
 | [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](../../papers/arxiv-2612.18209/) | 2026-12-14 | 44 |
 | [CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants](../../papers/arxiv-2612.15189/) | 2026-12-10 | 39 |

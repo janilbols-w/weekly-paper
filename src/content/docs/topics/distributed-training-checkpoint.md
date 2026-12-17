@@ -5,10 +5,14 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **201** 篇。
+累计收录 **205** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra](../../papers/arxiv-2612.23572/) | 2026-12-16 | 42 |
+| [FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping](../../papers/arxiv-2612.24905/) | 2026-12-16 | 42 |
+| [How Far Must Gradients Travel in Fast-Weight Language Models?](../../papers/arxiv-2612.23341/) | 2026-12-16 | 40 |
+| [Obliviousness is Bliss](../../papers/arxiv-2612.24123/) | 2026-12-16 | 39 |
 | [Lightweight Time-Frequency Vibration Sensing for Consumer Device Condition Monitoring](../../papers/arxiv-2610.13040/) | 2026-12-15 | 46 |
 | [D\'edale: Exploring Spatiotemporal DVFS for Concurrent Workloads on Power-Limited GPUs](../../papers/arxiv-2612.19598/) | 2026-12-15 | 44 |
 | [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](../../papers/arxiv-2612.22933/) | 2026-12-15 | 43 |

@@ -5,10 +5,13 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **148** 篇。
+累计收录 **150** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [EDMA: An On-device Dynamic Neural Network Mapping Engine for Extreme-edge Accelerators](../../papers/arxiv-2612.23110/) | 2026-12-16 | 45 |
+| [Dato: A Task-Based Programming Model for Dataflow Accelerators](../../papers/arxiv-2509.06794/) | 2026-12-16 | 43 |
+| [Measure Once, Search Anywhere: Cross-GPU Energy Prediction for Sustainable Model Design](../../papers/arxiv-2612.22986/) | 2026-12-16 | 38 |
 | [VFA: Variance-Feedback Accelerator](../../papers/arxiv-2612.14865/) | 2026-12-09 | 44 |
 | [HetRL: Efficient Reinforcement Learning for LLMs across Heterogeneous Accelerators and Networks](../../papers/arxiv-2512.12476/) | 2026-12-09 | 43 |
 | [Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters](../../papers/arxiv-2612.15798/) | 2026-12-09 | 42 |
@@ -32,7 +35,6 @@ description: "Hardware-aware & Edge Inference"
 | [Exploring Runtime-Configurable Piecewise Linear Function Interpolation for FPGA-Based LLM Hardware Acceleration](../../papers/arxiv-2611.40175/) | 2026-11-29 | 40 |
 | [Efficient Scheduling Exploration for Secure DNN Accelerators](../../papers/arxiv-2611.39711/) | 2026-11-29 | 40 |
 | [VeSGA: Microsecond, Microjoule Hyperdimensional Graph Classification through Algorithm-Hardware Co-Design](../../papers/arxiv-2611.38453/) | 2026-11-28 | 43 |
-| [VeriSegue: Local RL and Cloud LLM Collaborative Verification Across RISC-V Processors and AI Accelerators](../../papers/arxiv-2611.38811/) | 2026-11-28 | 41 |
 | [A Vector Metadata-Residency Subsystem for Grouped-Query Attention on FPGA Accelerators](../../papers/arxiv-2611.38777/) | 2026-11-28 | 38 |
 | [OpenWoud: Vendor-Unlocked Scalable Adaptive Random Forest Accelerator](../../papers/arxiv-2611.32662/) | 2026-11-24 | 51 |
 | [AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design](../../papers/arxiv-2611.33093/) | 2026-11-24 | 41 |

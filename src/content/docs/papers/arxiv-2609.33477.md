@@ -5,7 +5,7 @@ description: "Hybrid LLMs interleave full-attention layers with linear-attention
 
 **评分：48/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
 
-[论文原文](http://arxiv.org/abs/2609.33477v1) · [PDF](https://arxiv.org/pdf/2609.33477v1)
+[论文原文](https://arxiv.org/abs/2609.33477) · [PDF](https://arxiv.org/pdf/2609.33477)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ Hybrid LLMs interleave full-attention layers with linear-attention layers to red
 ## 元数据
 
 - 作者：Yirui Liu, Ruoling Qi, Xuaner Wu, Yuxin Jin, Jian Chen, Penghang Liu, Yafei Huang, Jiawei Shao, Xuelong Li
-- 发布：2026-09-27；更新：2026-09-27
-- 来源：arXiv；Venue：未确认
+- 发布：2026-09-27；更新：2026-12-16
+- 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

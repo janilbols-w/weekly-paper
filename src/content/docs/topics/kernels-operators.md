@@ -5,10 +5,11 @@ description: "Kernels & Operator Fusion"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合**
 
-累计收录 **59** 篇。
+累计收录 **60** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization](../../papers/arxiv-2612.23217/) | 2026-12-16 | 48 |
 | [EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models](../../papers/arxiv-2510.03760/) | 2026-12-15 | 47 |
 | [PinBeat: Optimizing AI Kernel Performance with Power-Centric Execution Planning](../../papers/arxiv-2612.20682/) | 2026-12-15 | 45 |
 | [PreMortem: Predicting the Payoff of Agentic Code Changes](../../papers/arxiv-2612.21234/) | 2026-12-15 | 41 |
@@ -50,7 +51,7 @@ description: "Kernels & Operator Fusion"
 | [AMDKernelVault: Large-Scale Datasets and Agentic Training for AMD GPU Kernel Optimization](../../papers/arxiv-2609.12471/) | 2026-09-14 | 56 |
 | [SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking](../../papers/arxiv-2609.13141/) | 2026-09-14 | 39 |
 | [Compass: Dissecting Communication and Computation Operators for Efficient LLM Training](../../papers/arxiv-2609.10549/) | 2026-09-11 | 48 |
-| [AdaExplore: Failure-Driven Adaptation and Diversity-Preserving Search for Efficient Kernel Generation](../../papers/arxiv-2604.16625/) | 2026-09-09 | 48 |
+| [AdaExplore: Failure-Driven Adaptation and Diversity-Preserving Search for Efficient Kernel Generation](../../papers/arxiv-2604.16625/) | 2026-09-09 | 50 |
 | [MaxKernel: Agentic Kernel Generation for TPUs](../../papers/arxiv-2609.04523/) | 2026-09-07 | 49 |
 | [KernelFoundry: Hardware-aware evolutionary GPU kernel optimization](../../papers/arxiv-2603.12440/) | 2026-09-04 | 53 |
 | [CUDA-Harness: Harnessing Agentic CUDA Kernel Generation and Optimization from Natural Language](../../papers/arxiv-2609.00058/) | 2026-08-30 | 48 |

@@ -1,0 +1,78 @@
+{
+  "id": "arxiv:2612.24477",
+  "title": "Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM",
+  "abstract": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence. Intel Optane has already demonstrated the unique value of persistent memory (PMem) as storage-class memory between DRAM and SSD. Meanwhile, compute express link (CXL) has emerged as a cache-coherent interconnect that decouples memory from compute; it enables diverse memory media in a CXL memory pool, opening a new architectural path for PMem. However, migrating non-volatile memories from DDR to CXL fundamentally changes the access path, controller design, and persistence boundary; the resulting performance characteristics, software assumptions, and application positioning all require re-examination on real hardware. This paper presents an in-depth characterization of a real CXL-PCM device, with comparisons to DDR-DRAM, DDR-PCM (Optane), and CXL-DRAM. We reveal key characteristics in access granularity, latency composition, and bandwidth scalability arising from the interplay between CXL interconnect and PCM medium properties. We find that CXL fundamentally alters persist-barrier overhead, invalidating several Optane-oriented programming assumptions. We evaluate CXL-PCM across three representative scenarios: persistent applications designed for Optane, HPC and cloud applications under CXL-oriented tiered memory management, and LLM inference with KV cache offloading in the AI era. Finally, we develop a cost-per-effective-GB model that quantifies the cost-efficiency boundary of CXL-PCM and identifies workloads which benefit most from the unique combination of large capacity, low cost, and non-volatility of CXL-PCM.",
+  "url": "https://arxiv.org/abs/2612.24477",
+  "pdf_url": "https://arxiv.org/pdf/2612.24477",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "authors": [
+    "Yanjing Wang",
+    "Lizhou Wu",
+    "Hanzhi Xun",
+    "Yang Ou",
+    "Zicong Wang",
+    "Dezun Dong",
+    "Wei Chen",
+    "Zhiguang Chen",
+    "Yinjin Fu",
+    "Mingche Lai",
+    "Nong Xiao"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "memory management",
+    "memory pool",
+    "offloading"
+  ],
+  "score": 48,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 13,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: memory management, memory pool, offloading",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Modern applications demand a memory tier that simultaneously offers large capacity, high speed, low cost, and persistence.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-17T04:36:02+00:00",
+  "last_seen": "2026-12-17T04:36:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.24477",
+      "url": "https://arxiv.org/abs/2612.24477"
+    }
+  ]
+}

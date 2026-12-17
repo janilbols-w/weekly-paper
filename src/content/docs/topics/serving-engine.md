@@ -5,10 +5,13 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **201** 篇。
+累计收录 **204** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines](../../papers/arxiv-2612.22967/) | 2026-12-16 | 41 |
+| [Estimating LLM Serving Latency Near and Beyond the Training Data](../../papers/arxiv-2612.25078/) | 2026-12-16 | 40 |
+| [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](../../papers/arxiv-2612.23651/) | 2026-12-16 | 39 |
 | [BOLT-KV: Rethinking KV Movement in Confidential LLM Serving](../../papers/arxiv-2612.22447/) | 2026-12-15 | 46 |
 | [White-Box Model Serving at Scale](../../papers/arxiv-2612.21589/) | 2026-12-15 | 43 |
 | [ProSwiftSNNI: Memory-Aware Scheduling for Distributed Secure Neural Network Inference under Network Constraints](../../papers/arxiv-2612.20654/) | 2026-12-15 | 41 |

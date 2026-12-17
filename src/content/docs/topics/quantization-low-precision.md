@@ -5,10 +5,17 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **542** 篇。
+累计收录 **549** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models](../../papers/arxiv-2612.24159/) | 2026-12-16 | 49 |
+| [SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning](../../papers/arxiv-2612.24385/) | 2026-12-16 | 45 |
+| [Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning](../../papers/arxiv-2612.23864/) | 2026-12-16 | 44 |
+| [Entropy-Constrained Adaptive Stochastic Quantization](../../papers/arxiv-2608.18147/) | 2026-12-16 | 44 |
+| [Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression](../../papers/arxiv-2612.23087/) | 2026-12-16 | 44 |
+| [Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input](../../papers/arxiv-2612.23074/) | 2026-12-16 | 41 |
+| [Can a weight editor still identify its target after quantization?](../../papers/arxiv-2612.23086/) | 2026-12-16 | 38 |
 | [Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference](../../papers/arxiv-2612.21969/) | 2026-12-15 | 50 |
 | [Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization](../../papers/arxiv-2612.21533/) | 2026-12-15 | 47 |
 | [Digit-Budget Quantization: Cheap Weights for Hardwired Language Models](../../papers/arxiv-2612.20748/) | 2026-12-15 | 45 |
