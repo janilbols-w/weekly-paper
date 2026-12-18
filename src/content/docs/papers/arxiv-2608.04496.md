@@ -39,7 +39,7 @@ Visual inputs in vision-language models (VLMs) are often encoded into substantia
 ## 元数据
 
 - 作者：Chen Zhong, Xiao An, Zijie Wang, Jiepan Li, Guangyi Yang, Wei He
-- 发布：2026-08-06；更新：2026-08-06
+- 发布：2026-08-06；更新：2026-12-17
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Zhong-Chenchen/DIVE.git](https://github.com/Zhong-Chenchen/DIVE.git)
 - 阅读深度：metadata

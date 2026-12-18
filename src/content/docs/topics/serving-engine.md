@@ -5,10 +5,14 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **204** 篇。
+累计收录 **208** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [TENT: A Declarative Slice Spraying Engine for Performant and Resilient Data Movement in Disaggregated LLM Serving](../../papers/arxiv-2604.00368/) | 2026-12-17 | 48 |
+| [CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving](../../papers/arxiv-2612.26616/) | 2026-12-17 | 45 |
+| [SafeServe: Securing LLM Agents via Introspective Serving](../../papers/arxiv-2612.25579/) | 2026-12-17 | 42 |
+| [EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving](../../papers/arxiv-2612.26085/) | 2026-12-17 | 42 |
 | [MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines](../../papers/arxiv-2612.22967/) | 2026-12-16 | 41 |
 | [Estimating LLM Serving Latency Near and Beyond the Training Data](../../papers/arxiv-2612.25078/) | 2026-12-16 | 40 |
 | [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](../../papers/arxiv-2612.23651/) | 2026-12-16 | 39 |

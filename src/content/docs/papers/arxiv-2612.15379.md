@@ -40,7 +40,7 @@ The rapid deployment of Large Language Models (LLMs) in safety-critical applicat
 ## 元数据
 
 - 作者：Swastik Bhattacharya, Dipali Jain, Amisha Srivastava, Shamik Kundu, Sanjay Das, Samit Shahnawaz Miftah, Arnab Raha, Kanad Basu
-- 发布：2026-12-09；更新：2026-12-10
+- 发布：2026-12-09；更新：2026-12-17
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：abstract

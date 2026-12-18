@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.26652",
+  "title": "The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization",
+  "abstract": "Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint. We show that the artifact is also a function of how its calibration forward pass executes. On Llama-3.1-8B-Instruct with GPTQ W4A16 under the default PyTorch SDPA dispatch, heterogeneous-length calibration samples select cuDNN attention kernels whose outputs are not bitwise reproducible across processes. Two builds differ in 221 of 224 packed tensors; six fixed-order rebuilds span .20-.80 on 130K single-needle retrieval (A4/A5 .78 vs .20, exact McNemar p=4.18e-7), while 32-document PPL spans only 0.012 (3.527-3.539; BF16 3.409). The same divergence appears on a non-passcode 130K variable-tracking task (n=100; A4 3.56/5 vs A5 1.15/5, p=1.4e-6), while deterministic pairs produce 100/100 identical outputs. Bitwise reproducibility does not remove execution sensitivity: paired uniform-length calibrations give 4K a 48-point lead over 16K under default dispatch and a 4-point deficit under flash-only (interaction +0.52, 95% CI [0.38,0.66]), and held-out calibration streams vary fixed rules substantially. We report an assembled role-routed hybrid (RRF-GPTQ) and preliminary joint-build single-needle results in the paper; we propose a protocol treating calibration execution, backend, and calibration stream as part of the artifact recipe.",
+  "url": "https://arxiv.org/abs/2612.26652",
+  "pdf_url": "https://arxiv.org/pdf/2612.26652",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "authors": [
+    "Chunyang Zhao"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.SE"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "quantization",
+    "quantized"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 18,
+    "novelty": 6,
+    "rigor": 5,
+    "practical_impact": 5,
+    "reproducibility": 4,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: quantization, quantized",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Weight-only post-training quantization (PTQ) is usually treated as a deterministic map from base model, calibration data, and hyperparameters to a quantized checkpoint.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-18T04:38:55+00:00",
+  "last_seen": "2026-12-18T04:38:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.26652",
+      "url": "https://arxiv.org/abs/2612.26652"
+    }
+  ]
+}

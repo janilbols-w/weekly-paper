@@ -5,10 +5,11 @@ description: "Gateway, Routing & Autoscaling"
 
 三级分类：**AI 基础设施 > 服务平台 > Gateway、路由与弹性**
 
-累计收录 **60** 篇。
+累计收录 **61** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Libra: Unleashing GPU Heterogeneity for High-Performance Sparse Matrix Multiplication](../../papers/arxiv-2506.22714/) | 2026-12-17 | 47 |
 | [Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving](../../papers/arxiv-2612.23026/) | 2026-12-16 | 45 |
 | [Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router](../../papers/arxiv-2612.18311/) | 2026-12-14 | 49 |
 | [Beyond the Gate: Contribution-Aware Expert Skipping for MoE LLMs](../../papers/arxiv-2612.18209/) | 2026-12-14 | 44 |

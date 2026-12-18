@@ -5,10 +5,11 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **387** 篇。
+累计收录 **388** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution](../../papers/arxiv-2612.25912/) | 2026-12-17 | 52 |
 | [Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving](../../papers/arxiv-2612.22988/) | 2026-12-16 | 45 |
 | [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](../../papers/arxiv-2612.24686/) | 2026-12-16 | 43 |
 | [Highly Efficient Cache-Compliant Sequence Labelling Using Parallel Decision Probes](../../papers/arxiv-2612.24258/) | 2026-12-16 | 41 |

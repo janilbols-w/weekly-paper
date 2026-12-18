@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.26647",
+  "title": "Performance Evaluation of VibeCodeHPC with a Supervisor LLM",
+  "abstract": "We investigated whether a large language model (LLM) can guide the search for faster code in VibeCodeHPC, a multi-agent system for software auto-tuning. We added a supervisor LLM to plan the search between rounds. The supervisor reviews the accepted code and measurements and proposes a comparison to test a performance hypothesis. We evaluated three code generation configurations on the Himeno benchmark, dense matrix multiplication (GEMM), and the NAS conjugate gradient benchmark (NAS-CG). For each combination, we ran three independent trials with the supervisor and three without it. Each trial had four rounds with 30 minutes per round for candidate generation, including inference. We independently remeasured the accepted version on one CPU node after each round. All 216 evaluations across 54 trials passed numerical validation and audit. Based on unrounded values, median speedup in the final round was higher with supervision in seven of nine comparisons. Two of these seven differences were small (0.34% and 0.04%). In the remaining two comparisons, both on Himeno, the median was lower with supervision. GEMM runtime fell from the first to the final round in all nine trials per condition. For NAS-CG with gpt-6.2-sol and Qwen3.8-Flash-Next-FP8 (125B), runtime fell in all six trials with supervision and four of six without it. In one NAS-CG trial, the proposed increase from 30 to 40 threads reduced the best formal time from 2.51 to 2.15 s. Subsequent tests of the same code yielded 1.68 s with 60 threads. Performance already differed before the first proposal, limiting causal interpretation.",
+  "url": "https://arxiv.org/abs/2612.26647",
+  "pdf_url": "https://arxiv.org/pdf/2612.26647",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "authors": [
+    "Takahiro Katagiri",
+    "Shun-Ichiro Hayashi",
+    "Daichi Mukunoki",
+    "Tetsuya Hoshino"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "compiler-graph",
+    "leaf": "Compiler & Graph Optimization",
+    "leaf_zh": "编译器与计算图优化"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "code generation"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 11,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: code generation",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "We investigated whether a large language model (LLM) can guide the search for faster code in VibeCodeHPC, a multi-agent system for software auto-tuning.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-18T04:38:55+00:00",
+  "last_seen": "2026-12-18T04:38:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.26647",
+      "url": "https://arxiv.org/abs/2612.26647"
+    }
+  ]
+}

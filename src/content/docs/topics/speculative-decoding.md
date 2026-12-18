@@ -5,10 +5,15 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **200** 篇。
+累计收录 **205** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding](../../papers/arxiv-2612.26162/) | 2026-12-17 | 51 |
+| [Zero Entropy Speculative Decoding](../../papers/arxiv-2612.25280/) | 2026-12-17 | 45 |
+| [ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference](../../papers/arxiv-2612.26034/) | 2026-12-17 | 41 |
+| [DSpruce: Shortlist-Restricted Serial Correction for Parallel Block Speculative Decoding](../../papers/arxiv-2612.25909/) | 2026-12-17 | 41 |
+| [Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models](../../papers/arxiv-2612.25599/) | 2026-12-17 | 40 |
 | [SpeCo: Unifying Draft Model Training for Speculative Decoding](../../papers/arxiv-2612.23918/) | 2026-12-16 | 58 |
 | [Feeding Draft Models Richer Target Features: Sparse Feature Fusion and Slot Mixing for Speculative Decoding](../../papers/arxiv-2612.23699/) | 2026-12-16 | 40 |
 | [SHORE: Parallel Decoding of Masked Diffusion LLMs under Spatial Uncertainty](../../papers/arxiv-2612.20394/) | 2026-12-15 | 48 |

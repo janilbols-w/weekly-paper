@@ -22,7 +22,7 @@ description: "Network, RDMA & Interconnect"
 | [Programmable Probabilistic Computer with 1,000,000 p-bits](../../papers/arxiv-2606.25313/) | 2026-11-19 | 38 |
 | [Benchmarking LLM Inference on Desktop-Scale NVIDIA Grace Blackwell Clusters](../../papers/arxiv-2611.20289/) | 2026-11-15 | 50 |
 | [Scheduling Data to Compute: Hierarchical Data Pipelining for LLM Training on AMD GPUs](../../papers/arxiv-2611.05751/) | 2026-11-05 | 50 |
-| [LLM Fine-Tuning Workloads: Characterization, Challenges, and Opportunities for Serverless AI](../../papers/arxiv-2610.40983/) | 2026-11-02 | 40 |
+| [LLM Fine-Tuning Workloads: Characterization, Challenges, and Opportunities for Serverless AI -- Technical Report](../../papers/arxiv-2610.40983/) | 2026-11-02 | 40 |
 | [AI Mindmeld: A Latent Interconnect Protocol](../../papers/arxiv-2610.30215/) | 2026-10-23 | 45 |
 | [Agentic AI for Heterogeneous System Design Across Chip, Scale-Up, and Scale-Out Domains](../../papers/arxiv-2610.23724/) | 2026-10-19 | 45 |
 | [LizTail: Unifying Shape Adaptation and Spatial Parallelism with Segment-Reconfigurable Systolic Arrays](../../papers/arxiv-2610.16159/) | 2026-10-12 | 43 |

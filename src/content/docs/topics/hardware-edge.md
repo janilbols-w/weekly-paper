@@ -5,10 +5,11 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **150** 篇。
+累计收录 **151** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [AlignDiag: Stage-Aware Multi-Source Diagnosis for Cross-Hardware Training Migration](../../papers/arxiv-2612.25179/) | 2026-12-17 | 40 |
 | [EDMA: An On-device Dynamic Neural Network Mapping Engine for Extreme-edge Accelerators](../../papers/arxiv-2612.23110/) | 2026-12-16 | 45 |
 | [Dato: A Task-Based Programming Model for Dataflow Accelerators](../../papers/arxiv-2509.06794/) | 2026-12-16 | 43 |
 | [Measure Once, Search Anywhere: Cross-GPU Energy Prediction for Sustainable Model Design](../../papers/arxiv-2612.22986/) | 2026-12-16 | 38 |

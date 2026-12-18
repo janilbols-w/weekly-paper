@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2612.25365",
+  "title": "Exploring Hardware Support for Ternary LLMs in CPUs",
+  "abstract": "Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the most effective techniques to reduce this footprint is weight quantization, with ternary models representing one of the most aggressive approaches. Ternary models use weights in the set {-1, 0, 1} (equivalent to about 1.58 bits per weight). While most hardware proposals target standalone FPGA or ASIC accelerators, current general-purpose processors natively support instructions that can accelerate these kinds of workloads. However, most accelerator proposals work with values down to only 8 bits, forcing software inference engines to unpack quantized weights before computation. In this work, we evaluate the implementation of a lightweight, dedicated functional unit (FU) in an open-source, in-order RISC-V processor (Rocket) that can natively execute single-cycle SIMD dot products on packed ternary weights via a custom instruction. Our implementation spans the full stack from Chisel RTL to the bitnet.cpp/llama.cpp inference framework. At the kernel level (ggml vec dot i2 i8 s), FPGA prototyping via Chipyard achieves a 10.58x speedup over a scalar baseline with only a 1.25% LUT increase (single-core Rocket). This speedup exceeds those of three configurations of the Saturn RISC-V vector unit (1.83x to 3.34x speedup at 2.36x to 3.59x tile LUT utilization). When running llama-cli on Debian Linux, our FU achieves a 3.24x speedup with one thread and a 2.70x speedup with four threads on a 1B-parameter model. Function-level profiling on a 350M-parameter model confirms that the FU reduces quantized dot-product execution time to 5%, shifting the remaining bottleneck to unquantized FP16 layers and suggesting potential for further gains on larger models.",
+  "url": "https://arxiv.org/abs/2612.25365",
+  "pdf_url": "https://arxiv.org/pdf/2612.25365",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "authors": [
+    "David Aledo",
+    "Sergio Martinez-Arribas",
+    "Pablo Prieto",
+    "Pablo Abad",
+    "Valentin Puente"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "quantization",
+    "quantized"
+  ],
+  "score": 49,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: quantization, quantized",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large Language Models (LLMs) are becoming increasingly ubiquitous.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-18T04:38:55+00:00",
+  "last_seen": "2026-12-18T04:38:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.25365",
+      "url": "https://arxiv.org/abs/2612.25365"
+    }
+  ]
+}

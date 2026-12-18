@@ -9,6 +9,7 @@ description: "Energy, Cost & Thermal Efficiency"
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard](../../papers/arxiv-2612.26400/) | 2026-12-17 | 42 |
 | [CoQMoE-FS: Towards Full-Stack Acceleration of Mixture-of-Experts Vision Transformers on FPGA via Deep Algorithm-Hardware Co-Design](../../papers/arxiv-2612.19180/) | 2026-12-15 | 44 |
 | [Energy-Efficient Generative AI Inference Through Hybrid Stochastic Computing and Monolithic 3D Near-Memory Co-Design](../../papers/arxiv-2612.17516/) | 2026-12-14 | 44 |
 | [EdgeEnergyBench Technical Report: Power-Trace Alignment and Energy-Efficiency Analysis for Heterogeneous Mobile SoCs](../../papers/arxiv-2612.13725/) | 2026-12-10 | 45 |
@@ -70,7 +71,6 @@ description: "Energy, Cost & Thermal Efficiency"
 | [GreenBench: Benchmarking Energy Efficiency and Carbon Footprint of Open-Source LLM Inference on Apple Silicon](../../papers/arxiv-2608.28667/) | 2026-09-01 | 51 |
 | [LLM Inference on IMC-NoC Architecture with Balanced Dataflow and Fine-Grained Parallelism](../../papers/arxiv-2609.00857/) | 2026-09-01 | 44 |
 | [An Emerging NVM-Based On-Chip Training Architecture with Non-Ideality Mitigation Through Bipolar Weight Distributions](../../papers/arxiv-2609.01948/) | 2026-09-01 | 44 |
-| [ITP-STDP: A Hardware-Efficient Intrinsic-Timing Power-of-Two Synaptic Learning Engine for On-Chip SNNs](../../papers/arxiv-2606.06159/) | 2026-09-01 | 42 |
 | [Recent Developments in Transformer Inference Deployment on FPGA Platforms: A Survey](../../papers/doi-10.1016-j.sysarc.2026.103841/) | 2026-09-01 | 41 |
 | [How Do Prompt Variations Affect Energy Consumption in On-Device LLMs?](../../papers/arxiv-2609.01798/) | 2026-09-01 | 38 |
 | [Gen-TAS: A Generative AI-Aided Hardware-Software Task Allocation Framework for FPGA-GPP Heterogeneous Systems](../../papers/arxiv-2608.28160/) | 2026-08-31 | 45 |

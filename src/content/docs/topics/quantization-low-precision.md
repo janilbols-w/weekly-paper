@@ -5,10 +5,15 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **549** 篇。
+累计收录 **554** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](../../papers/arxiv-2612.26952/) | 2026-12-17 | 51 |
+| [Exploring Hardware Support for Ternary LLMs in CPUs](../../papers/arxiv-2612.25365/) | 2026-12-17 | 49 |
+| [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](../../papers/arxiv-2612.26150/) | 2026-12-17 | 42 |
+| [Learned Rotations for Low-Bandwidth Pipeline-Parallel GRPO](../../papers/arxiv-2612.25732/) | 2026-12-17 | 42 |
+| [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](../../papers/arxiv-2612.26652/) | 2026-12-17 | 41 |
 | [The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models](../../papers/arxiv-2612.24159/) | 2026-12-16 | 49 |
 | [SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning](../../papers/arxiv-2612.24385/) | 2026-12-16 | 45 |
 | [Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning](../../papers/arxiv-2612.23864/) | 2026-12-16 | 44 |
@@ -86,13 +91,13 @@ description: "Quantization & Low Precision"
 | [FLIPS: Instance-Fingerprinting for LLMs via Pseudo-random Sequences](../../papers/arxiv-2606.03330/) | 2026-11-25 | 42 |
 | [Fractal Neural Synthesis: Constant-Storage Procedural Weight Derivation via Complex Quadratic Boundary Dynamics](../../papers/arxiv-2611.32393/) | 2026-11-25 | 40 |
 | [Verifiable but Not Predictable: What Sentence Embeddings Know About Propositional Decomposition](../../papers/arxiv-2611.33668/) | 2026-11-25 | 38 |
-| [Native Block-Quantized Matrix Multiplication and Explicit K/V Residency with Dual-View Access for LLM Inference on RISC-V Vector Processors](../../papers/arxiv-2611.31937/) | 2026-11-24 | 55 |
 | [MemVanta: Memory-Efficient CPU Inference for Quantized GGUF Language Models](../../papers/arxiv-2611.27997/) | 2026-11-24 | 50 |
 | [Shifter Quantization: Compact Representations for Native Integer Computation](../../papers/arxiv-2611.33080/) | 2026-11-24 | 49 |
 | [ReQOR: Operator-Discrepancy Subspace Repair for Quantization-Conditioned Backdoors in Large Language Models](../../papers/arxiv-2611.32755/) | 2026-11-24 | 47 |
 | [HiCal: Offline Calibration for Hierarchical Scale Encoding in Accurate HiF4 Quantization](../../papers/arxiv-2611.32624/) | 2026-11-24 | 46 |
 | [Can a Frontier LLM Repair a Quantized Network by Tool-Free Weight-Space Programming?](../../papers/arxiv-2611.33031/) | 2026-11-24 | 46 |
 | [Practical activation sparsity for quantized LLMs on personal devices](../../papers/arxiv-2511.04477/) | 2026-11-24 | 45 |
+| [Native-Block Execution for Quantized Projection and K/V-Resident Computation with Dual-View Access for LLM Inference on RISC-V Vector Processors](../../papers/arxiv-2611.31937/) | 2026-11-24 | 44 |
 | [MXFP4 for LLM Inference: Complementary Post-Training Quantization Techniques and Their Interactions](../../papers/arxiv-2611.32873/) | 2026-11-24 | 43 |
 | [Selection Policies for Equal-Byte Mixed-Precision Quantization of Small Language Models](../../papers/arxiv-2611.28318/) | 2026-11-24 | 40 |
 | [Bit-Flip Attacks on Quantized Neural Networks without Knowledge of Model Parameters](../../papers/arxiv-2611.32128/) | 2026-11-24 | 40 |

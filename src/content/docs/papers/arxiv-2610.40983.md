@@ -1,5 +1,5 @@
 ---
-title: "LLM Fine-Tuning Workloads: Characterization, Challenges, and Opportunities for Serverless AI"
+title: "LLM Fine-Tuning Workloads: Characterization, Challenges, and Opportunities for Serverless AI -- Technical Report"
 description: "Serverless execution of Large Language Models (LLMs) is becoming important, reflecting their wide societal use."
 ---
 
@@ -39,7 +39,7 @@ Serverless execution of Large Language Models (LLMs) is becoming important, refl
 ## 元数据
 
 - 作者：Radu Nicolae, Daniele Lotito, Alexandru Iosup
-- 发布：2026-11-02；更新：2026-11-02
+- 发布：2026-11-02；更新：2026-12-17
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

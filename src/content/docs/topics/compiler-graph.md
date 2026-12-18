@@ -5,10 +5,12 @@ description: "Compiler & Graph Optimization"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化**
 
-累计收录 **166** 篇。
+累计收录 **168** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [EnchTable: Unified Safety Alignment Transfer in Fine-tuned Large Language Models](../../papers/arxiv-2511.09880/) | 2026-12-17 | 44 |
+| [Performance Evaluation of VibeCodeHPC with a Supervisor LLM](../../papers/arxiv-2612.26647/) | 2026-12-17 | 41 |
 | [Hardware Hallucinations: When Code Agents Fabricate Hardware Facts](../../papers/arxiv-2612.19170/) | 2026-12-15 | 40 |
 | [OpenAssembler: Customized Machine Learning Compilation and Whole-Model Execution](../../papers/arxiv-2612.18701/) | 2026-12-14 | 41 |
 | [VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation](../../papers/arxiv-2612.15841/) | 2026-12-09 | 41 |

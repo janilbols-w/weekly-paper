@@ -5,10 +5,13 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **985** 篇。
+累计收录 **988** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](../../papers/arxiv-2612.25768/) | 2026-12-17 | 44 |
+| [Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models](../../papers/arxiv-2612.25816/) | 2026-12-17 | 44 |
+| [Loop-PNN: Recurrent Depth for Physics-Based Oscillator Networks](../../papers/arxiv-2612.26501/) | 2026-12-17 | 39 |
 | [Same Answer, Different Lesson: Defending On-Policy Distillation via Signal Decoupling](../../papers/arxiv-2612.23878/) | 2026-12-16 | 42 |
 | [BanDiT: Pruning Frozen Diffusion Transformers Once for Any Budget](../../papers/arxiv-2612.25139/) | 2026-12-16 | 42 |
 | [CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining](../../papers/arxiv-2612.23219/) | 2026-12-16 | 41 |

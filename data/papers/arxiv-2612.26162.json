@@ -1,0 +1,77 @@
+{
+  "id": "arxiv:2612.26162",
+  "title": "Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding",
+  "abstract": "Tree-based speculative decoding accelerates autoregressive large language models by verifying branching multi-token continuations in parallel. However, in long-horizon generation with large contexts and extended outputs, draft trees lose speedup to two bottlenecks: uncalibrated drafts discard likely continuations under finite tree budgets, while unified masked verification inflates latency with context length and concurrency. In this paper, we introduce Ocyroe, a framework that addresses both bottlenecks across draft-tree training and verification. For training, Ocyroe distills draft-tree models from soft target distributions over full trajectories, supervising both candidate token selection and path-conditional branch scoring so draft probabilities stay calibrated throughout long generations. For verification, Ocyroe decomposes tree attention into an unmasked prefix pass and a masked suffix pass combined via log-sum-exp merging, confining the tree mask to the compact draft tree rather than the full context. Across Qwen3-4B, 8B, and 14B on reasoning, coding, and agent benchmarks in thinking mode, Ocyroe consistently achieves the highest acceptance length and delivers up to 4.19x lossless speedup over autoregressive decoding, with strong gains in long-context and concurrent serving. Code is available at https://github.com/hzeng2000/Ocyroe.",
+  "url": "https://arxiv.org/abs/2612.26162",
+  "pdf_url": "https://arxiv.org/pdf/2612.26162",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "authors": [
+    "Hui Zeng",
+    "Xinran Wei",
+    "Wenxuan Hou",
+    "Zixiang Wei",
+    "Xuwen Xiang",
+    "Hui Li",
+    "Tianyang Zheng",
+    "Fusong Ju",
+    "Huanhuan Xia",
+    "Pengfei Yang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/hzeng2000/Ocyroe",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "speculative-decoding",
+    "leaf": "Speculative Decoding",
+    "leaf_zh": "推测解码"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "speculative decoding"
+  ],
+  "score": 51,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 12,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: speculative decoding",
+    "quantitative claim detected",
+    "code/artifact link detected"
+  ],
+  "summary_en": "Tree-based speculative decoding accelerates autoregressive large language models by verifying branching multi-token continuations in parallel.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-18T04:38:55+00:00",
+  "last_seen": "2026-12-18T04:38:55+00:00",
+  "featured_weeks": [
+    "2026-W51"
+  ],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.26162",
+      "url": "https://arxiv.org/abs/2612.26162"
+    }
+  ]
+}

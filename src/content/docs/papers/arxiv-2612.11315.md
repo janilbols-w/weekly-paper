@@ -17,7 +17,7 @@ Large language models (LLMs) have demonstrated strong performance across diverse
 
 ## 摘要原文
 
-Large language models (LLMs) have demonstrated strong performance across diverse tasks. A typical training process of LLMs includes pre-training and post-training, where full fine-tuning parameters in pre-trained LLMs during post-training incurs substantial computational costs. To reduce the costs, parameter-efficient fine-tuning methods such as low-rank adaptation represent parameter updates with low-rank matrices. However, whether this representation captures the structure of parameter updates in released post-trained LLMs remains underexplored. By examining 182,930 modules across 42 pairs of pre-trained and post-trained LLMs, here we show that the parameter updates are of high rank and that Hadamard division between parameter update and elementwise power of pre-trained parameters possesses power-law decayed spectra with large decaying exponents, implying the structure of low numerical rank. Built on this finding, we introduce HaFT, which formulates parameter updates as Hadamard product between the power of pre-trained parameters and learnable low-rank matrices. On several benchmarks, HaFT matches or exceeds the performance of full fine-tuning while reducing peak GPU memory usage by 67.13%--79.95%. Under memory-constrained settings, HaFT achieves training throughput up to 46.14x higher than full fine-tuning. This work helps build a more sustainable and energy-efficient post-training process for LLMs by optimizing the performance-cost trade-off.
+Large language models (LLMs) have demonstrated strong performance across diverse tasks. A typical training process of LLMs includes pre-training and post-training, where full fine-tuning parameters in pre-trained LLMs during post-training incurs substantial computational costs. To reduce the costs, parameter-efficient fine-tuning methods such as low-rank adaptation represent parameter updates with low-rank matrices. However, whether this representation captures the structure of parameter updates in released post-trained LLMs remains underexplored. By examining 182,746 modules across 42 pairs of pre-trained and post-trained LLMs, here we show that the parameter updates are of high rank and that Hadamard division between parameter update and elementwise power of pre-trained parameters possesses power-law decayed spectra with large decaying exponents, implying the structure of low numerical rank. Built on this finding, we introduce HaFT, which formulates parameter updates as Hadamard product between the power of pre-trained parameters and learnable low-rank matrices. On several benchmarks, HaFT matches or exceeds the performance of full fine-tuning while reducing peak GPU memory usage by 67.13%-79.95%. Under memory-constrained settings, HaFT achieves training throughput up to 46.14x higher than full fine-tuning. This work helps build a more sustainable and energy-efficient post-training process for LLMs by optimizing the performance-cost trade-off.
 
 ## 质量评分
 
@@ -39,7 +39,7 @@ Large language models (LLMs) have demonstrated strong performance across diverse
 ## 元数据
 
 - 作者：Qiushi Huang, Yu Zhang, Yang Chen, Shuhao Chen, Haonan Hu, Yunhao Gou, Bo Wu, Tom Ko, Yuhua Qian, Lilian Tang, Qiang Yang
-- 发布：2026-12-07；更新：2026-12-15
+- 发布：2026-12-07；更新：2026-12-17
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata
