@@ -39,7 +39,7 @@ Leech-lattice quantization gives good quality at two bits per weight, but its co
 ## 元数据
 
 - 作者：Pier-Jean Malandrino
-- 发布：2026-09-28；更新：2026-09-30
+- 发布：2026-09-28；更新：2026-12-21
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/pjmalandrino/llvq](https://github.com/pjmalandrino/llvq)
 - 阅读深度：metadata

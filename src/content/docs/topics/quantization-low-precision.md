@@ -5,10 +5,13 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **554** 篇。
+累计收录 **557** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](../../papers/arxiv-2612.30433/) | 2026-12-21 | 43 |
+| [Stacking LLM Inference Optimizations: When Individual Speedups Fail to Combine](../../papers/arxiv-2612.29477/) | 2026-12-21 | 43 |
+| [GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text](../../papers/arxiv-2612.31092/) | 2026-12-21 | 38 |
 | [Not All Dot Products Are Equal: The Hidden MMA Arithmetic Design Space Drives Cross-Architecture LLM Inference Gaps](../../papers/arxiv-2612.26952/) | 2026-12-17 | 51 |
 | [Exploring Hardware Support for Ternary LLMs in CPUs](../../papers/arxiv-2612.25365/) | 2026-12-17 | 49 |
 | [Light-Cone Monte Carlo: Exact Batched Incremental Inference of Message-Passing Networks inside Metropolis Chains](../../papers/arxiv-2612.26150/) | 2026-12-17 | 42 |

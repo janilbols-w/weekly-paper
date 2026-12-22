@@ -5,10 +5,12 @@ description: "MoE Efficiency"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化**
 
-累计收录 **51** 篇。
+累计收录 **53** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](../../papers/arxiv-2612.31103/) | 2026-12-21 | 53 |
+| [Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing](../../papers/arxiv-2612.30364/) | 2026-12-21 | 42 |
 | [Enhancing RT-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition](../../papers/arxiv-2612.20065/) | 2026-12-15 | 45 |
 | [Dust: Small Open Models That Write 3D Assets as Code](../../papers/arxiv-2612.20963/) | 2026-12-15 | 40 |
 | [Sparse Mixture of Experts for Accelerating Machine-Learned Interatomic Potentials](../../papers/arxiv-2612.18623/) | 2026-12-14 | 45 |

@@ -5,10 +5,17 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **988** 篇。
+累计收录 **995** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Don't Tell the Answer, Truly Guide the Reasoning During RL Rollouts](../../papers/arxiv-2510.09388/) | 2026-12-21 | 45 |
+| [Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood](../../papers/arxiv-2612.29610/) | 2026-12-21 | 42 |
+| [Geometric Decomposition of Reasoning Logic in Latent Spaces](../../papers/arxiv-2612.28819/) | 2026-12-21 | 41 |
+| [When Does Contrastive Distillation Help? Contrastive Learning Strategy and Student Architecture in Dialogue Summarization](../../papers/arxiv-2612.30771/) | 2026-12-21 | 39 |
+| [MicroDiffuse3D: A Foundation Model for 3D Microscopy Imaging Restoration](../../papers/arxiv-2605.08566/) | 2026-12-21 | 39 |
+| [Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts](../../papers/arxiv-2612.30186/) | 2026-12-21 | 38 |
+| [Improved Cross Tokenizer Distillation via Sequence Alignment Maximization](../../papers/arxiv-2612.16905/) | 2026-12-21 | 38 |
 | [Prune to Fuse: Multi-sensor Fusion as a Token Pruning Problem for Vision-Language Models](../../papers/arxiv-2612.25768/) | 2026-12-17 | 44 |
 | [Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models](../../papers/arxiv-2612.25816/) | 2026-12-17 | 44 |
 | [Loop-PNN: Recurrent Depth for Physics-Based Oscillator Networks](../../papers/arxiv-2612.26501/) | 2026-12-17 | 39 |

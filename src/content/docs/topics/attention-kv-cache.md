@@ -5,10 +5,15 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **388** 篇。
+累计收录 **393** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization](../../papers/arxiv-2612.30101/) | 2026-12-21 | 49 |
+| [Reducing KV Cache Restoration Stalls in LLM Serving](../../papers/arxiv-2612.29939/) | 2026-12-21 | 44 |
+| [EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding](../../papers/arxiv-2612.30841/) | 2026-12-21 | 42 |
+| [TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](../../papers/arxiv-2612.29567/) | 2026-12-21 | 41 |
+| [iMS Priority: A Resilient Scheduler for Chains of Intelligent Microservices](../../papers/arxiv-2612.29803/) | 2026-12-21 | 38 |
 | [RetroInferV2: A Faster and More Accurate Sparse Attention Engine via Second-Order Estimation and GPU-Centric Fused Execution](../../papers/arxiv-2612.25912/) | 2026-12-17 | 52 |
 | [Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving](../../papers/arxiv-2612.22988/) | 2026-12-16 | 45 |
 | [Asymmetric Optical Broadcast Memory: Slow Fiber for Fast Prefill](../../papers/arxiv-2612.24686/) | 2026-12-16 | 43 |

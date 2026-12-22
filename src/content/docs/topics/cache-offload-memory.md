@@ -5,10 +5,12 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **224** 篇。
+累计收录 **226** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Hardware-based Heterogeneous Memory Management for Large Language Model Inference](../../papers/arxiv-2504.14893/) | 2026-12-21 | 47 |
+| [Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B](../../papers/arxiv-2612.28947/) | 2026-12-21 | 42 |
 | [Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems](../../papers/arxiv-2612.06745/) | 2026-12-17 | 46 |
 | [Hybrid Inference: Serving LLMs on Local GPUs with SLO-Aware Remote Offloading](../../papers/arxiv-2612.26123/) | 2026-12-17 | 45 |
 | [From Code to Weights: LLM-Assisted Synthesis of Programmable Neural Circuits for Cloud Resource Management](../../papers/arxiv-2612.25465/) | 2026-12-17 | 40 |

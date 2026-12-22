@@ -5,7 +5,7 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **205** 篇。
+累计收录 **204** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
@@ -144,7 +144,6 @@ description: "Speculative Decoding"
 | [NebulaSD: Many-for-Many Speculative Decoding](../../papers/arxiv-2609.29364/) | 2026-09-24 | 46 |
 | [TSS: Target-Side Sparsification for Speculative Decoding in Domain-Specific Large Language Models](../../papers/arxiv-2609.26100/) | 2026-09-23 | 50 |
 | [PACE-dLLM: Elastic Block Decoding via Confidence Cliff Estimation for Diffusion Language Models](../../papers/arxiv-2609.26249/) | 2026-09-23 | 46 |
-| [Optimizing Denoising Trajectories in dLLMs: A Lightweight Evolutionary Heuristic Approach](../../papers/arxiv-2609.26052/) | 2026-09-23 | 44 |
 | [Flash-dLLM: IO-Aware KV Caching and Parallel Decoding for Fast, Memory-Efficient Diffusion LLMs](../../papers/arxiv-2609.26796/) | 2026-09-22 | 55 |
 | [Efficient Mixture-of-Experts with Speculative Decoding via Expert Coactivation](../../papers/arxiv-2609.22471/) | 2026-09-22 | 46 |
 | [Diffusion Drafts, AR Verifies: Accelerating Document OCR with Self-Speculative Decoding](../../papers/arxiv-2609.26638/) | 2026-09-22 | 38 |

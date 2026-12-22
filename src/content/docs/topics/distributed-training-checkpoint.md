@@ -5,10 +5,14 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **205** 篇。
+累计收录 **209** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings](../../papers/arxiv-2612.30317/) | 2026-12-21 | 44 |
+| [MINT: Online Monitoring of Model Internals During Distributed LLM Training](../../papers/arxiv-2612.29748/) | 2026-12-21 | 40 |
+| [Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series](../../papers/arxiv-2612.29573/) | 2026-12-21 | 38 |
+| [Obligo: Serving Hybrid LLM Agents via Recovery Obligations](../../papers/arxiv-2612.30793/) | 2026-12-21 | 38 |
 | [UniMS: Unified Bidirectional Modeling of Molecules and Mass Spectra](../../papers/arxiv-2612.23572/) | 2026-12-16 | 42 |
 | [FlashFix: Live Failure Recovery for Distributed Training via Node Hot-Swapping](../../papers/arxiv-2612.24905/) | 2026-12-16 | 42 |
 | [How Far Must Gradients Travel in Fast-Weight Language Models?](../../papers/arxiv-2612.23341/) | 2026-12-16 | 40 |

@@ -39,7 +39,7 @@ Code agents are increasingly used to generate architecture-specific code such as
 ## 元数据
 
 - 作者：Yongjie Qian, Ke Gao, Yize Wu, Ling Li
-- 发布：2026-12-15；更新：2026-12-15
+- 发布：2026-12-15；更新：2026-12-21
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata
