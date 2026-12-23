@@ -39,7 +39,7 @@ Identifying unknown small molecules from tandem mass spectra and predicting spec
 ## 元数据
 
 - 作者：Yanting Li, Lei Wang, Wen-Cai Ye, Enyan Dai, Li Liu
-- 发布：2026-12-16；更新：2026-12-16
+- 发布：2026-12-16；更新：2026-12-22
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Lee612-1/UniMS](https://github.com/Lee612-1/UniMS)
 - 阅读深度：metadata

@@ -5,10 +5,15 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **226** 篇。
+累计收录 **231** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Infmem: Unified and Adaptive Memory Management for LLM Inference](../../papers/arxiv-2612.32023/) | 2026-12-22 | 47 |
+| [Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding](../../papers/arxiv-2612.34111/) | 2026-12-22 | 43 |
+| [Amortized Quantum Layer Training for Language Models](../../papers/arxiv-2612.31419/) | 2026-12-22 | 43 |
+| [FlashUVM: Rethinking Unified Virtual Memory on CPU-GPU Superchips](../../papers/arxiv-2612.32038/) | 2026-12-22 | 42 |
+| [Detecting Hallucinations on the Fly with Ensembles of Linear Probes](../../papers/arxiv-2612.34542/) | 2026-12-22 | 41 |
 | [Hardware-based Heterogeneous Memory Management for Large Language Model Inference](../../papers/arxiv-2504.14893/) | 2026-12-21 | 47 |
 | [Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B](../../papers/arxiv-2612.28947/) | 2026-12-21 | 42 |
 | [Dual-Stream Agentic Memory Construction and Evaluation for Long-Term Persona-Driven Conversational Systems](../../papers/arxiv-2612.06745/) | 2026-12-17 | 46 |

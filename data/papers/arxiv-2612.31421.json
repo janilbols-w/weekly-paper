@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2612.31421",
+  "title": "LongevityEdge: CPU-Only Deployment of a Longevity-Specialized Language Model on a Consumer Laptop",
+  "abstract": "We study Qwen3-1.7B-Longevity on one approximately 32-GB consumer laptop using CPU-only execution and the official LongevityBench tasks of Zhavoronkov et al. LongevityEdge provides bounded local inference; Longevity Harness connects source-linked scientific evidence, deterministic tools and experiment orchestration to auditable execution. Of 728 official mini records, 537 fit an 8192-token context with 512 output positions reserved. The four remaining long-omics task groups contain 191 records (26.24%) but account for 85.55% of all mini input tokens. This is input-load concentration, not a measured fraction of CPU time, and motivates full-feature context qualification and prefill research. A frozen paired pilot compares the published checkpoint loaded as BF16 by Transformers on CPU with a third-party GGUF F16 conversion executed by llama.cpp on CPU. All 13 input-token sequences match; 12/13 output-token sequences match. Frozen proxy scoring finds both paths correct on 7/10 classification examples. The 2-7-token outputs include EOS. These observations support initial deployment fidelity, not 17-task equivalence or scientific noninferiority. Separately, native and AppContainer GGUF F16 paths each complete one official 5003-token Olink input within 600 seconds and return the same two selected tokens; this engineering commissioning is unscored. Separate evidence-workflow studies establish no reliable net scientific gain from the small model. Repeated engineering measurements reduce callback cost in all six matched pairs but improve end-to-end time in only three. We contribute a coupled scientific-workflow and deployment system, full-input workload accounting, and explicit quality and resource boundaries; we neither train the released model nor introduce LongevityBench.",
+  "url": "https://arxiv.org/abs/2612.31421",
+  "pdf_url": "https://arxiv.org/pdf/2612.31421",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Bowen Xu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "We study Qwen3-1.7B-Longevity on one approximately 32-GB consumer laptop using CPU-only execution and the official LongevityBench tasks of Zhavoronkov et al.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.31421",
+      "url": "https://arxiv.org/abs/2612.31421"
+    }
+  ]
+}

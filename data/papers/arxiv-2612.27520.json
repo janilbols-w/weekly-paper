@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.27520",
+  "title": "Measuring the Communication Demands of Mixture-of-Experts Inference",
+  "abstract": "As the balance of artificial intelligence workloads shifts from training toward inference, understanding the communication demands of distributed model serving has become crucial. Large language models (LLMs) are commonly deployed across multi-GPU serving systems, where the model architecture and parallelization strategy determine the communication demand. However, distributed inference deployments are relatively recent and often proprietary, limiting access to communication traces and leaving their networking characteristics less understood. This paper characterizes the communication footprint of aggregated and disaggregated LLM inference across large models on NVIDIA A100 and B200 GPUs. We provide three key analyses: (i) how prefill dominates collective communication volume while decode generates most collective calls in disaggregated serving; (ii) how parallelization changes collective algorithm selection and can generate 2.28x as many calls with only 10.1% more bytes; and (iii) how KV-cache transfers exhibit a disproportionate number of copy operations relative to data volume, with Qwen3-235B transferring 33% fewer bytes than DeepSeek-V3 but issuing approximately 22x more copy operations. Our findings highlight the heterogeneous communication requirements of distributed serving and motivate phase- and parallelism-aware communication algorithms in future inference systems.",
+  "url": "https://arxiv.org/abs/2612.27520",
+  "pdf_url": "https://arxiv.org/pdf/2612.27520",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Jason Miller",
+    "Alex Lozano",
+    "Haoxiang Huang",
+    "Amro Awad",
+    "Noa Zilberman"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.NI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "parallelism-communication",
+    "leaf": "Parallelism & Communication",
+    "leaf_zh": "并行与通信"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "collective communication",
+    "distributed inference"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: collective communication, distributed inference",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "As the balance of artificial intelligence workloads shifts from training toward inference, understanding the communication demands of distributed model serving has become crucial.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.27520",
+      "url": "https://arxiv.org/abs/2612.27520"
+    }
+  ]
+}

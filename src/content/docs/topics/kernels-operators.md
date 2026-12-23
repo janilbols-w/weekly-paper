@@ -5,10 +5,11 @@ description: "Kernels & Operator Fusion"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合**
 
-累计收录 **61** 篇。
+累计收录 **62** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Argus: A GPU Tooling Framework for Automating Cross-Layer Performance Analysis](../../papers/arxiv-2609.12299/) | 2026-12-22 | 43 |
 | [SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song](../../papers/arxiv-2612.26528/) | 2026-12-17 | 41 |
 | [Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization](../../papers/arxiv-2612.23217/) | 2026-12-16 | 48 |
 | [EvoEngineer: Mastering Automated CUDA Kernel Code Evolution with Large Language Models](../../papers/arxiv-2510.03760/) | 2026-12-15 | 47 |

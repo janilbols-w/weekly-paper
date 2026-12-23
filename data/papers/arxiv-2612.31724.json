@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2612.31724",
+  "title": "Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs",
+  "abstract": "In agentic coding workloads, execution alternates between a large language model (LLM) provider, which serves each LLM call, and a general-purpose CPU, which executes the harness (i.e., the software around the LLM) and its tools. Unlike in conventional LLM serving, the CPU thus lies on the critical path and becomes a bottleneck as LLM serving gets faster: across four real LLM providers, the median CPU share of the end-to-end latency increases from 13.1-26.2% at the slowest provider to 50.3-67.3% at the fastest. Yet, their microarchitectural bottlenecks on high-performance CPUs are underexplored. Our goal is to identify these bottlenecks and how they differ from those of traditional CPU benchmarks (e.g., SPEC CPU, DCPerf). Profiling them is hard: their execution is nondeterministic, and no existing method separates the CPU work of the harness from that of its tools. We develop Sisyphus, which replays these workloads and measures the CPU work of the harness and the tools separately. We rigorously validate that Sisyphus provides reproducible and repeatable executions across many tasks, LLMs, and harnesses. Using Sisyphus, we characterize 36 tasks, two harnesses, two LLMs, and two high-performance CPUs (x86 and ARM), yielding 19 key observations and five implications. Unlike in traditional benchmarks, the single-thread frontend, especially branch prediction, is a key bottleneck: these workloads mispredict branches 2.8-4.2x more often than server workloads, whereas neither halving the cores nor SMT changes their median end-to-end latency by more than 0.3%. Future CPUs should thus strengthen the single-thread frontend, starting with branch prediction, and treat the harness as a first-order design target. Sisyphus is open-source: https://github.com/Huawei-FroSA/Sisyphus",
+  "url": "https://arxiv.org/abs/2612.31724",
+  "pdf_url": "https://arxiv.org/pdf/2612.31724",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Jeferson Morales Mariciano",
+    "Tianrui Hu",
+    "Giulio Ferraro",
+    "Alesio Demiri",
+    "Jianming Cheng",
+    "Cheng Zhang",
+    "Bingyang Liu",
+    "Konstantinos Kanellopoulos",
+    "Onur Mutlu",
+    "Javier Picorel",
+    "Rahul Bera"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.AR",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/Huawei-FroSA/Sisyphus",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 48,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 10,
+    "reproducibility": 8,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "quantitative claim detected",
+    "code/artifact link detected"
+  ],
+  "summary_en": "In agentic coding workloads, execution alternates between a large language model (LLM) provider, which serves each LLM call, and a general-purpose CPU, which executes the harness (i.e., the software around the LLM) and its tools.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [
+    "2026-W52"
+  ],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.31724",
+      "url": "https://arxiv.org/abs/2612.31724"
+    }
+  ]
+}

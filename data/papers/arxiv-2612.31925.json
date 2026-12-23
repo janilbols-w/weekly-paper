@@ -1,0 +1,80 @@
+{
+  "id": "arxiv:2612.31925",
+  "title": "MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving",
+  "abstract": "LLM serving increasingly depends on effective KVCache capacity to retain reusable context and sustain concurrent requests. Existing systems maintain two host memory pools for distributed prefix caching and decoding-local offloading. Separate storage and control duplicate KV, discard reusable generated states, and leave scheduling with incomplete information about KV placement and available capacity. We present MonoKV, a SuperPOD-native unified KVCache pool across prefill and decode workers. It exploits the fabric's low cross-node access latency to make shared host memory practical on the decode critical path. Its data management unifies prefix reuse and sparse retrieval over shared pages and promotes full decode-generated pages in place for reuse. Two-tier metadata separates global prefix indexing from per-node physical mappings, keeping router coordination off the per-step decode path. Building on these mappings, a device-driven engine manages HBM caching and gathers sparse KV directly within static execution graphs. The unified control plane uses the same global metadata to coordinate routing and placement by locality, capacity, and load, deferring decode assignment until prefill completes. We implement MonoKV atop SGLang on an Ascend 910C SuperPOD. On two multi-turn workloads under identical hardware and memory budgets, MonoKV retains up to 2.13x as much unique primary KV and achieves up to 2.90x the output throughput of Mooncake combined with HiSparse, while reducing mean time to first token by up to 71.5%.",
+  "url": "https://arxiv.org/abs/2612.31925",
+  "pdf_url": "https://arxiv.org/pdf/2612.31925",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Chengru Yang",
+    "Yinhe Chen",
+    "Youhui Bai",
+    "Ning Zhao",
+    "Chengjie Tang",
+    "Xingye You",
+    "Yuhang Wang",
+    "Zewen Jin",
+    "Guoyu Wang",
+    "Biao Wang",
+    "Pengcheng Wang",
+    "Chen Sun",
+    "Xia Zhu",
+    "Zhe Chen",
+    "Cheng Li"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 48,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "LLM serving increasingly depends on effective KVCache capacity to retain reusable context and sustain concurrent requests.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.31925",
+      "url": "https://arxiv.org/abs/2612.31925"
+    }
+  ]
+}

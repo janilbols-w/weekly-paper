@@ -5,10 +5,11 @@ description: "Gateway, Routing & Autoscaling"
 
 三级分类：**AI 基础设施 > 服务平台 > Gateway、路由与弹性**
 
-累计收录 **61** 篇。
+累计收录 **62** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [A note on conditional PAC-efficient reasoning in large language model routing](../../papers/arxiv-2512.03057/) | 2026-12-22 | 38 |
 | [Libra: Unleashing GPU Heterogeneity for High-Performance Sparse Matrix Multiplication](../../papers/arxiv-2506.22714/) | 2026-12-17 | 47 |
 | [Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving](../../papers/arxiv-2612.23026/) | 2026-12-16 | 45 |
 | [Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router](../../papers/arxiv-2612.18311/) | 2026-12-14 | 49 |
@@ -44,7 +45,7 @@ description: "Gateway, Routing & Autoscaling"
 | [Breaking the Mirror: Activation-Based Mitigation of Self-Preference in LLM Evaluators](../../papers/arxiv-2509.03647/) | 2026-10-07 | 39 |
 | [Collective Bias Mitigation via Model Routing and Collaboration](../../papers/arxiv-2610.03240/) | 2026-10-05 | 44 |
 | [Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of System-1 Decision Models for LLM Agent Harnesses](../../papers/arxiv-2610.02267/) | 2026-10-05 | 43 |
-| [ORACLE: Agentic AI Orchestrator Routing Via Adaptive Verifier Calibration Feedback](../../papers/arxiv-2607.22465/) | 2026-10-01 | 53 |
+| [ORACLE: A Concurrency-Aware Routing and Scheduling Mechanism for Agentic AI](../../papers/arxiv-2607.22465/) | 2026-10-01 | 53 |
 | [SeLMRoute: Probabilistic Semantic Evidence for Large Language Model Routing](../../papers/arxiv-2609.34736/) | 2026-09-28 | 51 |
 | [Planner-as-Router: Joint Plan-Time Model Routing for Cost-Efficient Multi-Agent Workflows](../../papers/arxiv-2609.32917/) | 2026-09-26 | 53 |
 | [Cross-Model Autoscaling for Shared LLM Serving](../../papers/arxiv-2609.29160/) | 2026-09-24 | 44 |

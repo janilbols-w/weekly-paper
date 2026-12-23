@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2605.28208",
+  "title": "FCDC: Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors",
+  "abstract": "Transformer decoding is increasingly constrained by the key-value (KV) cache it must keep resident and re-read across a long session. We present the Ferroelectric Charge-Domain Compute Cell (FCDC), a hafnium-zirconium-oxide (HZO) memcapacitor that stores analog weights as nonvolatile remanent polarization and performs charge-domain vector-matrix multiplication for attention. A full-substrate mode (all q,k,v,o projections and both attention matmuls on FCDC) provides the harder noise test and upper-bounds a narrower KV-coprocessor serving mode. The evaluation is simulation-based (no FCDC device is fabricated), cross-checked across four simulators, and anchored to wafer-scale 10nm-HZO measurements. Across 12 pretrained LLMs (dense to Qwen3-32B fully substituted, plus a 141B Mixtral-8x22B stress test), all-layer noise substitution adds +2.6% WikiText-2 perplexity on Qwen3-32B and +2.9% (five-seed mean) on Mistral-7B-v0.3; five downstream tasks stay within 5% of digital, the deltas hold to 128k context, and the serving mode costs under 0.5% at 7-8B. Analog-input fragility localizes to the value projection, and periphery-side input dithering recovers the worst-case PWM-nonlinearity collapse to near-baseline without retraining. The advantage is not raw multiply-accumulate energy, where the FCDC tile merely matches switched-capacitor SRAM compute-in-memory. It is nonvolatility, no refresh, and KV-cache residency. On measured INT4 decode energy, a workload simulator projects 18-35x lower per-served-token energy on retrieval-augmented generation and agent loops than a single-user GPU, narrowing to 1.4-4.7x against optimized serving baselines (batched vLLM, offload, power-gating) but exceeding 40x on multi-hour parked sessions. Long-residency, persistent-KV serving is the regime where a nonvolatile charge-domain substrate holds a durable advantage over an optimized GPU.",
+  "url": "https://arxiv.org/abs/2605.28208",
+  "pdf_url": "https://arxiv.org/pdf/2605.28208",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Faris Abouagour"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.ET"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv-cache"
+  ],
+  "score": 47,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv-cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Transformer decoding is increasingly constrained by the key-value (KV) cache it must keep resident and re-read across a long session.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2605.28208",
+      "url": "https://arxiv.org/abs/2605.28208"
+    }
+  ]
+}

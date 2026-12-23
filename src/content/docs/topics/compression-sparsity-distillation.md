@@ -5,10 +5,39 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **995** 篇。
+累计收录 **1024** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [ADP: Activation-Driven Neuron Pruning](../../papers/arxiv-2612.35343/) | 2026-12-22 | 49 |
+| [Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs](../../papers/arxiv-2612.34850/) | 2026-12-22 | 48 |
+| [DECO: Closing the Gap Between Sparse MoE and Dense at Equal Total Parameters](../../papers/arxiv-2605.10933/) | 2026-12-22 | 48 |
+| [Weight-Space Model Pruning](../../papers/arxiv-2612.32566/) | 2026-12-22 | 47 |
+| [Trust-Region On-Policy Sparse Optimization for Pruning Reasoning Language Models](../../papers/arxiv-2612.33368/) | 2026-12-22 | 47 |
+| [Stronger, Yet Not Better: Demystifying Self-Distillation Initialization](../../papers/arxiv-2612.31820/) | 2026-12-22 | 45 |
+| [REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches](../../papers/arxiv-2612.34146/) | 2026-12-22 | 45 |
+| [From Deferral to Learning: Online In-Context Knowledge Distillation for LLM Cascades](../../papers/arxiv-2509.22984/) | 2026-12-22 | 45 |
+| [LoopPrune: Evolutionary Module Selection with Iterative Execution for Efficient Large Language Model Compression](../../papers/arxiv-2612.32834/) | 2026-12-22 | 44 |
+| [GDSD: Reinforcement Learning as Guided Denoiser Self-Distillation for Diffusion Language Models](../../papers/arxiv-2605.29398/) | 2026-12-22 | 44 |
+| [FPD-KG: LLM-Scored Frontier Posterior Distillation for Efficient Knowledge Graph Question Answering](../../papers/arxiv-2612.33447/) | 2026-12-22 | 43 |
+| [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](../../papers/arxiv-2612.35368/) | 2026-12-22 | 42 |
+| [Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k](../../papers/arxiv-2612.33415/) | 2026-12-22 | 41 |
+| [TIDE: Temporal Intervention-Guided Disentangled Evidence Distillation for Offensive Video Understanding](../../papers/arxiv-2612.32790/) | 2026-12-22 | 41 |
+| [LinTree: Hierarchical Tree Compression and Phase-Synchronized Prefixing for Constant-Cost Long-Context Inference](../../papers/arxiv-2612.34279/) | 2026-12-22 | 41 |
+| [ImmuneCoT: Learning Reasoning Immunity via Privileged On-Policy Self-Distillation](../../papers/arxiv-2612.34353/) | 2026-12-22 | 41 |
+| [Can Pruning Improve Reasoning? Revisiting Long-CoT Compression with Capability in Mind for Better Reasoning](../../papers/arxiv-2505.14582/) | 2026-12-22 | 41 |
+| [Be My Tutor: On-Policy Co-Distillation for Mutual LLM Improvement via Peer Feedback](../../papers/arxiv-2606.14368/) | 2026-12-22 | 41 |
+| [SPADE: Sparse Attention for Video Diffusion Transformers Without the Knee](../../papers/arxiv-2612.33740/) | 2026-12-22 | 40 |
+| [Knowledge-Guided On-Policy Self Distillation for Medical MLLMs Continual Learning](../../papers/arxiv-2612.32340/) | 2026-12-22 | 40 |
+| [DashAttention: Differentiable and Adaptive Sparse Hierarchical Attention](../../papers/arxiv-2605.18753/) | 2026-12-22 | 40 |
+| [GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](../../papers/arxiv-2612.28435/) | 2026-12-22 | 39 |
+| [Fast and Accurate 2:4 Pruning with Per-Block Column Permutations](../../papers/arxiv-2612.33774/) | 2026-12-22 | 39 |
+| [Contrastive Self-Distillation from User Feedback](../../papers/arxiv-2612.35151/) | 2026-12-22 | 39 |
+| [LoRA Parameter Generation: What Works and What Comes Next](../../papers/arxiv-2612.32552/) | 2026-12-22 | 38 |
+| [Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs](../../papers/arxiv-2612.33695/) | 2026-12-22 | 38 |
+| [Choose Your Moment: Selective Evolution of LLM Agents via Latent Reasoning Dynamics](../../papers/arxiv-2612.33056/) | 2026-12-22 | 38 |
+| [Bit-Budgeted Federated Distillation and Conformal Prediction for Language Models](../../papers/arxiv-2605.09986/) | 2026-12-22 | 38 |
+| [AME-TS: Anchored Mixture-of-Experts for Time Series Forecasting](../../papers/arxiv-2605.25166/) | 2026-12-22 | 38 |
 | [Don't Tell the Answer, Truly Guide the Reasoning During RL Rollouts](../../papers/arxiv-2510.09388/) | 2026-12-21 | 45 |
 | [Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood](../../papers/arxiv-2612.29610/) | 2026-12-21 | 42 |
 | [Geometric Decomposition of Reasoning Logic in Latent Spaces](../../papers/arxiv-2612.28819/) | 2026-12-21 | 41 |
@@ -636,7 +665,7 @@ description: "Compression, Sparsity & Distillation"
 | [Faster Block-Diffusion Serving with Distribution-Free Risk Guarantees](../../papers/arxiv-2609.33887/) | 2026-09-27 | 41 |
 | [Fisher-Informed Recalibration for Feedback-Based On-Policy Self-Distillation of LLMs](../../papers/arxiv-2609.34009/) | 2026-09-27 | 39 |
 | [A Statistical Perspective on Knowledge Distillation: Foundations, Classical Methods, and Large Language Model Extensions](../../papers/arxiv-2609.33727/) | 2026-09-27 | 38 |
-| [Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction](../../papers/arxiv-2609.32353/) | 2026-09-26 | 48 |
+| [Fewer Tokens, More Self-Teaching: On-Policy Self-Distillation for Extreme Visual Token Reduction](../../papers/arxiv-2609.32353/) | 2026-09-26 | 49 |
 | [Elastic Selective Spectral Hybrids for Train-Once, Export-Many Budgeted Inference](../../papers/arxiv-2609.32486/) | 2026-09-26 | 46 |
 | [Learning an Anchored Prompt Space for Continual Adaptation of Large Language Models](../../papers/arxiv-2609.32499/) | 2026-09-26 | 38 |
 | [Task-Aware Spectral Pruning: A Mixture-of-Masks Framework for Efficient LLM Inference](../../papers/arxiv-2609.29499/) | 2026-09-25 | 53 |

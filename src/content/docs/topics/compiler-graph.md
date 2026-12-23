@@ -5,10 +5,16 @@ description: "Compiler & Graph Optimization"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化**
 
-累计收录 **168** 篇。
+累计收录 **174** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Multi-Agent Reinforcement Learning for MLIR Compiler Optimization](../../papers/arxiv-2612.32670/) | 2026-12-22 | 46 |
+| [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](../../papers/arxiv-2612.34655/) | 2026-12-22 | 42 |
+| [TrustRTL: Trustworthy RTL Code Generation Through Domain-Specific LLM Unlearning](../../papers/arxiv-2612.32734/) | 2026-12-22 | 41 |
+| [Paradigm Bias in Code Generation: Diagnosing and Mitigating the Iterative-Recursive Asymmetry in LLMs with LRLBench](../../papers/arxiv-2612.34275/) | 2026-12-22 | 41 |
+| [MTAC-IFBench: Benchmarking Instruction-Following in Multi-Turn Agentic Coding](../../papers/arxiv-2609.14992/) | 2026-12-22 | 39 |
+| [QADA: Quality-Aware Data Augmentation for Verilog Code Generation](../../papers/arxiv-2612.33301/) | 2026-12-22 | 38 |
 | [EnchTable: Unified Safety Alignment Transfer in Fine-tuned Large Language Models](../../papers/arxiv-2511.09880/) | 2026-12-17 | 44 |
 | [Performance Evaluation of VibeCodeHPC with a Supervisor LLM](../../papers/arxiv-2612.26647/) | 2026-12-17 | 41 |
 | [Hardware Hallucinations: When Code Agents Fabricate Hardware Facts](../../papers/arxiv-2612.19170/) | 2026-12-15 | 40 |

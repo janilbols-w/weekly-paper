@@ -5,10 +5,16 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **204** 篇。
+累计收录 **210** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs](../../papers/arxiv-2612.32061/) | 2026-12-22 | 45 |
+| [Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding](../../papers/arxiv-2612.32635/) | 2026-12-22 | 42 |
+| [Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU](../../papers/arxiv-2612.34918/) | 2026-12-22 | 42 |
+| [DEX: Parallel Depth Exploration for Speculative Decoding](../../papers/arxiv-2606.29223/) | 2026-12-22 | 41 |
+| [Pipelining the Loop Lattice: Exact Block-Speculative Decoding for Looped Language Models](../../papers/arxiv-2612.33353/) | 2026-12-22 | 39 |
+| [OmegaLoop: Towards Scalable Deep Looping in Language Models](../../papers/arxiv-2612.35519/) | 2026-12-22 | 38 |
 | [Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding](../../papers/arxiv-2612.26162/) | 2026-12-17 | 51 |
 | [Zero Entropy Speculative Decoding](../../papers/arxiv-2612.25280/) | 2026-12-17 | 45 |
 | [ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference](../../papers/arxiv-2612.26034/) | 2026-12-17 | 41 |
@@ -113,7 +119,7 @@ description: "Speculative Decoding"
 | [FOLD: Position-Free Far Memory with Local Order for Long-Context Speculative Decoding](../../papers/arxiv-2610.20392/) | 2026-10-14 | 45 |
 | [SP$^2$ec: Adaptive Self-Speculative Decoding for Vision-Language Models](../../papers/arxiv-2610.18735/) | 2026-10-13 | 46 |
 | [Contextual Correction of Parallel Draftsfor Speculative Decoding](../../papers/arxiv-2610.12570/) | 2026-10-12 | 50 |
-| [Surfing the Activation Wave: Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding](../../papers/arxiv-2610.12939/) | 2026-10-12 | 42 |
+| [Surfing the Activation Wave: Analyzing the Information and Geometry of LLM Hidden States for Speculative Decoding](../../papers/arxiv-2610.12939/) | 2026-10-12 | 41 |
 | [PIG: Parallel Inconsistency Guidance for Accelerating Diffusion Language Models](../../papers/arxiv-2610.17375/) | 2026-10-12 | 38 |
 | [APCD: Adaptive Path-Contrastive Decoding for Reliable Large Language Model Generation](../../papers/arxiv-2605.09492/) | 2026-10-08 | 46 |
 | [Training Parallel Speculative Draft Models by Directly Minimizing Expected Decoding Rounds](../../papers/arxiv-2610.10411/) | 2026-10-08 | 38 |

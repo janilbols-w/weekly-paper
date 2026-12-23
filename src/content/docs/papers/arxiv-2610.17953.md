@@ -5,7 +5,7 @@ description: "Large language models have evolved from single-turn chatbots into 
 
 **评分：45/100** · LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏
 
-[论文原文](http://arxiv.org/abs/2610.17953v1) · [PDF](https://arxiv.org/pdf/2610.17953v1)
+[论文原文](https://arxiv.org/abs/2610.17953) · [PDF](https://arxiv.org/pdf/2610.17953)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ Large language models have evolved from single-turn chatbots into interactive ag
 ## 元数据
 
 - 作者：Guanting Dong, Xinyu Yang, Jiajie Jin, Yuyang Hu, Xiaoshuai Song, Yifei Chen, Xiaoxi Li, Jiejun Tan, Yutao Zhu, Tat-Seng Chua, Ji-Rong Wen, Zhicheng Dou
-- 发布：2026-10-13；更新：2026-10-13
-- 来源：arXiv；Venue：未确认
+- 发布：2026-10-13；更新：2026-12-22
+- 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/RUC-NLPIR/Agent-Reflex](https://github.com/RUC-NLPIR/Agent-Reflex)
 - 阅读深度：metadata

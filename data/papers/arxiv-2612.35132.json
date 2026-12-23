@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.35132",
+  "title": "Spherical M\\\"obius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization",
+  "abstract": "Standard autoregressive models like Transformers represent hidden states as unbounded Euclidean vectors without concentration semantics, estimating uncertainty via Softmax entropy or external probes. Building on the M\\\"obius group reduction of spherical Kuramoto oscillators, we introduce MobiusPDN, an end-to-end sequence model in a multi-sphere density space without Euclidean residuals or linear heads. Tokens initialize as hyperbolic Poisson kernel densities and evolve inside $(\\mathbb{B}^d)^M$, where $a_m\\in\\mathbb{B}^d$ encodes direction $a_m/\\|a_m\\|_2$ and concentration $r_m=\\|a_m\\|_2\\in(0,1)$. Each layer forms driving fields from analytic barycenters and concentrations, applies an open-ball-preserving M\\\"obius step with shared $W\\in\\mathfrak{so}(d)$, and scores prototypes via hyperbolic Poisson log-kernels. Under strict parameter matching ($N_{\\mathrm{MobiusPDN}}\\le N_{\\mathrm{TF}}$), RoPE Transformers stall at the prior plateau on two exact-Bayes tasks (KL 0.796, 1.827; norms 25-400), while multi-sphere MobiusPDN converges on all seeds (best KL 0.020, 0.026; $(S^{31})^4$: 0.026, 0.031). Fixed-radius ablations ($r\\equiv 0.50$) solve changepoint tracking ($V=32$) but fail on conflict recall ($V=145$), while contrasting exact M\\\"obius evolution with a faster pullback approximation. Probe-free native radius detects conflict (AUROC 0.857 for $(S^{31})^4$, above entropy 0.761; 0.968 for $(S^{127})^1$, vs. 0.472 for Transformer norms). A 7-point sweep ($S^{127}$ to $S^1$) shows near-100% utilization, fault tolerance under masking, and cross-domain scaling laws. Base models ($W=0$) beat baselines on MAD fuzzy recall (NLL 0.132 vs. 0.416) and TinyStories 0.9M (PPL 18.73 vs. 19.23), while on WikiText-103 (3.36M, 15M tokens) MobiusPDN trails RoPE Transformer (80.90-82.28 vs. 68.57 PPL).",
+  "url": "https://arxiv.org/abs/2612.35132",
+  "pdf_url": "https://arxiv.org/pdf/2612.35132",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Huazhen Ding",
+    "Ben Niu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "math.DS",
+    "cs.LG",
+    "nlin.AO"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "fault-tolerance-elasticity",
+    "leaf": "Fault Tolerance & Elasticity",
+    "leaf_zh": "容错与弹性"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "fault tolerance"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: fault tolerance",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Standard autoregressive models like Transformers represent hidden states as unbounded Euclidean vectors without concentration semantics, estimating uncertainty via Softmax entropy or external probes.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.35132",
+      "url": "https://arxiv.org/abs/2612.35132"
+    }
+  ]
+}

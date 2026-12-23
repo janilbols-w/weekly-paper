@@ -5,10 +5,12 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **209** 篇。
+累计收录 **210** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [An Efficient Gradient-Aware Error-Bounded Lossy Compressor for Federated Learning](../../papers/arxiv-2511.05770/) | 2026-12-22 | 40 |
+| [LongevityEdge: CPU-Only Deployment of a Longevity-Specialized Language Model on a Consumer Laptop](../../papers/arxiv-2612.31421/) | 2026-12-22 | 38 |
 | [Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings](../../papers/arxiv-2612.30317/) | 2026-12-21 | 44 |
 | [MINT: Online Monitoring of Model Internals During Distributed LLM Training](../../papers/arxiv-2612.29748/) | 2026-12-21 | 40 |
 | [Time Series Foundation Models Can Be Effective Forecasters for Irregular Time Series](../../papers/arxiv-2612.29573/) | 2026-12-21 | 38 |
@@ -159,7 +161,6 @@ description: "Distributed Training & Checkpointing"
 | [Learning to Fluctuate: Statistical Foundations for Causal Tabular Pretraining](../../papers/arxiv-2609.26290/) | 2026-09-22 | 39 |
 | [Terminal Shrinkage Averaging Reveals a Schedule-Estimator Interaction in LLM Pretraining](../../papers/arxiv-2609.25482/) | 2026-09-21 | 39 |
 | [Beyond Benchmark Scores: Auditing Medical Vision-Language Models for Chest X-Ray Tuberculosis Screening](../../papers/arxiv-2609.21763/) | 2026-09-21 | 38 |
-| [Matched-Input Estimates Differ in Sign Across Architectures: Auditing EEG Foundation Models on Motor Imagery](../../papers/arxiv-2609.23924/) | 2026-09-20 | 38 |
 | [LLMs Anchor on Chief Complaint and Fail to Integrate Evidence in Sequential Clinical Triage](../../papers/arxiv-2609.22904/) | 2026-09-19 | 38 |
 | [OAK: Restart- and Age-Aware Scheduling for Distributed Machine Learning on Shared GPU Clusters](../../papers/arxiv-2609.19024/) | 2026-09-17 | 45 |
 | [Block Parallelism For Efficient Distributed Long-Context Diffusion Language Model Training](../../papers/arxiv-2609.19242/) | 2026-09-16 | 49 |

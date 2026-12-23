@@ -5,17 +5,25 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **211** 篇。
+累计收录 **218** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving](../../papers/arxiv-2612.31925/) | 2026-12-22 | 48 |
+| [LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems](../../papers/arxiv-2612.31405/) | 2026-12-22 | 48 |
+| [Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs](../../papers/arxiv-2612.31724/) | 2026-12-22 | 48 |
+| [RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs](../../papers/arxiv-2612.32713/) | 2026-12-22 | 46 |
+| [ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back](../../papers/arxiv-2612.34404/) | 2026-12-22 | 45 |
+| [SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity](../../papers/arxiv-2612.32668/) | 2026-12-22 | 44 |
+| [NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage](../../papers/arxiv-2612.33383/) | 2026-12-22 | 43 |
+| [CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving](../../papers/arxiv-2612.33453/) | 2026-12-22 | 41 |
 | [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](../../papers/arxiv-2612.31105/) | 2026-12-21 | 48 |
 | [Lightweight and Scalable Transfer Learning Framework for Load Disaggregation](../../papers/arxiv-2603.04998/) | 2026-12-21 | 44 |
 | [Learning to Cache LoRA Adapters and Route Requests for Edge LLM Serving](../../papers/arxiv-2604.16583/) | 2026-12-21 | 44 |
 | [TENT: A Declarative Slice Spraying Engine for Performant and Resilient Data Movement in Disaggregated LLM Serving](../../papers/arxiv-2604.00368/) | 2026-12-17 | 48 |
-| [CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving](../../papers/arxiv-2612.26616/) | 2026-12-17 | 45 |
 | [SafeServe: Securing LLM Agents via Introspective Serving](../../papers/arxiv-2612.25579/) | 2026-12-17 | 42 |
 | [EvoDP: Capacity- and Prefix-Aware Decode Rank Scheduling for Disaggregated LLM Serving](../../papers/arxiv-2612.26085/) | 2026-12-17 | 42 |
+| [TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving](../../papers/arxiv-2612.26616/) | 2026-12-17 | 41 |
 | [MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines](../../papers/arxiv-2612.22967/) | 2026-12-16 | 41 |
 | [Estimating LLM Serving Latency Near and Beyond the Training Data](../../papers/arxiv-2612.25078/) | 2026-12-16 | 40 |
 | [DP-Prefix: Differentially Private Prefix Cache Sharing on LLM Serving Systems](../../papers/arxiv-2612.23651/) | 2026-12-16 | 39 |
@@ -27,7 +35,6 @@ description: "Serving Engines & Runtimes"
 | [Premix: Towards Optimal Caching for Hybrid LLM Serving](../../papers/arxiv-2612.17776/) | 2026-12-14 | 45 |
 | [LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling](../../papers/arxiv-2612.17465/) | 2026-12-14 | 44 |
 | [CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching](../../papers/arxiv-2612.17357/) | 2026-12-14 | 43 |
-| [Downshift: Workload-Adaptive LLM Serving with Dynamic KV Precision](../../papers/arxiv-2612.18060/) | 2026-12-14 | 42 |
 | [SwiftReboot: Fast LLM Inference Engine Restart through Fine-Grained Resource Reuse](../../papers/arxiv-2612.16000/) | 2026-12-10 | 43 |
 | [CoRoll: Fast and Memory-Efficient Mixed-Version Rollout for Asynchronous RL Post-Training](../../papers/arxiv-2612.16393/) | 2026-12-10 | 41 |
 | [Refit: Model- and Workload-Driven Reconfiguration of Cross-Vendor Clusters for Cost-Efficient LLM Serving](../../papers/arxiv-2612.15982/) | 2026-12-10 | 40 |

@@ -5,10 +5,12 @@ description: "MoE Efficiency"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > MoE 路由与专家优化**
 
-累计收录 **53** 篇。
+累计收录 **55** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [DOT-MoE: Differentiable Optimal Transport for MoEfication](../../papers/arxiv-2606.01666/) | 2026-12-22 | 44 |
+| [Exploiting Token-Expert Affinity for Efficient Distributed DLM-MoE Inference](../../papers/arxiv-2612.34507/) | 2026-12-22 | 42 |
 | [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](../../papers/arxiv-2612.31103/) | 2026-12-21 | 53 |
 | [Image2MUA: Generative Modeling of Trial-Level Macaque MUA with Area Structured Visual Expert Routing](../../papers/arxiv-2612.30364/) | 2026-12-21 | 42 |
 | [Enhancing RT-DETR Efficiency with Mixture of Experts Approach and Matrix Decomposition](../../papers/arxiv-2612.20065/) | 2026-12-15 | 45 |

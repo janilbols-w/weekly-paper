@@ -5,10 +5,19 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **393** 篇。
+累计收录 **402** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Video KV Cache Compression via Coverage-Aware Selection](../../papers/arxiv-2612.31482/) | 2026-12-22 | 50 |
+| [Model as Inference Advisor: Leveraging LLM Semantics for Agentic KV Cache Scheduling](../../papers/arxiv-2612.33167/) | 2026-12-22 | 49 |
+| [FCDC: Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors](../../papers/arxiv-2605.28208/) | 2026-12-22 | 47 |
+| [Co-Optimizing Compute and Network for Fast KV Cache Migration Across LLM Agents](../../papers/arxiv-2612.34363/) | 2026-12-22 | 47 |
+| [Portix: Efficient LLM Inference Rescheduling via Progressive KV Cache Migration](../../papers/arxiv-2612.31839/) | 2026-12-22 | 45 |
+| [Assay: Agents Propose, Code Disposes Large Gate-Guarded Autonomous Optimization of LLM Inference Throughput](../../papers/arxiv-2612.31832/) | 2026-12-22 | 44 |
+| [Construct Before You Repair: Surrogate Contexts for Non-Prefix KV Cache Reuse](../../papers/arxiv-2612.32638/) | 2026-12-22 | 42 |
+| [Unlocking Prefix Sharing in Time Series Foundation Models](../../papers/arxiv-2612.34053/) | 2026-12-22 | 41 |
+| [HALO: Hybrid Attention-Linear Block Diffusion Language Models](../../papers/arxiv-2612.33231/) | 2026-12-22 | 39 |
 | [LLM-Codec: Energy-Aware Hardware IP for High-Throughput LLM KV Cache Quantization](../../papers/arxiv-2612.30101/) | 2026-12-21 | 49 |
 | [Reducing KV Cache Restoration Stalls in LLM Serving](../../papers/arxiv-2612.29939/) | 2026-12-21 | 44 |
 | [EmbedKV: Scalable KV Cache Compression via Embedded Transform Coding](../../papers/arxiv-2612.30841/) | 2026-12-21 | 42 |
@@ -201,8 +210,8 @@ description: "Attention & KV Cache"
 | [OScaR: The Occam's Razor for Extreme KV Cache Quantization in LLMs and Beyond](../../papers/arxiv-2605.19660/) | 2026-10-15 | 55 |
 | [PriorityFEC: Deadline-Aware Streaming FEC for KV-Cache Handoff in Edge Multi-Agent Systems](../../papers/arxiv-2610.21390/) | 2026-10-15 | 45 |
 | [When the KV Cache Is Slower Than the GPU: Scaling Remote KV Tiers for Context-Parallel Prefill](../../papers/arxiv-2610.21500/) | 2026-10-15 | 44 |
-| [Range: Decoupling KV-Cache Reuse Granularity from Storage Work](../../papers/arxiv-2610.21241/) | 2026-10-15 | 44 |
 | [Efficient KV Cache Migration for Geo-Distributed LLM Inference in Collaborative Edge Computing](../../papers/arxiv-2610.22172/) | 2026-10-15 | 44 |
+| [It's the Cache Layer, Not the Issuer: Measuring LLM KV-Cache Restore from NVMe SSDs](../../papers/arxiv-2610.21241/) | 2026-10-15 | 39 |
 | [A Simple Plug-in for Improving Eviction-Based KV Cache Compression](../../papers/arxiv-2605.23258/) | 2026-10-15 | 38 |
 | [Delta Tokenizer: Reference-Identical Tokenization of Session Deltas and Segment-Parallelism for Long Prompts on Multicore CPUs](../../papers/arxiv-2610.19801/) | 2026-10-14 | 43 |
 | [Energy Consumption Analysis of Discrete Diffusion and Autoregressive Language Models](../../papers/arxiv-2610.19855/) | 2026-10-14 | 39 |

@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2511.00739",
+  "title": "Towards Understanding and Analyzing Agentic AI Execution: A CPU-Centric Perspective",
+  "abstract": "Agentic AI systems extend the capabilities of large language models (LLMs) by interleaving reasoning with external tool calls. While GPUs perform most of the computation during LLM inference, CPUs execute local tools and support inference serving. As concurrency increases, these activities can compete for the same CPU cores, leaving the GPU waiting for tool results or for the host to dispatch model calls. Because the GPU continues to draw power while waiting, CPU contention can both limit throughput and increase GPU energy per task. We present a CPU-centric characterization of agentic AI serving. We first classify agentic workflows by their degree of parallelism, use of feedback, and orchestration. Guided by this classification, we profile five representative workloads on two CPU-GPU systems with Intel x86 (Sys 1) and NVIDIA Grace Arm (Sys 2) hosts. We measure end-to-end latency and separately profile the CPU time and microarchitectural behavior of tools and inference serving. We then vary CPU allocation and concurrency to study their impact on throughput and energy per task. Our experiments link CPU bottlenecks and contention to provisioning and energy efficiency. Bottleneck: with one task in flight, CPU-based tools can account for over half of end-to-end latency, while vLLM serving consumes 27-64% of host CPU time. Contention: Reserving two of eight cores for vLLM shifts contention to tools, lowering throughput by 7% for the Theorem-Proving Agent and 26% for the Web-Augmented Agent. Provisioning: across all five workloads with 64 tasks in flight on Sys 2, 8 to 32 cores per GPU suffice to sustain at least 95% of the 72-core throughput. Efficiency: For each of the five workloads, the concurrency that minimizes vLLM serving CPU time per task also minimizes execution-induced (active) energy per task on both the CPU socket and GPU.",
+  "url": "https://arxiv.org/abs/2511.00739",
+  "pdf_url": "https://arxiv.org/pdf/2511.00739",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Ritik Raj",
+    "Souvik Kundu",
+    "Ishita Vohra",
+    "Hong Wang",
+    "Tushar Krishna"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.MA"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "energy-cost-thermal",
+    "leaf": "Energy, Cost & Thermal Efficiency",
+    "leaf_zh": "能耗、成本与散热"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "energy efficiency"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: energy efficiency",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Agentic AI systems extend the capabilities of large language models (LLMs) by interleaving reasoning with external tool calls.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2511.00739",
+      "url": "https://arxiv.org/abs/2511.00739"
+    }
+  ]
+}

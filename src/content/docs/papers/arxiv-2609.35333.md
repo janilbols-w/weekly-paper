@@ -39,7 +39,7 @@ Algorithm Distillation (AD) has demonstrated the remarkable ability of Transform
 ## 元数据
 
 - 作者：Yuanqing Ma, Zhenrui Zheng, Chenjun Xiao
-- 发布：2026-09-30；更新：2026-09-30
+- 发布：2026-09-30；更新：2026-12-22
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

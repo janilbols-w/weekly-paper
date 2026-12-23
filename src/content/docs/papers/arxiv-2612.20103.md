@@ -39,7 +39,7 @@ The Universal Brain Model (UBM) was pretrained on brain recordings from five mod
 ## 元数据
 
 - 作者：Dingkun Liu, Zhu Chen, Zelong Yu, Yuheng Chen, Qifeng Li, Yaozhi Wen, Dongrui Wu
-- 发布：2026-12-15；更新：2026-12-15
+- 发布：2026-12-15；更新：2026-12-22
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

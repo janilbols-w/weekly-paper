@@ -5,10 +5,24 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **557** 篇。
+累计收录 **572** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats](../../papers/arxiv-2612.32523/) | 2026-12-22 | 56 |
+| [INT4 Is All You Need: A Unified Theory of Computing](../../papers/arxiv-2612.34098/) | 2026-12-22 | 54 |
+| [MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs](../../papers/arxiv-2612.33574/) | 2026-12-22 | 51 |
+| [PTQ4SAM3D: Post-Training Quantization for 3Dfying Anything Model](../../papers/arxiv-2612.35145/) | 2026-12-22 | 50 |
+| [MirrorQuant: Learnable Householder Rotations for Low-Bit LLM Quantization](../../papers/arxiv-2612.32221/) | 2026-12-22 | 48 |
+| [Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](../../papers/arxiv-2612.34730/) | 2026-12-22 | 45 |
+| [SOLM: Self-Organizing Lattice Memory for LLM Agents](../../papers/arxiv-2612.34169/) | 2026-12-22 | 44 |
+| [Big Model, Fixed GPUs: Multi-GPU LLM Inference That Fits, Runs Fast, and Stays Accurate](../../papers/arxiv-2612.31723/) | 2026-12-22 | 43 |
+| [Admission Before Arithmetic: Scaling and Anti-Scaling in LLM Inference](../../papers/arxiv-2612.32537/) | 2026-12-22 | 43 |
+| [Lower Bounds on Layerwise Calibration Error in Post-Training Neural-Network Weight Quantization](../../papers/arxiv-2612.31837/) | 2026-12-22 | 42 |
+| [Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks](../../papers/arxiv-2612.31600/) | 2026-12-22 | 39 |
+| [CRED: Contrastive Residual Embedding Decoding for Selective Concept Suppression in Large Language Models](../../papers/arxiv-2612.33835/) | 2026-12-22 | 39 |
+| [Making Self-Drafting Fast on a Hybrid Model: A Study of Uno on Qwen3.8-27B](../../papers/arxiv-2612.33910/) | 2026-12-22 | 38 |
+| [Benchmarking System Dynamics AI Assistants: Cloud Versus Local LLMs on CLD Extraction and Discussion](../../papers/arxiv-2604.18566/) | 2026-12-22 | 38 |
 | [VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding](../../papers/arxiv-2612.30433/) | 2026-12-21 | 43 |
 | [Stacking LLM Inference Optimizations: When Individual Speedups Fail to Combine](../../papers/arxiv-2612.29477/) | 2026-12-21 | 43 |
 | [GO-KGC: A Family of Compact Open LLMs for Knowledge Graph Extraction from Text](../../papers/arxiv-2612.31092/) | 2026-12-21 | 38 |
@@ -19,9 +33,9 @@ description: "Quantization & Low Precision"
 | [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](../../papers/arxiv-2612.26652/) | 2026-12-17 | 41 |
 | [The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models](../../papers/arxiv-2612.24159/) | 2026-12-16 | 49 |
 | [SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning](../../papers/arxiv-2612.24385/) | 2026-12-16 | 45 |
+| [Asymmetric 3D Cross-Layer Autoencoders with Transcendental-Free Companding for Low-Compute LLM Weight Compression](../../papers/arxiv-2612.23087/) | 2026-12-16 | 45 |
 | [Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning](../../papers/arxiv-2612.23864/) | 2026-12-16 | 44 |
 | [Entropy-Constrained Adaptive Stochastic Quantization](../../papers/arxiv-2608.18147/) | 2026-12-16 | 44 |
-| [Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression](../../papers/arxiv-2612.23087/) | 2026-12-16 | 44 |
 | [Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input](../../papers/arxiv-2612.23074/) | 2026-12-16 | 41 |
 | [Can a weight editor still identify its target after quantization?](../../papers/arxiv-2612.23086/) | 2026-12-16 | 38 |
 | [Quantization-Aware Non-Linear Primitives: A Self-Contained RVV ISA Extension for AI Inference](../../papers/arxiv-2612.21969/) | 2026-12-15 | 50 |
@@ -31,6 +45,7 @@ description: "Quantization & Low Precision"
 | [What It Costs to Remember: The Energy of Cached Context in LLM Agents](../../papers/arxiv-2612.20495/) | 2026-12-15 | 39 |
 | [Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics](../../papers/arxiv-2612.19091/) | 2026-12-15 | 39 |
 | [Where Does 4-Bit Quantization Break the Safety of Vision-Language Models?](../../papers/arxiv-2612.17862/) | 2026-12-14 | 51 |
+| [Downshift: Dynamic KV Cache Quantization to Avoid Preemption in LLM Serving](../../papers/arxiv-2612.18060/) | 2026-12-14 | 48 |
 | [Bias in Quantized MLLMs: Abstention Shifts and Output Instability](../../papers/arxiv-2612.18591/) | 2026-12-14 | 44 |
 | [Not All Linguistic Capabilities Degrade Equally Under Quantization](../../papers/arxiv-2612.17349/) | 2026-12-14 | 42 |
 | [Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models](../../papers/arxiv-2612.18699/) | 2026-12-14 | 38 |

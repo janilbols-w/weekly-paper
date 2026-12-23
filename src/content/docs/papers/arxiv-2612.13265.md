@@ -39,7 +39,7 @@ Mixture-of-Experts (MoE) models have pushed the frontier of open language models
 ## 元数据
 
 - 作者：Daize Dong, Ximeng Sun, Shwai He, Huanwei Di, Ang Li, Hongyi Wang, Jiang Liu
-- 发布：2026-12-08；更新：2026-12-17
+- 发布：2026-12-08；更新：2026-12-22
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/DaizeDong/moe-routing-predictability](https://github.com/DaizeDong/moe-routing-predictability)
 - 阅读深度：metadata

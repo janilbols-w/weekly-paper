@@ -5,10 +5,15 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **153** 篇。
+累计收录 **158** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Characterizing the Design Space of Heterogeneous and Hierarchical Processors for LLMs](../../papers/arxiv-2502.13113/) | 2026-12-22 | 50 |
+| [Matrix Multiplier Unit Based on LUTRAM Memory-Distributed Systolic Arrays on FPGAs](../../papers/arxiv-2612.33878/) | 2026-12-22 | 48 |
+| [Contour Monte Carlo: Sampling via Energy Level Sets](../../papers/arxiv-2612.32441/) | 2026-12-22 | 45 |
+| [Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents](../../papers/arxiv-2612.31866/) | 2026-12-22 | 39 |
+| [Loop.xpu: Efficient Looped Language Model Inference on Heterogeneous Mobile SoCs](../../papers/arxiv-2612.32117/) | 2026-12-22 | 38 |
 | [Quantifying the Divergence Between Operation-Based Complexity Metrics and Measured Energy Consumption in Edge Inference](../../papers/arxiv-2612.30823/) | 2026-12-21 | 44 |
 | [SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators](../../papers/arxiv-2612.31236/) | 2026-12-21 | 40 |
 | [AlignDiag: Stage-Aware Multi-Source Diagnosis for Cross-Hardware Training Migration](../../papers/arxiv-2612.25179/) | 2026-12-17 | 40 |

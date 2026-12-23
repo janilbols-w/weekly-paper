@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2511.05770",
+  "title": "An Efficient Gradient-Aware Error-Bounded Lossy Compressor for Federated Learning",
+  "abstract": "Deep learning training produces gradients as large as the model at every iteration, and moving these gradients can dominate the training time. Error-bounded lossy compressors (EBLCs), which keep every value within a user-specified bound, have proven effective for gradients in federated and distributed training. The compression ratio of an EBLC depends heavily on prediction accuracy, yet most existing predictors were designed for smooth scientific data and are therefore suboptimal for gradients. To improve the compression ratio on gradient data, we propose ZEST, a spatiotemporal prediction scheme that replaces these predictors with ones built on the structure of gradients. Within an iteration, each weight gradient sums outer products of layer inputs and back-propagated errors. As these inputs are strongly correlated, the gradients of fully connected and attention layers often exhibit low effective rank, and the elements of a convolution kernel tend to share a sign. Across iterations, gradient magnitudes and the dominant subspaces of gradient matrices persist. A sign-magnitude predictor, a low-rank predictor, and subspace reuse turn this structure into small residuals. On six workloads, from CNNs to GPT-2 pre-training, ZEST compresses up to 2.76x as much as the best error-bounded or quantization baseline at the same bound and 1.69-7.54x as much at the accuracy of uncompressed training. On one GPU, it compresses at up to 100 GB/s and decompresses at up to 201 GB/s.",
+  "url": "https://arxiv.org/abs/2511.05770",
+  "pdf_url": "https://arxiv.org/pdf/2511.05770",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Zhijing Ye",
+    "Sheng Di",
+    "Jiamin Wang",
+    "Zhiqing Zhong",
+    "Zhaorui Zhang",
+    "Xiaodong Yu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distributed training"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distributed training",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Deep learning training produces gradients as large as the model at every iteration, and moving these gradients can dominate the training time.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2511.05770",
+      "url": "https://arxiv.org/abs/2511.05770"
+    }
+  ]
+}

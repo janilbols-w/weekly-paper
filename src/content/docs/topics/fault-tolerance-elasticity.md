@@ -5,10 +5,11 @@ description: "Fault Tolerance & Elasticity"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 容错与弹性**
 
-累计收录 **30** 篇。
+累计收录 **31** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Spherical M\"obius-Poisson Density Networks: Native Probability-Density Representations, Hyperbolic Group Evolution, and Multi-Sphere Factorization](../../papers/arxiv-2612.35132/) | 2026-12-22 | 39 |
 | [Provenance-Isolated Epistemic Quorums: Execution-Bound Evidence Certification and Plausible-World Safety Gating in Agentic Control Planes](../../papers/arxiv-2611.32032/) | 2026-11-24 | 40 |
 | [Gradient Manipulation in Distributed Stochastic Gradient Descent with Strategic Agents: Truthful Incentives with Convergence Guarantees](../../papers/arxiv-2603.27962/) | 2026-11-18 | 44 |
 | [Efficient Collaborative LLM Fine-Tuning over Heterogeneous Mobile Devices via Many Backbones to One Side-Network Tuning](../../papers/arxiv-2508.06765/) | 2026-11-04 | 40 |

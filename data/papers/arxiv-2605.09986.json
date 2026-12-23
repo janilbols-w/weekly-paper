@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2605.09986",
+  "title": "Bit-Budgeted Federated Distillation and Conformal Prediction for Language Models",
+  "abstract": "A language model learns from text to predict the next word and to answer questions. Training one usually requires pooling the text, which hospitals and banks often cannot do: privacy rules keep records on site, and remote sites have only slow satellite links. A federated language model avoids pooling: each site learns from its own records and sends short messages to a server that combines them. Such models are in use, but little theory guides two design questions: how far can messages be compressed before the model suffers, and can its answers still carry a reliability guarantee? We bound both. Sites center their word predictions and round them to a few bits after adding a random offset shared with the server. We prove that a bound on the error this adds falls more than fourfold per extra bit, halves when the number of sites doubles, and, at fixed bits per word, does not grow with the vocabulary, so the bits can be chosen from the link capacity before training. For questions, the system returns a short list of candidates containing the correct answer with a chosen probability, such as 90%. Compression keeps this guarantee if the list's cutoff is recalibrated afterward, and we bound the loss otherwise. In experiments with models up to three billion parameters, 8-bit messages cut the 32-bit upload fourfold with no detectable loss in accuracy or reliability, and sites with different model designs train one shared model.",
+  "url": "https://arxiv.org/abs/2605.09986",
+  "pdf_url": "https://arxiv.org/pdf/2605.09986",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Prasanjit Dubey",
+    "Xiaoming Huo"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distillation"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distillation",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "A language model learns from text to predict the next word and to answer questions.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2605.09986",
+      "url": "https://arxiv.org/abs/2605.09986"
+    }
+  ]
+}

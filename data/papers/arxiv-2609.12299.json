@@ -1,0 +1,80 @@
+{
+  "id": "arxiv:2609.12299",
+  "title": "Argus: A GPU Tooling Framework for Automating Cross-Layer Performance Analysis",
+  "abstract": "Modern GPU kernels increasingly exploit specialized hardware and asynchronous execution through software pipelining and warp specialization. Analyzing their performance often requires repeatedly modifying kernels, collecting and correlating measurements from profilers at different abstraction levels, and using intermediate results to guide subsequent runs. These workflows remain largely manual and difficult to automate. We present Argus, a programmable framework for automating cross-layer GPU performance analysis. Argus aligns measurements across profilers using code regions and exposes kernel transformations, compilation, profiling, and analysis as composable tasks. Users can configure built-in workflows or write custom adaptive workflows in Python. Together, these capabilities enable Argus to derive metrics that individual profilers do not directly provide, including asynchronous operation latency and region criticality. On NVIDIA Hopper GPUs, Argus automates microbenchmarking to reveal asynchronous memory transfer saturation and shape-dependent Tensor Core concurrency limits. It guides optimization of FlashAttention and six Liger kernels with up to 1.37 times speedup over their best auto-tuned configurations, and fits performance models to tune multi-GPU communication-computation overlap, outperforming PyTorch's asynchronous tensor parallelism by up to 10.4 percent. An LLM-based kernel optimization agent achieves a 9.3 percent higher geometric-mean speedup with Argus than with standard profilers alone.",
+  "url": "https://arxiv.org/abs/2609.12299",
+  "pdf_url": "https://arxiv.org/pdf/2609.12299",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Jianzhu Yao",
+    "Yue Guan",
+    "Srivatsan Ramesh",
+    "Yuanwei Fang",
+    "Jian Jiao",
+    "Boda Li",
+    "Yueming Hao",
+    "Xinwei Qiang",
+    "Pramod Viswanath",
+    "Yufei Ding",
+    "Bill Yoshimi",
+    "Alexey Loginov",
+    "Shane Nay",
+    "Adnan Aziz"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "kernels-operators",
+    "leaf": "Kernels & Operator Fusion",
+    "leaf_zh": "Kernel 与算子融合"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kernel optimization"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kernel optimization",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Modern GPU kernels increasingly exploit specialized hardware and asynchronous execution through software pipelining and warp specialization.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2609.12299",
+      "url": "https://arxiv.org/abs/2609.12299"
+    }
+  ]
+}

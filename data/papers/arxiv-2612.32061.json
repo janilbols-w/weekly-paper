@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.32061",
+  "title": "MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs",
+  "abstract": "On mobile systems-on-chip (SoCs), text-to-image generation with diffusion transformers (DiTs) incurs high latency. Speculative decoding can reduce this latency by drafting several denoising steps ahead and running the full target model on multiple latent representations in parallel to verify the drafts. On mobile SoCs, however, conventional speculative decoding performs redundant verification and leaves the GPU idle during denoising. We present MobiDraft-DiT, a speculative decoding framework for diffusion transformers on mobile SoCs. MobiDraft-DiT uses risk-based selective verification to choose which denoising steps to verify and reuses cached residuals to reduce verification computation. Its three-phase strategy schedules drafting and direct cached sampling to minimize total denoising cost. MobiDraft-DiT schedules GPU drafting and NPU verification graphs to overlap and uses shared buffers to exchange latent representations and hidden states. On the SM8650, MobiDraft-DiT achieves up to a 2.96x denoising speedup over Target-only in MNN-Diffusion and ONNX Runtime, with comparable generation quality. On the SM8750, it denoises a 256x256 image in 1.88 s using 100-step PixArt-{\\Sigma} with a classifier-free guidance scale of 1.",
+  "url": "https://arxiv.org/abs/2612.32061",
+  "pdf_url": "https://arxiv.org/pdf/2612.32061",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Tianen Song",
+    "Xiao Zhang",
+    "Yan Li",
+    "Mengbai Xiao",
+    "Dongxiao Yu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "speculative-decoding",
+    "leaf": "Speculative Decoding",
+    "leaf_zh": "推测解码"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "speculative decoding"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: speculative decoding",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "On mobile systems-on-chip (SoCs), text-to-image generation with diffusion transformers (DiTs) incurs high latency.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.32061",
+      "url": "https://arxiv.org/abs/2612.32061"
+    }
+  ]
+}

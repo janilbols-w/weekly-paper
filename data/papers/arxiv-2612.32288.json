@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.32288",
+  "title": "ElasticSched: SLO-Aware Spatio-Temporal Scheduling for Concurrent Edge GPU Inference",
+  "abstract": "Edge GPUs increasingly host concurrent deep neural network (DNN) inference applications in separate processes, but GPU contention can cause individual inference requests to miss the latency deadlines specified by their service-level objectives (SLOs). Temporal scheduling controls when an inference's GPU commands advance, whereas spatial allocation controls the GPU capacity assigned to its command stream. As delaying command release consumes deadline slack while allocating more GPU capacity shortens execution time, meeting per-request SLOs under contention requires jointly coordinating temporal and spatial resources. Yet enforcing SLOs transparently across independent inference processes creates a visibility gap: global coordination requires per-inference boundaries and progress, whereas preserving existing application and inference-backend execution paths leaves the scheduler with only stream-ordered CUDA commands. We present ElasticSched, an SLO-aware scheduler that jointly controls command release and per-stream GPU capacity across processes while leaving those execution paths unchanged. To achieve this, ElasticSched buffers intercepted CUDA commands in per-stream queues to recover inference boundaries and progress, then combines this progress with capacity-latency profiles to estimate remaining time under candidate allocations and compare it with the remaining SLO budget. Evaluation of various workloads on an NVIDIA Jetson Orin shows that ElasticSched improves deadline hit rate by up to 31.9 percentage points over the best-performing temporal-only baseline while preserving best-effort throughput, with 1.5-4.3% inference-latency overhead and CPU consumption of 5.7% for process-local clients and 0.15% for the centralized scheduler.",
+  "url": "https://arxiv.org/abs/2612.32288",
+  "pdf_url": "https://arxiv.org/pdf/2612.32288",
+  "published": "2026-12-22",
+  "updated": "2026-12-22",
+  "authors": [
+    "Yuhui Li",
+    "Jiannong Cao",
+    "Ziheng Qin",
+    "Zhaorui Zhang",
+    "Mingjin Zhang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "multitenancy-slo-reliability",
+    "leaf": "Multi-tenancy, SLO & Reliability",
+    "leaf_zh": "多租户、SLO 与可靠性"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "slo"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 11,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: slo",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Edge GPUs increasingly host concurrent deep neural network (DNN) inference applications in separate processes, but GPU contention can cause individual inference requests to miss the latency deadlines specified by their service-level objectives (SLOs).",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-23T04:35:26+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.32288",
+      "url": "https://arxiv.org/abs/2612.32288"
+    }
+  ]
+}

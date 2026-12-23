@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2612.26616",
-  "title": "CP-KV Sharding: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
-  "abstract": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Host HiCache (L2), and Prefill-to-Decode (P->D) transfer. Prior sequence and remote-tier sharding omit global-view DSA prefill prefetching and in-engine L1/L2 folding, while SGLang Layer-split broadcasts each layer's full allocated KV pool regardless of sequence length and lacks Pipeline Parallelism (PP) and simultaneous HiCache+MTP support. We present CP-KV Sharding, a page-orthogonal persistent KV sharding design for CP serving. Using consensus-free block striping (B=16), it unifies MLA latent KV, DSA index_k, and MTP draft states without modifying radix prefix trees or global layer indices. Rank-regularized zero-permute assembly, dynamic scratch, and dual-stream layer-ahead prefetching keep intra-CP traffic proportional to active prefix length while hiding AllGather latency behind intra-node NVLink compute up to 128K. Because sharding is orthogonal to layers, CP-KV Sharding folds Host HiCache by 1/N_cp, aligns staged P->D transfer with local ownership, and runs natively with PP and HiCache+MTP. On production GLM-5.3 deployments, CP-KV Sharding expands HBM capacity by 6.68x (TP8+CP8) and 3.30x (TP4xPP2+CP4, capacity-verified) and quadruples nominal L1+L2 capacity under CP4. On 256K-512K NIAH, it cuts L1 TTFT by 2.28-2.43x and L2 TTFT by up to 42.3% over Layer-split, outperforming it on all cold misses. On multi-turn sessions, it raises SLA concurrency by 3.5x and peak output throughput by 2.14x while sustaining a 98.66% warm hit rate over an all-CP P->D Native+HiCache baseline.",
+  "title": "TriShard: Breaking the KV Capacity Wall in Context Parallelism for Long-Context LLM Serving",
+  "abstract": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by partitioning queries across N_cp ranks to avoid duplicated O(S^2) Indexer scoring. However, native CP replicates the persistent Key-Value (KV) cache across all ranks, shrinking effective GPU HBM capacity by N_cp, multiplying Host HiCache DRAM by N_cp, and complicating Prefill-to-Decode (P->D) transfer. Within SGLang, Layer-split broadcasts each layer's allocated pool regardless of prompt length and lacks Pipeline Parallelism (PP) and joint HiCache+MTP support, while concurrent upstream KVShard (v0.5.23) adopts page-level sequence sharding. We present TriShard, an independently developed page-orthogonal persistent KV sharding system unifying MLA latent KV, DSA indexer keys K_idx, and MTP draft KV across all three serving tiers under deterministic page/block striping. TriShard pairs shared rank-grouped zero-permute read assembly, dual-stream layer-ahead prefetching, and 1/N_cp Host HiCache folding with configurable dynamic scratch buffering and segmented multi-writer P->D staging, keeping intra-CP traffic proportional to active prefix length while composing with PP and HiCache+MTP. On GLM-5.3, TriShard expands logical HBM capacity by 6.68x (TP8+CP8) and 3.30x (TP4xPP2+CP4, capacity-verified), quadruples nominal L1+L2 capacity under CP4, cuts 256K-512K L1 TTFT by 2.28-2.43x and L2 TTFT by up to 42.3% over Layer-split, and raises tested SLA multi-turn concurrency by 3.5x (2.14x peak SLA output throughput) over all-CP P->D Native+HiCache. Controlled studies alongside SGLang KVShard (v0.5.23) show that configurable dynamic scratch initializes a tight-HBM 1M+MTP+staging prefill pool (1,748,992 logical slots, 95.72 GB KV), while same-build P->D staging toggles at concurrency one cut median TTFT by 22.5%-26.5% (512K L2, 900K L1/L2), 4.2% (512K L1), and 0.8% (900K cold).",
   "url": "https://arxiv.org/abs/2612.26616",
   "pdf_url": "https://arxiv.org/pdf/2612.26616",
   "published": "2026-12-17",
-  "updated": "2026-12-17",
+  "updated": "2026-12-22",
   "authors": [
     "Hao Yin",
     "Yichen Wang",
@@ -38,12 +38,12 @@
   "keyword_evidence": [
     "llm serving"
   ],
-  "score": 45,
+  "score": 41,
   "score_components": {
     "relevance": 16,
     "novelty": 5,
-    "rigor": 7,
-    "practical_impact": 12,
+    "rigor": 5,
+    "practical_impact": 10,
     "reproducibility": 2,
     "credibility": 3
   },
@@ -52,13 +52,13 @@
     "quantitative claim detected",
     "no code link detected in metadata"
   ],
-  "summary_en": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by up to 2.26x at 128K by partitioning O(S^2) Indexer queries across ranks, but native CP replicates persistent KV caches across all N_cp ranks, creating cascading three-tier redundancy across GPU HBM (L1), Host HiCache (L2), and Prefill-to-Decode (P->D) transfer.",
+  "summary_en": "Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by partitioning queries across N_cp ranks to avoid duplicated O(S^2) Indexer scoring.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-18T04:38:55+00:00",
-  "last_seen": "2026-12-22T04:35:25+00:00",
+  "last_seen": "2026-12-23T04:35:26+00:00",
   "featured_weeks": [],
   "source_records": [
     {

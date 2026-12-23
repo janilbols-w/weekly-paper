@@ -1,5 +1,5 @@
 ---
-title: "ATEST: Adaptive Resource-Aware Test-Time Scaling for LLM Inference"
+title: "ATEST: Resource-Aware Adaptive Self-Consistency for Efficient Sampling in LLM Reasoning"
 description: "Test-time scaling (TTS) improves large language model (LLM) reasoning by sampling multiple answers, but fixed sampling budgets ignore both query difficulty and the changing energy cost of inference under GPU contention."
 ---
 
@@ -39,7 +39,7 @@ Test-time scaling (TTS) improves large language model (LLM) reasoning by samplin
 ## 元数据
 
 - 作者：Mobina Kashaniyan, Ali Jannesari
-- 发布：2026-10-20；更新：2026-10-21
+- 发布：2026-10-20；更新：2026-12-22
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata
