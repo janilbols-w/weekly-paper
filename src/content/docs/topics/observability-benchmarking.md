@@ -5,10 +5,11 @@ description: "Observability & Benchmarking"
 
 三级分类：**AI 基础设施 > 服务平台 > 可观测性与 Benchmark**
 
-累计收录 **53** 篇。
+累计收录 **54** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Physics-Based Scientific Machine Learning Framework for Attenuation-Aware X-ray Fluorescence Tomography](../../papers/arxiv-2612.35573/) | 2026-12-23 | 38 |
 | [What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection](../../papers/arxiv-2612.24386/) | 2026-12-16 | 42 |
 | [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](../../papers/arxiv-2602.17954/) | 2026-12-16 | 42 |
 | [SIEVE: Scalable Interpretability & EValuation Engine](../../papers/arxiv-2612.24307/) | 2026-12-16 | 39 |

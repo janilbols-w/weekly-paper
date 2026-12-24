@@ -39,7 +39,7 @@ Standard autoregressive (AR) decoding generates one token per sequence per forwa
 ## 元数据
 
 - 作者：Yong Liu, Yeonjoon Jung, Xiaoyou Wu, Yuxuan Lou, Scott Hoang, Ajay Jaiswal, Faith Ilhan, Han-byul Kim, Lauren Hannah, Richa Dixit, Minsik Cho, Cho-Jui Hsieh, Yingyan Celine Lin
-- 发布：2026-12-21；更新：2026-12-21
+- 发布：2026-12-21；更新：2026-12-23
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

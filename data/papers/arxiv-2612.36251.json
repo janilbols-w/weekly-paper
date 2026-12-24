@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.36251",
+  "title": "LLM-PTP: A Transparent and Adaptive GPU+PIM Co-Design for LLM Inference",
+  "abstract": "Large language model (LLM) inference exhibits strong phase asymmetry: prefill is largely compute-bound, whereas decoding is increasingly bottlenecked by memory-intensive KV-cache accesses. GPU+PIM heterogeneous architectures are a promising solution, but existing designs still suffer from costly GPU-side layout adaptation, static offloading decisions that fail to track runtime dynamics, and weak support for online data-layout maintenance. To address these limitations, we propose LLM-PTP, a GPU+PIM co-design for LLM inference with transparent address management. LLM-PTP introduces a SRAM+ATU-based translation layer that decouples GPU requests from PIM physical organization and eliminates explicit GPU-side data reorganization. It further combines a layer-wise runtime-corrected scheduler with an Active/Shadow dual-table mechanism to support adaptive operator placement and low-disruption online remapping. Evaluations on gem5 show that LLM-PTP improves end-to-end decoding performance over PAISE by up to $4.3\\%$ on GPT-2 and $4.0\\%$ on Llama2-7B, while substantially reducing PIM ingress adaptation overhead and incurring negligible average overhead for online remapping. These results demonstrate that LLM-PTP provides a practical and efficient GPU+PIM architecture for long-context LLM inference.",
+  "url": "https://arxiv.org/abs/2612.36251",
+  "pdf_url": "https://arxiv.org/pdf/2612.36251",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Gang Liu",
+    "Guizhe Zhang",
+    "Junyan Hu",
+    "Jianguo Chen",
+    "Lixin Duan"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv-cache"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv-cache",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large language model (LLM) inference exhibits strong phase asymmetry: prefill is largely compute-bound, whereas decoding is increasingly bottlenecked by memory-intensive KV-cache accesses.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.36251",
+      "url": "https://arxiv.org/abs/2612.36251"
+    }
+  ]
+}

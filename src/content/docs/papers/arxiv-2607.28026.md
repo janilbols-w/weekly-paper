@@ -39,7 +39,7 @@ Recent advances in post-training Large Language Models (LLMs) increasingly rely 
 ## 元数据
 
 - 作者：Xingjian Wu, Junlin Liu, Xingchen Liu, Xuhang Zhu, Jianing Wang, Linsen Guo, Xiaoyu Li, Xuezhi Cao, Xunliang Cai
-- 发布：2026-12-15；更新：2026-12-15
+- 发布：2026-12-15；更新：2026-12-23
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

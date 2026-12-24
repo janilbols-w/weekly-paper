@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.37091",
+  "title": "Dedicated Results Without Dedicated GPUs: Whole-GPU Sharing with Dresha",
+  "abstract": "The rise of large language models (LLMs) has made GPUs scarce. Two classes of workloads compete for them. Resident workloads include LLM inference and training, and burst tests include kernel tuning and smoke tests. Burst tests require accurate timing, correct results and fault isolation, so each test runs alone on a dedicated GPU. Tests must also start promptly, so teams reserve many GPUs, which remain mostly idle. To avoid this waste, tests could share GPUs with each other and with resident workloads, and even harvest their idle bubbles and unused memory. However, existing sharing mechanisms distort test results or severely slow down resident workloads. We present Dresha, a GPU-sharing layer between applications and the GPU driver that modifies neither. With stream-boundary switching, Dresha hands over the whole GPU between kernels or in idle bubbles without losing state, providing millisecond-scale exclusive windows with dedicated-GPU performance. An elastic isolation domain confines each test's faults to a private context and virtualizes reserved memory for on-demand, in-place reassignment. Finally, an SLO-aware co-scheduler budgets every window against each workload's target, keeping services within their SLOs. In our evaluation, test timings stay within 1% of dedicated GPUs at the median and resident workloads meet their targets.",
+  "url": "https://arxiv.org/abs/2612.37091",
+  "pdf_url": "https://arxiv.org/pdf/2612.37091",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Yicheng Xing",
+    "Dahu Feng",
+    "Luping Shi",
+    "Rong Zhao"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.OS"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "cluster-resource",
+    "group": "Cluster & Resource Systems",
+    "group_zh": "集群与资源系统",
+    "leaf_id": "gpu-scheduling-virtualization",
+    "leaf": "GPU Scheduling & Virtualization",
+    "leaf_zh": "GPU 调度与虚拟化"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu sharing"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu sharing",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "The rise of large language models (LLMs) has made GPUs scarce.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.37091",
+      "url": "https://arxiv.org/abs/2612.37091"
+    }
+  ]
+}

@@ -5,10 +5,11 @@ description: "Multi-tenancy, SLO & Reliability"
 
 三级分类：**AI 基础设施 > 服务平台 > 多租户、SLO 与可靠性**
 
-累计收录 **51** 篇。
+累计收录 **52** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Compass: SLO-aware Query Planner for Compound AI Serving at Scale](../../papers/arxiv-2504.16397/) | 2026-12-23 | 48 |
 | [ElasticSched: SLO-Aware Spatio-Temporal Scheduling for Concurrent Edge GPU Inference](../../papers/arxiv-2612.32288/) | 2026-12-22 | 46 |
 | [The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?](../../papers/arxiv-2612.19471/) | 2026-12-15 | 38 |
 | [Unison: SLO-Driven Bandwidth Scheduling for Elastic LLM Serving](../../papers/arxiv-2612.16457/) | 2026-12-10 | 41 |

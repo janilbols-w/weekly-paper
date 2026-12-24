@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.36734",
+  "title": "Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning",
+  "abstract": "LLMs have recently improved in their planning capabilities. The biggest improvements have occurred since reasoning models came into play. However, the reason for this improvement is not fully understood. Training recipes used for frontier models are rarely available to the public, and their data mixtures are often kept secret. In this paper, we present empirical results with open-weight models to better understand how LLMs can improve their planning capabilities. We focus on reinforcement learning (RL) post-training, the training stage most frequently credited with improvements in reasoning tasks for LLMs. We study three different recipes for RL post-training. First, we study its use for training expert models, where one model is trained for a single domain. This is analogous to the most common approaches in planning, where we try to learn a heuristic function, a policy, or another source of knowledge targeted to a single domain. Second, we analyze the possibilities of training generalist models that are trained over multiple domains at once. Lastly, we study the recent multi-teacher on-policy distillation (MOPD) approaches. The idea is to combine the two previous approaches: we first train expert domain models and then we distill these models into a single generalist model. We run an empirical study of these three recipes on domains of the IPC 2023 Learning Track using two open-weight models, Gemma 4 E4B and Ministral 3 3B Reasoning. In our results, both the generalist and the distilled models outperform the experts across all tested comparisons, including when normalizing for compute and the number of training updates. Between the two, MOPD offers a low-cost way to unify existing experts while preserving shorter reasoning traces, while joint RL post-training generalizes further, especially on larger tasks and fresh unseen domains.",
+  "url": "https://arxiv.org/abs/2612.36734",
+  "pdf_url": "https://arxiv.org/pdf/2612.36734",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Augusto B. Corr\\^ea",
+    "Luckeciano C. Melo",
+    "Andr\\'e G. Pereira",
+    "Levi H. S. Lelis"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distillation"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 5,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distillation",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "LLMs have recently improved in their planning capabilities.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.36734",
+      "url": "https://arxiv.org/abs/2612.36734"
+    }
+  ]
+}

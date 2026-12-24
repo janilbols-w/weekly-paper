@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2603.12976",
+  "title": "SCOPE: Scalable Training-Free Semantic Coreset Selection for Long-Tailed Federated Learning",
+  "abstract": "Scientific collaborations use federated learning to train models across sites without centralizing instrument data. Pruning redundant samples can shorten training rounds, but local pruning may discard examples of a class that is common at one site and rare across the federation. Model-based selectors can also require warm-up training at every client and repeat the scoring pass for each new architecture. We introduce SCOPE (Semantic Coreset using Orthogonal Projection Embeddings), a training-free method for selecting coresets from long-tailed federated data. Each client scores its samples once with a frozen vision-language model and uploads seven scalars per locally represented class. The server merges these statistics into a global class profile. Clients use the profile to identify anomalies and concentrate redundancy pruning on locally abundant, globally common classes. One coreset can then serve multiple training architectures. We evaluate SCOPE on four image datasets, including scientific micrographs, on an HPC cluster. On CIFAR-100 with ViT-B-16, SCOPE selects coresets up to 20.8x faster than the model-based selectors. With 100 Tiny-ImageNet clients on 10 nodes, it reaches 98% of full-data accuracy with 31% less wall-clock time and 25% less summed client GPU time than full-data training, averaged over two seeds and with selection included. At fixed data volume, selection takes 24s for 1,000 clients on the same 10 nodes.",
+  "url": "https://arxiv.org/abs/2603.12976",
+  "pdf_url": "https://arxiv.org/pdf/2603.12976",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Md Anwar Hossen",
+    "Nathan R. Tallent",
+    "Luanzheng Guo",
+    "Ali Jannesary"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.CV"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "pruning"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: pruning",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Scientific collaborations use federated learning to train models across sites without centralizing instrument data.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2603.12976",
+      "url": "https://arxiv.org/abs/2603.12976"
+    }
+  ]
+}

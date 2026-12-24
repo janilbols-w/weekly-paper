@@ -5,10 +5,21 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **1024** 篇。
+累计收录 **1034** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent](../../papers/arxiv-2612.37194/) | 2026-12-23 | 47 |
+| [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](../../papers/arxiv-2612.36522/) | 2026-12-23 | 45 |
+| [Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization](../../papers/arxiv-2612.36638/) | 2026-12-23 | 43 |
+| [PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation](../../papers/arxiv-2606.24346/) | 2026-12-23 | 42 |
+| [CueDuet: Distilling What to Say and How to Speak for Paralinguistic-Aware Spoken Dialogue](../../papers/arxiv-2612.36528/) | 2026-12-23 | 41 |
+| [SCOPE: Scalable Training-Free Semantic Coreset Selection for Long-Tailed Federated Learning](../../papers/arxiv-2603.12976/) | 2026-12-23 | 40 |
+| [MedPreceptor: Decoupled Process Supervision for Active Clinical Inquiry in Multi-Turn Medical Consultations](../../papers/arxiv-2612.36143/) | 2026-12-23 | 40 |
+| [Mosaic: Data-Free Knowledge Distillation via Mixture-of-Experts for Heterogeneous Distributed Environments](../../papers/arxiv-2505.19699/) | 2026-12-23 | 39 |
+| [Experts, Generalists, or Distillation? Reinforcement Learning Post-Training Recipes for Planning](../../papers/arxiv-2612.36734/) | 2026-12-23 | 39 |
+| [Revisiting Transformers through the Lens of Low Entropy and Dynamic Sparsity](../../papers/arxiv-2504.18929/) | 2026-12-23 | 38 |
+| [Measure First: The Noise Floor of an Autonomous Research Loop Dominates Its Accept Rule](../../papers/arxiv-2612.36359/) | 2026-12-23 | 38 |
 | [ADP: Activation-Driven Neuron Pruning](../../papers/arxiv-2612.35343/) | 2026-12-22 | 49 |
 | [Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs](../../papers/arxiv-2612.34850/) | 2026-12-22 | 48 |
 | [DECO: Closing the Gap Between Sparse MoE and Dense at Equal Total Parameters](../../papers/arxiv-2605.10933/) | 2026-12-22 | 48 |
@@ -246,8 +257,8 @@ description: "Compression, Sparsity & Distillation"
 | [HEED: Density-Weighted Residual Alignment for Hybrid Vision-Language Model Distillation](../../papers/arxiv-2605.17093/) | 2026-11-17 | 52 |
 | [LoopPrune: Recurrent Pruning for Looped Diffusion Transformers](../../papers/arxiv-2611.22757/) | 2026-11-17 | 50 |
 | [Simple yet Effective Semi-supervised Knowledge Distillation from Vision-Language Models via Dual-Head Optimization](../../papers/arxiv-2505.07675/) | 2026-11-17 | 48 |
+| [What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](../../papers/arxiv-2611.16246/) | 2026-11-17 | 47 |
 | [CD4LM: Consistency Distillation and aDaptive Decoding for Diffusion Language Models](../../papers/arxiv-2601.02236/) | 2026-11-17 | 47 |
-| [What Can a VLA Learn from the Agent That Calls It? Task-Level Experience Distillation for Embodied Navigation](../../papers/arxiv-2611.16246/) | 2026-11-17 | 44 |
 | [Fidelity Before Structure: Verbatim Chunks Beat Lossy Artifact Extraction in Long-Conversation LLM Memory](../../papers/arxiv-2601.00821/) | 2026-11-17 | 44 |
 | [PoCoAttn: Position-Content Collaborative Sparse Attention for Fast and High-Fidelity Video Generation](../../papers/arxiv-2611.20307/) | 2026-11-17 | 43 |
 | [Simplify, Agree, Distill: Label-Free Self-Distillation with Stepping Stones](../../papers/arxiv-2611.18916/) | 2026-11-17 | 42 |
@@ -743,7 +754,6 @@ description: "Compression, Sparsity & Distillation"
 | [SynGhost: Invisible and Universal Task-agnostic Backdoor Attack via Syntactic Transfer](../../papers/arxiv-2402.18945/) | 2026-09-15 | 41 |
 | [Internalize the Temperature: On-Policy Self-Distillation as Policy Reheater for Reinforcement Learning](../../papers/arxiv-2606.00755/) | 2026-09-15 | 41 |
 | [Beyond Token-Local Imitation: Reward-Compatible Temporal Credit Assignment for On-Policy Distillation](../../papers/arxiv-2609.16937/) | 2026-09-15 | 41 |
-| [Mind2Dialogue: Training Human-Aware Language Models through Shared-State User Simulation](../../papers/arxiv-2609.15972/) | 2026-09-15 | 40 |
 | [VGFM: Expressive Robot Policies via Dense Value Guidance in Flow Matching](../../papers/arxiv-2609.14261/) | 2026-09-15 | 39 |
 | [Robust and Efficient AI Frameworks for Scalable Material Design and Property Prediction](../../papers/arxiv-2609.17646/) | 2026-09-15 | 39 |
 | [Data Efficient Any Transformer-to-Mamba Distillation via Attention Bridge](../../papers/arxiv-2510.19266/) | 2026-09-15 | 39 |

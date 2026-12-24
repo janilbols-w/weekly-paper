@@ -5,10 +5,11 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **218** 篇。
+累计收录 **219** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [When Does Waiting Save Energy in Interactive LLM Serving?](../../papers/arxiv-2612.36686/) | 2026-12-23 | 43 |
 | [MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving](../../papers/arxiv-2612.31925/) | 2026-12-22 | 48 |
 | [LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems](../../papers/arxiv-2612.31405/) | 2026-12-22 | 48 |
 | [Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs](../../papers/arxiv-2612.31724/) | 2026-12-22 | 48 |

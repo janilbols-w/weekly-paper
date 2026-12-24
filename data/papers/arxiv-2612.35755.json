@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.35755",
+  "title": "A CUDA-centric fixed-radius nearest-neighbor implementation for point clouds",
+  "abstract": "Fixed-radius nearest-neighbor (FRNN) search is a basic operation in scientific computing and in graph-based machine learning, where it builds the neighborhood graph that downstream models operate on. Existing GPU implementations, such as the widely used uniform-grid FRNN library for PyTorch, are fast, but their performance degrades as the dimension grows. We present libFRNN, an exact, standalone C++/CUDA FRNN library that is substantially faster than this baseline on point clouds with ten to thirty dimensions and a large cap on the number of neighbors per point. Its kernels were optimized with an AI-driven workflow described in a companion paper. Here we describe the resulting implementation, including the application of a principal-axis basis to the uniform grid: a principal component analysis (PCA) rotation aligns the grid axes with the highest-variance directions. The rotation is used only to assign and prune grid cells, and distances are evaluated in the original coordinates, so the output remains exact. On simulated ATLAS Inner Tracker (ITk) events, libFRNN builds identical graphs with a median speedup of 2.98x (up to 3.5x) and reduces peak GPU memory by 44%. Disabling only the rotation makes it 1.43x slower on these events and 1.3-1.6x slower on synthetic inputs with 12 to 32 dimensions and at least $5\\times10^5$ points. On isotropic or uniform data, where no direction dominates, the rotation does not help; at 24 dimensions both grid libraries then scan nearly all points, and libFRNN is up to 1.2x slower than the original library at $10^5$ points and 1.2-1.8x faster at larger point counts. Below about $10^4$ points a tiled brute force is faster than either grid library. libFRNN can replace the original library in the graph-construction step of tracking pipelines based on graph neural networks (GNNs).",
+  "url": "https://arxiv.org/abs/2612.35755",
+  "pdf_url": "https://arxiv.org/pdf/2612.35755",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Debashish Ratnam",
+    "Xiangyang Ju"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG",
+    "hep-ex",
+    "physics.data-an"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Fixed-radius nearest-neighbor (FRNN) search is a basic operation in scientific computing and in graph-based machine learning, where it builds the neighborhood graph that downstream models operate on.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.35755",
+      "url": "https://arxiv.org/abs/2612.35755"
+    }
+  ]
+}

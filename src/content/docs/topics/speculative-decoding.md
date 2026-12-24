@@ -5,10 +5,14 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **210** 篇。
+累计收录 **214** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech](../../papers/arxiv-2612.36890/) | 2026-12-23 | 51 |
+| [2DSD: Two-Dimensional Speculative Decoding for Looped Language Models](../../papers/arxiv-2612.35772/) | 2026-12-23 | 47 |
+| [Just-in-Time Speculative Decoding](../../papers/arxiv-2612.35758/) | 2026-12-23 | 40 |
+| [FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning](../../papers/arxiv-2612.36461/) | 2026-12-23 | 39 |
 | [MobiDraft-DiT: Speculative Decoding for Diffusion Transformers on Mobile SoCs](../../papers/arxiv-2612.32061/) | 2026-12-22 | 45 |
 | [Routing the Speculation: Expert-Activation Footprint as a Missing Dimension in MoE Speculative Decoding](../../papers/arxiv-2612.32635/) | 2026-12-22 | 42 |
 | [Enabling DRAM- and Energy-Efficient Pipelined Self-Speculative Decoding of Looped Transformers on an Edge GPU](../../papers/arxiv-2612.34918/) | 2026-12-22 | 42 |

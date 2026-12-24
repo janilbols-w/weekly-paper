@@ -39,7 +39,7 @@ Modern computing hardware pays a compounding precision-heterogeneity tax across 
 ## 元数据
 
 - 作者：Keyao Zhang
-- 发布：2026-12-22；更新：2026-12-22
+- 发布：2026-12-22；更新：2026-12-23
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/z2512690268/allint4_kit](https://github.com/z2512690268/allint4_kit)
 - 阅读深度：metadata

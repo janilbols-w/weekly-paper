@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2606.24346",
+  "title": "PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation",
+  "abstract": "Petroleum-engineering search must recover procedural, scientific, and numerical evidence, but in-domain training data is scarce. We introduce PETRA, a dataset and pipeline that converts heterogeneous public scientific and technical text into a 1.36M-chunk corpus and synthetic supervision for embedding retrieval and reranking. PETRA combines domain filtering, chunk-grounded query generation, filtered hard negatives, and candidate-list teacher distillation, yielding approximately 860k embedding rows and a 400k-row teacher-scored reranker pool. Human audits found less answer leakage in LLM-written negatives compared to retrieval-mined, while teacher scores correlated with human relevance ($\\rho=.710$). Across two public benchmarks evaluated at both retrieval stages, the components improve different benchmark panels: fixed score fusion improves first-stage retrieval on both, while PETRA reranking raises Earth Science from .341 to .437 nDCG@10 and improves the six-task reasoning macro. Score fusion also improves a private operator benchmark, and the deployed stack combining score fusion with a TIES-merged reranker improves over the unadapted stack on all three domain benchmarks while retaining out-of-domain quality. A key negative finding is that high held-out accuracy on isolated synthetic-label pairs did not predict downstream retrieval quality; the strongest tested reranker instead learned from teacher-scored candidates drawn from baseline retrieval lists. PETRA dataset is available at https://huggingface.co/datasets/petra-2026/PETRA.",
+  "url": "https://arxiv.org/abs/2606.24346",
+  "pdf_url": "https://arxiv.org/pdf/2606.24346",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Kirill Dubovikov (Mohamed bin Zayed University of Artificial Intelligence)",
+    "Omar El Mansouri (Mohamed bin Zayed University of Artificial Intelligence)",
+    "Hachem Madmoun (Mohamed bin Zayed University of Artificial Intelligence)",
+    "Yanda Li (Mohamed bin Zayed University of Artificial Intelligence)",
+    "Sandeep Kumar (Mohamed bin Zayed University of Artificial Intelligence)",
+    "Aya El Mir (Mohamed bin Zayed University of Artificial Intelligence)",
+    "Supriyo Ghosh (Inception AI)",
+    "Writabrata Bhattacharya (Inception AI)",
+    "Adrian Garcia-Garcia (Inception AI)",
+    "Onkar Pandit (Inception AI)",
+    "Sunil Kumar Sahu (Inception AI)",
+    "Federico Castanedo (Inception AI)",
+    "Larry Murray (Inception AI)",
+    "Martin Takac (Mohamed bin Zayed University of Artificial Intelligence)",
+    "Salem Lahlou (Mohamed bin Zayed University of Artificial Intelligence)"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.IR",
+    "cs.CL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "distillation"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 7,
+    "rigor": 13,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: distillation",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Petroleum-engineering search must recover procedural, scientific, and numerical evidence, but in-domain training data is scarce.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2606.24346",
+      "url": "https://arxiv.org/abs/2606.24346"
+    }
+  ]
+}

@@ -5,10 +5,19 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **572** 篇。
+累计收录 **581** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI](../../papers/arxiv-2612.35581/) | 2026-12-23 | 47 |
+| [Two-pass Trajectory Calibration for Post-training Quantization](../../papers/arxiv-2612.37417/) | 2026-12-23 | 46 |
+| [Deploying Qwen3-1.7B on iPhone with Apple Core AI: A Static W8 Implementation and Same-Device Profile Evaluation](../../papers/arxiv-2612.35585/) | 2026-12-23 | 45 |
+| [Firefly: Multiplier-Free Spiking State-Space Models for Bit-Exact Parallel On-Device Deployment](../../papers/arxiv-2612.36394/) | 2026-12-23 | 43 |
+| [AquaPIC: Boosting On-device LLM Quantization via Prefetching Input-wise Compensation](../../papers/arxiv-2612.36316/) | 2026-12-23 | 43 |
+| [Scale-aware Identifiers for Generative Recommendation](../../papers/arxiv-2612.36146/) | 2026-12-23 | 39 |
+| [DepthQuant: Depth Error Propagation for Mixed-Precision Bit Allocation](../../papers/arxiv-2612.36908/) | 2026-12-23 | 39 |
+| [Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training](../../papers/arxiv-2612.37545/) | 2026-12-23 | 39 |
+| [From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review](../../papers/arxiv-2612.35723/) | 2026-12-23 | 38 |
 | [Evaluating the Resilience of Quantized DNN Models under Microscaling Data Formats](../../papers/arxiv-2612.32523/) | 2026-12-22 | 56 |
 | [INT4 Is All You Need: A Unified Theory of Computing](../../papers/arxiv-2612.34098/) | 2026-12-22 | 54 |
 | [MxGemmini: Hardware-Software Co-design of Fused Multi-Format Microscaling for Mixed-Precision LLMs](../../papers/arxiv-2612.33574/) | 2026-12-22 | 51 |

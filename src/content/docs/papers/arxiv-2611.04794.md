@@ -39,7 +39,7 @@ Expert offloading enables large mixture-of-experts (MoE) language models to run 
 ## 元数据
 
 - 作者：Hongseung Yu, In Gim, Kyunghan Lee, Lin Zhong
-- 发布：2026-11-04；更新：2026-11-05
+- 发布：2026-11-04；更新：2026-12-23
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

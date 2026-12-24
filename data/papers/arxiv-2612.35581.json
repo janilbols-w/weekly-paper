@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.35581",
+  "title": "Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI",
+  "abstract": "Hugging Face Kernels has made optimized kernels easy to package, version and load across hardware-specific implementations. This work builds on that substrate and addresses the half it leaves open: making a kernel available does not determine where it belongs in a model, how it composes with adjacent kernels and state, or whether its local speedup survives end to end. We call this the kernel-adoption problem. It bites hardest where inference is not throughput-bound -- robot control loops, on-device and embodied pipelines, batch fixed by the application rather than by a scheduler -- because there the per-step fixed costs between kernels are a first-order term. We measure it. With the same kernels, weights and calibration, per-operator substitution of an FP8 feed-forward kernel is net negative against the unmodified host at every measured row count, while composing those kernels into one structural region is 1.65-2.07x faster than the per-operator form and 1.10-1.37x faster than torch.compile. Adding a strictly faster FP4 projection kernel to a 48.0 tok/s hybrid 27B pipeline produced 25.4 tok/s, with bit-identical output tokens. We introduce FlashRT Structures, a verified structural composition layer for heterogeneous PyTorch hosts. A structure describes a semantic computation region or execution schedule independently of its host binding and its kernel provider; structures are discovered in unmodified hosts or bound explicitly, and activate only after conformance, fidelity and end-to-end profitability checks. Across eleven checkpoints, seven host ecosystems (transformers, diffusers, lerobot, openpi, Isaac-GR00T, vLLM, SGLang) and two GPU architectures, this delivers 1.5x-3.6x end to end over the strongest baseline we can reproduce per library, a further 1.2x-2.1x inside a serving engine's own captured decode path, and runs three checkpoint/host pairs their own stack cannot.",
+  "url": "https://arxiv.org/abs/2612.35581",
+  "pdf_url": "https://arxiv.org/pdf/2612.35581",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Liang Su"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "fp4",
+    "fp8"
+  ],
+  "score": 47,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 7,
+    "rigor": 7,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: fp4, fp8",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Hugging Face Kernels has made optimized kernels easy to package, version and load across hardware-specific implementations.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.35581",
+      "url": "https://arxiv.org/abs/2612.35581"
+    }
+  ]
+}

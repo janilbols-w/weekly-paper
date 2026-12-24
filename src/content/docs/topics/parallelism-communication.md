@@ -12,7 +12,7 @@ description: "Parallelism & Communication"
 | [JanusPipe: Efficient Pipeline Parallel Training for Machine Learning Interatomic Potentials](../../papers/arxiv-2605.18404/) | 2026-12-22 | 42 |
 | [Measuring the Communication Demands of Mixture-of-Experts Inference](../../papers/arxiv-2612.27520/) | 2026-12-22 | 39 |
 | [A New Lens on Multi-GPU Communication: API-Level Memory Models for Portable Optimization](../../papers/arxiv-2610.16190/) | 2026-12-10 | 40 |
-| [Distributed Inference of Mixers via Pipelined Lookup-table Encoding](../../papers/arxiv-2611.39396/) | 2026-11-29 | 41 |
+| [Distributed Inference of Mixers via Pipelined Lookup-table Encoding](../../papers/arxiv-2611.39396/) | 2026-11-29 | 42 |
 | [Communicate the Change: Efficient Expert Parallelism via Activation Compression](../../papers/arxiv-2611.22215/) | 2026-11-17 | 43 |
 | [Network-Native DNN Architecture Synthesis for Distributed Inference](../../papers/arxiv-2611.20824/) | 2026-11-16 | 48 |
 | [Deterministic, Reproducible Inference in Exact Integer Arithmetic, and Verifiable Distributed Inference as Its Consequence](../../papers/arxiv-2611.13730/) | 2026-11-11 | 42 |

@@ -5,10 +5,16 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **402** 篇。
+累计收录 **408** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](../../papers/arxiv-2612.37607/) | 2026-12-23 | 48 |
+| [DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models](../../papers/arxiv-2411.15024/) | 2026-12-23 | 45 |
+| [Duet: Harmonizing Compute and Memory Demands for LLM Decoding](../../papers/arxiv-2612.35933/) | 2026-12-23 | 45 |
+| [Sluice: Scheduling Host Memory for KV-Cache Reloads on Multi-GPU Nodes](../../papers/arxiv-2612.36934/) | 2026-12-23 | 44 |
+| [ART: Attention Run-time Termination for Efficient Large Language Model Decoding](../../papers/arxiv-2606.00024/) | 2026-12-23 | 40 |
+| [LLM-PTP: A Transparent and Adaptive GPU+PIM Co-Design for LLM Inference](../../papers/arxiv-2612.36251/) | 2026-12-23 | 39 |
 | [Video KV Cache Compression via Coverage-Aware Selection](../../papers/arxiv-2612.31482/) | 2026-12-22 | 50 |
 | [Model as Inference Advisor: Leveraging LLM Semantics for Agentic KV Cache Scheduling](../../papers/arxiv-2612.33167/) | 2026-12-22 | 49 |
 | [FCDC: Nonvolatile Charge-Domain Attention with HZO Ferroelectric Capacitors](../../papers/arxiv-2605.28208/) | 2026-12-22 | 47 |

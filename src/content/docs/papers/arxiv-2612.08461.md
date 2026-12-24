@@ -39,7 +39,7 @@ Distilling long-form reasoning into smaller language models is essential for aff
 ## 元数据
 
 - 作者：Meijia Chen, Chen Zhao, Meimei Zhang, Xiaoyu Deng, Haoliang Zhang, Yixue Liu, Nyutian Long, Yang Lin, Xander Zhang
-- 发布：2026-12-08；更新：2026-12-08
+- 发布：2026-12-08；更新：2026-12-23
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

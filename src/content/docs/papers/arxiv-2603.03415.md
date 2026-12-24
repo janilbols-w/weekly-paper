@@ -39,7 +39,7 @@ In this work, we investigate how the internal representations of Large Language 
 ## 元数据
 
 - 作者：Mingyu Jin, Yutong Yin, Jingcheng Niu, Qingcheng Zeng, Wujiang Xu, Mengnan Du, Wei Cheng, Zhaoran Wang, Tianlong Chen, Dimitris N. Metaxas
-- 发布：2026-11-05；更新：2026-11-05
+- 发布：2026-11-05；更新：2026-12-23
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/MingyuJ666/sparsityLLM](https://github.com/MingyuJ666/sparsityLLM)
 - 阅读深度：metadata

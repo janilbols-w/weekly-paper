@@ -5,10 +5,12 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **158** 篇。
+累计收录 **160** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Agentic Optimization for Hardware-Aware Large Language Model Compression](../../papers/arxiv-2612.36110/) | 2026-12-23 | 44 |
+| [Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators](../../papers/arxiv-2612.36956/) | 2026-12-23 | 38 |
 | [Characterizing the Design Space of Heterogeneous and Hierarchical Processors for LLMs](../../papers/arxiv-2502.13113/) | 2026-12-22 | 50 |
 | [Matrix Multiplier Unit Based on LUTRAM Memory-Distributed Systolic Arrays on FPGAs](../../papers/arxiv-2612.33878/) | 2026-12-22 | 48 |
 | [Contour Monte Carlo: Sampling via Energy Level Sets](../../papers/arxiv-2612.32441/) | 2026-12-22 | 45 |

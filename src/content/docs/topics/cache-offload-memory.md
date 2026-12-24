@@ -5,10 +5,14 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **231** 篇。
+累计收录 **235** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index](../../papers/arxiv-2612.35550/) | 2026-12-23 | 51 |
+| [PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing](../../papers/arxiv-2612.36821/) | 2026-12-23 | 43 |
+| [A CUDA-centric fixed-radius nearest-neighbor implementation for point clouds](../../papers/arxiv-2612.35755/) | 2026-12-23 | 43 |
+| [Scaling Graph Neural Bandits to Million-Molecule Virtual Screening](../../papers/arxiv-2612.37496/) | 2026-12-23 | 41 |
 | [Infmem: Unified and Adaptive Memory Management for LLM Inference](../../papers/arxiv-2612.32023/) | 2026-12-22 | 47 |
 | [Hierarchical Adaptive Token Offloading for Device-Edge Collaborative LLM Inference with Speculative Decoding](../../papers/arxiv-2612.34111/) | 2026-12-22 | 43 |
 | [Amortized Quantum Layer Training for Language Models](../../papers/arxiv-2612.31419/) | 2026-12-22 | 43 |

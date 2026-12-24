@@ -5,10 +5,14 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **210** 篇。
+累计收录 **214** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Memory Backdoor Attacks on Neural Networks](../../papers/arxiv-2411.14516/) | 2026-12-23 | 42 |
+| [Removing Shortcuts Is Not Enough: Auditing Graph Reasoning](../../papers/arxiv-2612.36721/) | 2026-12-23 | 41 |
+| [Beyond Finding Facts: DISCOBench for Evaluating Clarification in Deep Search](../../papers/arxiv-2606.27669/) | 2026-12-23 | 41 |
+| [Spectral Unforgetting: Post-Hoc Recovery of Damaged Capabilities Without Retraining](../../papers/arxiv-2605.20296/) | 2026-12-23 | 38 |
 | [An Efficient Gradient-Aware Error-Bounded Lossy Compressor for Federated Learning](../../papers/arxiv-2511.05770/) | 2026-12-22 | 40 |
 | [LongevityEdge: CPU-Only Deployment of a Longevity-Specialized Language Model on a Consumer Laptop](../../papers/arxiv-2612.31421/) | 2026-12-22 | 38 |
 | [Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings](../../papers/arxiv-2612.30317/) | 2026-12-21 | 44 |

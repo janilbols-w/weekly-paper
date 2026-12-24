@@ -5,7 +5,7 @@ description: "KV cache management is critical for efficient LLM serving, enablin
 
 **评分：42/100** · LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache
 
-[论文原文](http://arxiv.org/abs/2612.05370v1) · [PDF](https://arxiv.org/pdf/2612.05370v1)
+[论文原文](https://arxiv.org/abs/2612.05370) · [PDF](https://arxiv.org/pdf/2612.05370)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ KV cache management is critical for efficient LLM serving, enabling computationa
 ## 元数据
 
 - 作者：Ruozhuo Gan, Yuedong Xu
-- 发布：2026-12-03；更新：2026-12-03
-- 来源：arXiv；Venue：未确认
+- 发布：2026-12-03；更新：2026-12-23
+- 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

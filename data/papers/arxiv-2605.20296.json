@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2605.20296",
+  "title": "Spectral Unforgetting: Post-Hoc Recovery of Damaged Capabilities Without Retraining",
+  "abstract": "Fine-tuning a language model for a target task degrades capabilities that the training data never explicitly threatened, yet it also improves other held-out skills as a useful side effect. Low-rank fine-tuning methods limit the forgetting but forfeit these incidental gains. Recovering the damaged capabilities usually requires the original training data, which practitioners who fine-tune open-weight models rarely have. We study post-hoc repair of this catastrophic forgetting using only the pre-fine-tuned checkpoint $W_{\\mathrm{base}}$ and its fine-tuned descendant $W_{\\mathrm{ft}}$: recover the damaged capabilities while preserving the target-task gains and incidental held-out improvements that reversion toward the base discards. A single fine-tuning update separates in singular-value space into a few task-aligned spikes and a broad bulk that matches the Marchenko-Pastur prediction for an IID noise matrix. DG-Hard applies the Gavish-Donoho optimal hard singular-value threshold to each weight-delta matrix, keeps the spikes, and reverts the bulk. The cutoff is closed-form, so the repair needs no further training, gradients, data, or hyperparameters. We also introduce a partition-conditional metric that separately tracks healing, preservation, non-damage, and target-task retention. Across nine held-out benchmarks, DG-Hard attains the highest combined score among non-spectral training-time and post-hoc baselines and, among them, the highest mean held-out accuracy. We show that the retained signal carries the fine-tuning gains, and a model rebuilt from the discarded bulk alone keeps only a third of the incidental held-out gains. Fixed-rank and fixed-energy truncation must tune a retained fraction against old-task performance to match what DG-Hard attains without tuning. The same repair also recovers most of the safety alignment eroded by benign fine-tuning, without alignment data.",
+  "url": "https://arxiv.org/abs/2605.20296",
+  "pdf_url": "https://arxiv.org/pdf/2605.20296",
+  "published": "2026-12-23",
+  "updated": "2026-12-23",
+  "authors": [
+    "Aarash Abro",
+    "Muhammad Tahir"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Fine-tuning a language model for a target task degrades capabilities that the training data never explicitly threatened, yet it also improves other held-out skills as a useful side effect.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-24T04:35:28+00:00",
+  "last_seen": "2026-12-24T04:35:28+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2605.20296",
+      "url": "https://arxiv.org/abs/2605.20296"
+    }
+  ]
+}
