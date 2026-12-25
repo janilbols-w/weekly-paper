@@ -5,10 +5,13 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **214** 篇。
+累计收录 **217** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding](../../papers/arxiv-2612.39087/) | 2026-12-24 | 43 |
+| [SNLP: Layer-Parallel Inference via Structured Newton Corrections](../../papers/arxiv-2605.17842/) | 2026-12-24 | 39 |
+| [MARPLE: Large Language Models Are Scalable Robot Policy Learners](../../papers/arxiv-2612.39169/) | 2026-12-24 | 39 |
 | [RAPID: Relaxed Acceptance for KL-Bounded Speculative Decoding with Target-Trajectory Distillation in Text-to-Speech](../../papers/arxiv-2612.36890/) | 2026-12-23 | 51 |
 | [2DSD: Two-Dimensional Speculative Decoding for Looped Language Models](../../papers/arxiv-2612.35772/) | 2026-12-23 | 47 |
 | [Just-in-Time Speculative Decoding](../../papers/arxiv-2612.35758/) | 2026-12-23 | 40 |

@@ -39,7 +39,7 @@ description: "Compiler & Graph Optimization"
 | [Learning When to Ask: Advisor-Aware Post-Training for SLM Agents](../../papers/arxiv-2611.27443/) | 2026-11-23 | 38 |
 | [BIRD-Persona: A Persona-Aware Benchmark for SQL and pandas Analytics Code Generation](../../papers/doi-10.18653-2026.emnlp-industry.138/) | 2026-11-21 | 46 |
 | [Beyond Synthetic Benchmarks: Evaluating LLM Performance on Real-World Class-Level Code Generation](../../papers/arxiv-2510.26130/) | 2026-11-17 | 42 |
-| [ResBench: Benchmarking LLM-Generated FPGA Designs with Resource Awareness](../../papers/arxiv-2503.08823/) | 2026-11-17 | 40 |
+| [ResBench: A Resource-Aware Benchmark for LLM-Generated FPGA Designs](../../papers/arxiv-2503.08823/) | 2026-11-17 | 40 |
 | [SemMask: Semantic-Prioritized Progressive Masking for Diffusion Language Models](../../papers/arxiv-2611.19560/) | 2026-11-17 | 39 |
 | [OpenClassGen: A Large-Scale Corpus of Real-World Python Classes for LLM Research](../../papers/arxiv-2504.15564/) | 2026-11-17 | 39 |
 | [Option-GRPO: Hierarchical RL Against AI Slop in Code Generation for Unseen SDKs](../../papers/arxiv-2611.23633/) | 2026-11-17 | 38 |

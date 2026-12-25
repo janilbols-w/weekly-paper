@@ -5,10 +5,17 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **1034** 篇。
+累计收录 **1041** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering](../../papers/arxiv-2612.38821/) | 2026-12-24 | 46 |
+| [CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation](../../papers/arxiv-2612.38488/) | 2026-12-24 | 44 |
+| [Multilingual Financial Embeddings via Multi-Stage Ensemble Distillation: A Controlled Study](../../papers/arxiv-2612.38621/) | 2026-12-24 | 42 |
+| [Self-Distillation for Multi-Objective Alignment](../../papers/arxiv-2612.38087/) | 2026-12-24 | 41 |
+| [Pruning Awakens the Jailbreak: Training-Free Pruning-Activated Backdoors in Safety-Aligned Language Models](../../papers/arxiv-2612.38785/) | 2026-12-24 | 41 |
+| [Rethinking On-Policy Distillation of Large Language Models: Phenomenology, Mechanism, and Recipe](../../papers/arxiv-2604.13016/) | 2026-12-24 | 39 |
+| [Prof-K: Probabilistic One-Pass Filtering for Efficient Top-k Selection](../../papers/arxiv-2608.12573/) | 2026-12-24 | 38 |
 | [HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent](../../papers/arxiv-2612.37194/) | 2026-12-23 | 47 |
 | [Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation](../../papers/arxiv-2612.36522/) | 2026-12-23 | 45 |
 | [Learning Layer-Specific Ternary Thresholds via Hypernetwork Meta-Optimization](../../papers/arxiv-2612.36638/) | 2026-12-23 | 43 |
@@ -122,8 +129,8 @@ description: "Compression, Sparsity & Distillation"
 | [Style, Not Capability: Question-Type Invariance Reveals What Distillation Transfers](../../papers/arxiv-2612.10488/) | 2026-12-08 | 38 |
 | [Where the Weights Are: Embedding-Aware Pruning, Distillation, and Quantization of BiLSTM Sentiment Classifiers for CPU Deployment](../../papers/arxiv-2612.11281/) | 2026-12-07 | 60 |
 | [Distillation Without Completion: Decoupling On-Policy Distillation from Full Vocabularies and Full Rollouts](../../papers/arxiv-2612.07748/) | 2026-12-07 | 51 |
+| [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](../../papers/arxiv-2612.12081/) | 2026-12-07 | 49 |
 | [Level of Detail Attention: Allocating Resolution Instead of Sparsity](../../papers/arxiv-2612.06330/) | 2026-12-07 | 49 |
-| [Spartan: An IO-Aware Block-Sparse Kernel for Transformer MLP Inference on A100 and H100](../../papers/arxiv-2612.12081/) | 2026-12-07 | 47 |
 | [VISTA: Efficient Multi-Teacher On-Policy Distillation for Large Language Models via Routing-Preserving Importance Sampling](../../papers/arxiv-2612.07534/) | 2026-12-07 | 45 |
 | [GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models](../../papers/arxiv-2612.06802/) | 2026-12-07 | 45 |
 | [Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning](../../papers/arxiv-2612.10638/) | 2026-12-07 | 43 |

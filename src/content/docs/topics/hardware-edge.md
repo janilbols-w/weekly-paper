@@ -5,10 +5,12 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **160** 篇。
+累计收录 **162** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems](../../papers/arxiv-2612.39325/) | 2026-12-24 | 45 |
+| [Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency](../../papers/arxiv-2612.38093/) | 2026-12-24 | 39 |
 | [Agentic Optimization for Hardware-Aware Large Language Model Compression](../../papers/arxiv-2612.36110/) | 2026-12-23 | 44 |
 | [Design and training of error-robust large-scale AI models for zero-touch deployment on photonic tensor train accelerators](../../papers/arxiv-2612.36956/) | 2026-12-23 | 38 |
 | [Characterizing the Design Space of Heterogeneous and Hierarchical Processors for LLMs](../../papers/arxiv-2502.13113/) | 2026-12-22 | 50 |
@@ -30,7 +32,7 @@ description: "Hardware-aware & Edge Inference"
 | [LLMForge: Multi-Backend Hardware-Aware Neural Architecture Search with Infinite-Head Attention for Edge Language Models](../../papers/arxiv-2605.17653/) | 2026-12-08 | 48 |
 | [NOVA Nonlinearity Optimization Via Adaptation](../../papers/arxiv-2612.08007/) | 2026-12-08 | 43 |
 | [A Tile-Based Sparse Grouped-Query Attention Accelerator for Long-Context LLMs](../../papers/arxiv-2612.12722/) | 2026-12-08 | 43 |
-| [Gannet: Accelerating Full-Batch GCN Training on Multi-SLR FPGAs](../../papers/arxiv-2612.12701/) | 2026-12-08 | 42 |
+| [Gannet: Energy Efficient Full-Batch GCN Training on Multi-SLR FPGAs](../../papers/arxiv-2612.12701/) | 2026-12-08 | 42 |
 | [Unlocking Agentic AI for Autonomous Accelerator Tuning and Complex Task Orchestration: Experimental Demonstration of New Capabilities Across Three Facilities](../../papers/arxiv-2612.12438/) | 2026-12-08 | 39 |
 | [Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings](../../papers/arxiv-2612.13575/) | 2026-12-08 | 38 |
 | [BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics](../../papers/arxiv-2612.06337/) | 2026-12-07 | 44 |

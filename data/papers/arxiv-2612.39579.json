@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2612.39579",
+  "title": "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving",
+  "abstract": "Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blocking read can still fetch pages the server discards. Even pages fetched in time may be evicted from DRAM before use. Hit rates and aggregate read amplification mask this distinction. On a Mooncake workload dominated by transfer discards, stopping slow reads yields higher goodput than prioritizing ready requests. The opposite holds when evictions dominate on a second workload. This reversal motivates us to develop SluiceKV , a control plane that coordinates storage I/O and GPU admission for requests with different TTFT targets. In SluiceKV , its Page Lifecycle Ledger distinguishes transfer discards from evictions before use. SluiceKV considers advancing ready requests only after observing such evictions. It limits these promotions based on urgent request's wait times. When a read threatens a deadline and recomputation appears faster, StreamRelease coordinates early stopping across tensor-parallel ranks. The ranks retain the longest contiguous prefix they all confirm. SluiceKV splits background writes so reads can proceed between chunks. We evaluate SluiceKV on three models. With Llama 3.1 8B on a SATA SSD, SluiceKV raises mean TTFT target attainment from 91.46% under SGLang's native write-through policy to 94.38%. Disk read volume falls by 37.4%. Write volume increases, as does the 95th percentile of each request's longest inter-token gap.",
+  "url": "https://arxiv.org/abs/2612.39579",
+  "pdf_url": "https://arxiv.org/pdf/2612.39579",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "authors": [
+    "Zhuofan Zhao",
+    "Yang Xu",
+    "Hongli Xu",
+    "Yonghai Gong"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [
+    "attention-kv-cache"
+  ],
+  "keyword_evidence": [
+    "llm serving",
+    "model serving"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 18,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving, model serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT).",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-25T04:38:02+00:00",
+  "last_seen": "2026-12-25T04:38:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.39579",
+      "url": "https://arxiv.org/abs/2612.39579"
+    }
+  ]
+}

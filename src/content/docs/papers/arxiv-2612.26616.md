@@ -39,7 +39,7 @@ Context Parallelism (CP) accelerates long-context MoE+MLA+DSA prefill by partiti
 ## 元数据
 
 - 作者：Hao Yin, Yichen Wang, Fangyong Jin, Hanrui Zhang, Junping Zhao
-- 发布：2026-12-17；更新：2026-12-22
+- 发布：2026-12-17；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

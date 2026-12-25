@@ -39,7 +39,7 @@ Autoregressive LLM decoding processes every generated token through the full lay
 ## 元数据
 
 - 作者：Weisi Yang, Zipeng Sun, Stephen Xia
-- 发布：2026-12-22；更新：2026-12-22
+- 发布：2026-12-22；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

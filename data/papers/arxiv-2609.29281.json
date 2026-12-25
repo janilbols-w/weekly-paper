@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2609.29281",
+  "title": "Online Task Adaptation through Learned Local Plasticity",
+  "abstract": "We investigate whether neural networks can learn to adapt to new tasks through local plasticity. We propose a Neural Cellular Automaton in which locally interacting cells maintain fast associative memories alongside their recurrent states. Each cell reads from its memory using keys derived from input features. Cells then update their recurrent states using input features, information from neighbouring cells, and memory readouts, eventually producing predictions. After observing a target, each cell uses its final state and local prediction error to generate values to be written to its memory. The memories are updated incrementally using recursive least squares, with accumulated key covariance regulating subsequent updates. The cost of these updates is independent of the number of recurrent steps. The recurrent dynamics and the memory read and write mechanisms are learned through prequential meta-training, after which adaptation modifies only the associative memories. On held-out CIFAR-100 superclasses, after a single pass over the support data, the proposed method achieves accuracy comparable to an independently meta-trained baseline that adapts the same memories using covariance-preconditioned gradient descent. By avoiding backpropagation during adaptation and the associated second-order derivatives during meta-training, the method roughly halves meta-training time and peak GPU memory and uses about a quarter of the GPU memory during adaptation. Its accuracy also remains stable across a wide range of adaptation batch sizes. These results demonstrate the potential of learned local plasticity for efficient online task adaptation.",
+  "url": "https://arxiv.org/abs/2609.29281",
+  "pdf_url": "https://arxiv.org/pdf/2609.29281",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "authors": [
+    "Krsto Prorokovi\\'c"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG",
+    "cs.NE"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "We investigate whether neural networks can learn to adapt to new tasks through local plasticity.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-25T04:38:02+00:00",
+  "last_seen": "2026-12-25T04:38:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2609.29281",
+      "url": "https://arxiv.org/abs/2609.29281"
+    }
+  ]
+}

@@ -5,16 +5,20 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **219** 篇。
+累计收录 **223** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Characterizing and Optimizing LLM Serving on Chiplet GPUs](../../papers/arxiv-2612.39729/) | 2026-12-24 | 48 |
+| [Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving](../../papers/arxiv-2612.38927/) | 2026-12-24 | 43 |
+| [SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](../../papers/arxiv-2612.39579/) | 2026-12-24 | 43 |
+| [HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure](../../papers/arxiv-2612.39128/) | 2026-12-24 | 42 |
 | [When Does Waiting Save Energy in Interactive LLM Serving?](../../papers/arxiv-2612.36686/) | 2026-12-23 | 43 |
 | [MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving](../../papers/arxiv-2612.31925/) | 2026-12-22 | 48 |
-| [LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems](../../papers/arxiv-2612.31405/) | 2026-12-22 | 48 |
 | [Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs](../../papers/arxiv-2612.31724/) | 2026-12-22 | 48 |
 | [RackRelay: Dynamic, High-Density Multi-LLM Serving on Rack-Scale GPUs](../../papers/arxiv-2612.32713/) | 2026-12-22 | 46 |
 | [ZipBack: Agentic LLM Serving with Lossless KV Compression and Write-Back](../../papers/arxiv-2612.34404/) | 2026-12-22 | 45 |
+| [LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems](../../papers/arxiv-2612.31405/) | 2026-12-22 | 45 |
 | [SymbioSys: Co-Adapting Agentic Workflows and LLM Serving Capacity](../../papers/arxiv-2612.32668/) | 2026-12-22 | 44 |
 | [NexKV: Cost-Efficient Long-Context LLM Serving with SmartNIC-Based Context Memory Storage](../../papers/arxiv-2612.33383/) | 2026-12-22 | 43 |
 | [CoordFlow: Taming PCIe Contention Collapse via Time-Shared Link Scheduling for LLM Serving](../../papers/arxiv-2612.33453/) | 2026-12-22 | 41 |

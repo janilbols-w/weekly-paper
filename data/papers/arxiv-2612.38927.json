@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.38927",
+  "title": "Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving",
+  "abstract": "Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting service-level objectives (SLOs). However, serving performance is highly sensitive to even small fluctuations in request load near the capacity limit. In this paper, we investigate this sensitivity. For non-agentic serving, we develop an analytical model of decoding performance and show that active key-value (KV) cache demand grows superlinearly with request load. Consequently, a server can approach its capacity limit even when its GPU memory utilization is low. For agentic serving, we identify a more severe failure mode: metastability. We find that a temporary arrival burst can push the server to its KV storage capacity limit, triggering a performance collapse as prefix KV eviction forces subsequent calls to recompute their KV. The performance collapse can remain long after the burst ends due to a positive feedback loop. To prevent the metastability, we propose RampMeter. RampMeter estimates the expected KV demand for open sessions and controls the admission of new sessions to prevent KV storage capacity from being exhausted. Evaluations using two production agentic traces show that RampMeter prevents metastable collapse, restoring almost 90% of calls within their SLOs.",
+  "url": "https://arxiv.org/abs/2612.38927",
+  "pdf_url": "https://arxiv.org/pdf/2612.38927",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "authors": [
+    "Euijun Chung",
+    "Jae Hyung Ju",
+    "Junhyeok Park",
+    "Moinuddin Qureshi",
+    "Hyesoon Kim"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Efficiently provisioning GPUs for LLM serving requires understanding how much additional load a server can sustain while meeting service-level objectives (SLOs).",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-25T04:38:02+00:00",
+  "last_seen": "2026-12-25T04:38:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.38927",
+      "url": "https://arxiv.org/abs/2612.38927"
+    }
+  ]
+}

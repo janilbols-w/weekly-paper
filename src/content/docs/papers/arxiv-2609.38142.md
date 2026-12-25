@@ -39,7 +39,7 @@ A small trainable advisor can steer a frozen language-model executor using natur
 ## 元数据
 
 - 作者：Rishabh Agrawal, Hejie Cui, Shasha Li, Shanchan Wu, Sercan \"{O}. Ar{\i}k
-- 发布：2026-10-01；更新：2026-10-01
+- 发布：2026-10-01；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

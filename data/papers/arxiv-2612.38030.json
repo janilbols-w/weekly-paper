@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2612.38030",
+  "title": "Software-Defined Temporal Super-Resolution of GPU Power Sensing for LLM Inference",
+  "abstract": "GPUs dominate AI computation, and LLM workloads have become a major source of data centre load. Their power draw fluctuates at millisecond scale both during training and inference. In training, thousands of GPUs synchronously switch between computation and communication, while in inference, requests are batched and alternate between compute-bound prefill and memory-bound decode. At cluster scale, these swings stress power delivery and constrain provisioning. Managing this energy, from per-request attribution to power capping, requires high-frequency power visibility. Yet NVML, the on-board NVIDIA GPU sensor interface, reports windowed averages at intervals of up to one second, missing these dynamics. External instruments measure power rails directly at kilohertz rates, but require per-node installation and are impractical at scale in multi-tenant environments. We present a software-based temporal super-resolution approach that reconstructs high-frequency (up to 20 Hz) GPU power traces at runtime from NVML telemetry and vLLM request logs. A lightweight multilayer perceptron, trained offline against hardware measurements from an external sensor, fuses 1 Hz NVML readings with request-level metadata from the vLLM serving engine. On bursty workloads served by vLLM, it reduces power estimation error by 71% (MAE of 4.05 W vs. 13.79 W for raw NVML) and per-request energy attribution error by 89% (from 14.3% to 1.55%). We further evaluate the utility of super-resolution in a closed-loop use case: a DVFS-based GPU power-capping controller. In replay, the estimates detect 64% of cap violations versus 42% for raw NVML. Our results show that software-based super-resolution supports per-request energy attribution in vLLM serving and helps power management tools to accurately diagnose and take decisions.",
+  "url": "https://arxiv.org/abs/2612.38030",
+  "pdf_url": "https://arxiv.org/pdf/2612.38030",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "authors": [
+    "Anastasios Sidiropoulos",
+    "Gon\\c{c}alo Ferreira",
+    "Sangeeth Kochanthara",
+    "Bram Veenboer",
+    "Shashikant Ilager"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.DC",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "energy-cost-thermal",
+    "leaf": "Energy, Cost & Thermal Efficiency",
+    "leaf_zh": "能耗、成本与散热"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "power management"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: power management",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "GPUs dominate AI computation, and LLM workloads have become a major source of data centre load.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-25T04:38:02+00:00",
+  "last_seen": "2026-12-25T04:38:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.38030",
+      "url": "https://arxiv.org/abs/2612.38030"
+    }
+  ]
+}

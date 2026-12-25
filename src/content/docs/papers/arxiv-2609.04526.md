@@ -1,15 +1,15 @@
 ---
-title: "Scale-QLoRA: Code-Invariant Adapter Merging for Native 4-bit Microscaling LLMs"
-description: "Merging a LoRA adapter into its base model is standard deployment practice: it removes the runtime adapter's per-forward overhead and leaves a single standalone checkpoint any serving stack can load."
+title: "Train on the Grid You Ship: Quantization-Aware Scale Training for Exact, Code-Preserving Export of Native 4-bit LLMs"
+description: "Open-weight LLMs increasingly ship directly in native 4-bit microscaling formats such as NVFP4 and MXFP4, often without full-precision weights."
 ---
 
-**评分：42/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
+**评分：39/100** · LLM 高效推理 > 模型与算法效率 > 量化与低精度
 
 [论文原文](https://arxiv.org/abs/2609.04526) · [PDF](https://arxiv.org/pdf/2609.04526)
 
 ## 一句话摘要
 
-Merging a LoRA adapter into its base model is standard deployment practice: it removes the runtime adapter's per-forward overhead and leaves a single standalone checkpoint any serving stack can load.
+Open-weight LLMs increasingly ship directly in native 4-bit microscaling formats such as NVFP4 and MXFP4, often without full-precision weights.
 
 ## 为什么值得关注
 
@@ -17,29 +17,29 @@ Merging a LoRA adapter into its base model is standard deployment practice: it r
 
 ## 摘要原文
 
-Merging a LoRA adapter into its base model is standard deployment practice: it removes the runtime adapter's per-forward overhead and leaves a single standalone checkpoint any serving stack can load. On a native 4-bit microscaling checkpoint (NVFP4, MXFP4) that step stops being free. The merged weights must be written back through a quantizer, which re-derives the checkpoint's discrete E2M1 code plane (roughly 90% of the artifact's bytes), so the deployed artifact becomes coupled to one quantization convention, and every later code-touching event in its lifecycle can move it. Done naively the step is worse than fragile: it deletes the adaptation, by up to 39 pp, because against an already-on-grid base the reconstruction optimum is that base. Scale-QLoRA instead adapts only the native per-block scale field, trains those scales on the deployment grid, and freezes every E2M1 code. Within a fixed native format, scale grid, block layout and code plane, merging is then a bit-exact identity and the merged artifact is code-invariant. Across four models and four tasks, Scale-QLoRA and merge-aware QAT-LoRA are both accuracy-lossless, so we claim no accuracy ordering between them; they differ structurally, in that QAT-LoRA re-derives the code plane through a quantizer while Scale-QLoRA preserves it exactly. That difference is what the lifecycle prices: nearest-rounding implementations disagree by about a point on the measured task, and more extreme rule mismatches can drive the weight-space artifact to ~0%, which we report as a sensitivity bound rather than a deployment frequency. Preserving the code plane also drops the weight-space straight-through estimator from training (3.9x per step on the dense 8B model) and enables exact rollback, code-plane deduplication, and a ~125x faster scale-only task swap.
+Open-weight LLMs increasingly ship directly in native 4-bit microscaling formats such as NVFP4 and MXFP4, often without full-precision weights. Adapting only the per-block scales preserves the vendor's 4-bit codes, but native formats store scales on a fixed 8-bit grid. Because most learned scale updates are smaller than half a grid step, nearest rounding at export can erase much of what was learned. We propose quantization-aware scale training (QAST), which rounds updated scales onto the format's native grid in every forward pass so that the exported checkpoint matches the trained model bit for bit with every code preserved. We also introduce Scale-QLoRA, a low-rank correction to the block-scale plane that adapts a native release without full-precision weights and approaches full-precision LoRA with far fewer trainable parameters. Across dense and mixture-of-experts models up to 284B parameters, naive nearest-rounding export can lose much of the fine-tuning gain on fine NVFP4 scale grids (with smaller losses on power-of-two MXFP4 grids), whereas QAST exports are exact and allow task versions to switch in milliseconds by rewriting only the scale plane.
 
 ## 质量评分
 
 | 维度 | 得分 |
 |---|---:|
 | relevance | 18 |
-| novelty | 5 |
+| novelty | 6 |
 | rigor | 5 |
-| practical impact | 8 |
-| reproducibility | 3 |
+| practical impact | 5 |
+| reproducibility | 2 |
 | credibility | 3 |
 
 ## 证据与限制
 
 - taxonomy keywords: microscaling, quantization
-- quantitative claim detected
+- no quantitative claim in metadata
 - no code link detected in metadata
 
 ## 元数据
 
 - 作者：Tung-Ling Li, Jiale Huang, Lee-Chi Wang, Janaki Ram Gotei
-- 发布：2026-09-07；更新：2026-09-07
+- 发布：2026-09-07；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

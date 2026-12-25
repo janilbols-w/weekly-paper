@@ -39,7 +39,7 @@ Modern language models omit additive linear biases, rescale token norms without 
 ## 元数据
 
 - 作者：Ke Cheng, Xin Xu, Zhisheng Zhong, Yue Liu, Jun Zhang
-- 发布：2026-12-09；更新：2026-12-10
+- 发布：2026-12-09；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/ckpassenger/BiasFree](https://github.com/ckpassenger/BiasFree)
 - 阅读深度：metadata

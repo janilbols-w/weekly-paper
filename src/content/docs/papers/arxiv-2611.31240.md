@@ -39,7 +39,7 @@ Reasoning vision-language-action (VLA) models for autonomous driving use chain-o
 ## 元数据
 
 - 作者：Seongchan Kim, Soowon Son, Sangoh Kim, Hyunah Ko, Eunbeen Hong, Hyunkoo Lee, Sanghyun Lee, WonJun Moon, Kihong Kim, Dongyeon Son, Woongchan Nam, Seungryong Kim
-- 发布：2026-11-24；更新：2026-11-24
+- 发布：2026-11-24；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

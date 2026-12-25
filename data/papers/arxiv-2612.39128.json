@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.39128",
+  "title": "HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure",
+  "abstract": "As large language models (LLMs) continue to scale, both memory capacity and bandwidth have become critical to efficient LLM serving. High Bandwidth Flash (HBF) bridges this gap by offering bandwidth approaching that of high-bandwidth memory with far higher capacity. However, existing HBF studies inherit the fixed page-read latency assumption of SSDs, which demands impractical plane parallelism while overlooking the state-dependent 3D NAND locality and shared-issue multi-plane dynamics exposed by the wide interface of HBF, thereby biasing both architectural conclusions and optimization directions for LLM serving. To address these challenges, we propose HBFound, a cross-layer framework that rebuilds the foundations of HBF from unique 3D NAND flash device characteristics up to the LLM serving system. HBFound captures geometry- and history-dependent 3D NAND read behaviors to build a silicon-grounded simulator (HSim), which models each read by the retained wordline and block state, while charging each parallel multi-plane read group by its slowest page. On top of HSim, HBFound co-designs an LLM-aware layout that keeps successive pages block-local within full read groups, together with device-aware locality scheduling (DALS) in the base die that charges each request flow by its marginal command latency and reorders reads only when doing so shortens the critical path. Evaluations on both model weights and KV caches from vLLM and SGLang demonstrate that access history alone shifts completion time by 5-8x under identical page balance, placement alone shifts bandwidth by up to 24x, and gated DALS in HBFound boosts HBF bandwidth by up to 2.72x over FIFO, establishing a rigorous foundation for HBF-based next-generation AI infrastructure.",
+  "url": "https://arxiv.org/abs/2612.39128",
+  "pdf_url": "https://arxiv.org/pdf/2612.39128",
+  "published": "2026-12-24",
+  "updated": "2026-12-24",
+  "authors": [
+    "Weikai Xu",
+    "Meng Li",
+    "Yuan Xie"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "As large language models (LLMs) continue to scale, both memory capacity and bandwidth have become critical to efficient LLM serving.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-25T04:38:02+00:00",
+  "last_seen": "2026-12-25T04:38:02+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.39128",
+      "url": "https://arxiv.org/abs/2612.39128"
+    }
+  ]
+}

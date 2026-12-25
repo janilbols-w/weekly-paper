@@ -5,10 +5,15 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **408** 篇。
+累计收录 **413** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)](../../papers/arxiv-2612.38937/) | 2026-12-24 | 44 |
+| [Multi-Layer Scheduling for MoE-Based LLM Reasoning](../../papers/arxiv-2602.21626/) | 2026-12-24 | 43 |
+| [Atrium: Toward Oracle-Level KV Cache Management](../../papers/arxiv-2612.38356/) | 2026-12-24 | 43 |
+| [KVQSA: Lightweight Query-Selective Attention Heads for Zero-Backbone-Training Local Long-Context LLM Acceleration](../../papers/arxiv-2612.38596/) | 2026-12-24 | 39 |
+| [Efficient Assertion Judgment Needs More than a Good Detector: A Measurement Audit of Budget-Constrained Agentic Verification](../../papers/arxiv-2612.37895/) | 2026-12-24 | 39 |
 | [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](../../papers/arxiv-2612.37607/) | 2026-12-23 | 48 |
 | [DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models](../../papers/arxiv-2411.15024/) | 2026-12-23 | 45 |
 | [Duet: Harmonizing Compute and Memory Demands for LLM Decoding](../../papers/arxiv-2612.35933/) | 2026-12-23 | 45 |

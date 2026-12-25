@@ -5,10 +5,11 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **235** 篇。
+累计收录 **236** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Online Task Adaptation through Learned Local Plasticity](../../papers/arxiv-2609.29281/) | 2026-12-24 | 39 |
 | [ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index](../../papers/arxiv-2612.35550/) | 2026-12-23 | 51 |
 | [PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing](../../papers/arxiv-2612.36821/) | 2026-12-23 | 43 |
 | [A CUDA-centric fixed-radius nearest-neighbor implementation for point clouds](../../papers/arxiv-2612.35755/) | 2026-12-23 | 43 |
@@ -155,7 +156,7 @@ description: "Cache, Offload & Memory Management"
 | [OrigaMIG: MIG-Aware VM Placement with a Neighborhood-Restricted BILP and Live Migration](../../papers/arxiv-2610.06646/) | 2026-10-06 | 39 |
 | [MercerFlow: Flow Matching in a Kernel-Induced Latent Space for Probabilistic Forecasting](../../papers/arxiv-2610.06039/) | 2026-10-06 | 39 |
 | [INMS: Memory Sharing for Large Language Model based Agents](../../papers/arxiv-2404.09982/) | 2026-10-06 | 39 |
-| [Rethinking Tabular Foundation Models On Data Streams](../../papers/arxiv-2610.05352/) | 2026-10-06 | 38 |
+| [Rethinking Tabular Foundation Models for Data Stream Classification](../../papers/arxiv-2610.05352/) | 2026-10-06 | 38 |
 | [EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures](../../papers/arxiv-2610.03394/) | 2026-10-05 | 47 |
 | [LiteEMG-FM: An Efficient and Deployable Foundation Model for Robust EMG Sensing](../../papers/arxiv-2610.02497/) | 2026-10-05 | 44 |
 | [Morpheus: A Morphology-Aware Neural Tokenizer and Word Embedder for Turkish](../../papers/arxiv-2606.18717/) | 2026-10-05 | 39 |

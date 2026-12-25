@@ -5,10 +5,11 @@ description: "Energy, Cost & Thermal Efficiency"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 能耗、成本与散热**
 
-累计收录 **83** 篇。
+累计收录 **84** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Software-Defined Temporal Super-Resolution of GPU Power Sensing for LLM Inference](../../papers/arxiv-2612.38030/) | 2026-12-24 | 40 |
 | [Towards Understanding and Analyzing Agentic AI Execution: A CPU-Centric Perspective](../../papers/arxiv-2511.00739/) | 2026-12-22 | 43 |
 | [Spatiotemporal Heat Demand Analysis and Regional Transformer-Level Load Disaggregation for Heat Pumps: Case Study of Styria, Austria](../../papers/arxiv-2612.32620/) | 2026-12-22 | 39 |
 | [Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard](../../papers/arxiv-2612.26400/) | 2026-12-17 | 42 |

@@ -9,6 +9,7 @@ description: "Distributed Training & Checkpointing"
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Continuous Authentication via Keystroke Biometrics with TempCharBERT](../../papers/arxiv-2612.39024/) | 2026-12-24 | 41 |
 | [Memory Backdoor Attacks on Neural Networks](../../papers/arxiv-2411.14516/) | 2026-12-23 | 42 |
 | [Removing Shortcuts Is Not Enough: Auditing Graph Reasoning](../../papers/arxiv-2612.36721/) | 2026-12-23 | 41 |
 | [Beyond Finding Facts: DISCOBench for Evaluating Clarification in Deep Search](../../papers/arxiv-2606.27669/) | 2026-12-23 | 41 |
@@ -27,7 +28,6 @@ description: "Distributed Training & Checkpointing"
 | [D\'edale: Exploring Spatiotemporal DVFS for Concurrent Workloads on Power-Limited GPUs](../../papers/arxiv-2612.19598/) | 2026-12-15 | 44 |
 | [From Zero to Evolved: Autonomous Model Development for Self-Improvement with Zevo](../../papers/arxiv-2612.22933/) | 2026-12-15 | 43 |
 | [ByzPy: A Scalable Multi-Backend Actor System for Byzantine-Robust Learning](../../papers/arxiv-2612.20311/) | 2026-12-15 | 41 |
-| [An Evaluation of the Universal Brain Model on the EEG-FM-Compass Benchmark](../../papers/arxiv-2612.20103/) | 2026-12-15 | 41 |
 | [Page Parcels: Reducing Memory Storage and Traffic Requirements for Lossless LLM Inference](../../papers/arxiv-2612.21497/) | 2026-12-15 | 40 |
 | [IterSim: Rethinking Training Simulation in the Agent Era](../../papers/arxiv-2612.21875/) | 2026-12-15 | 40 |
 | [VAIOM: Continuous-Input, Discrete-Output Decoder-Only Financial Sequence Modeling](../../papers/arxiv-2607.13929/) | 2026-12-15 | 39 |
@@ -95,7 +95,7 @@ description: "Distributed Training & Checkpointing"
 | [Fast and Accurate Probing of In-Training LLMs' Downstream Performances](../../papers/arxiv-2604.01025/) | 2026-11-09 | 39 |
 | [ToolSched: Resource-Efficient Tool Scheduling for Shared-Host LLM Agents](../../papers/arxiv-2611.05269/) | 2026-11-04 | 40 |
 | [WASP-Mem: Let Agent Organize Procedural Memory. Human Spend Effort on Diagnosis](../../papers/arxiv-2611.04003/) | 2026-11-04 | 39 |
-| [LaBraM at Scale: Scaling Data and Models for EEG Pretraining](../../papers/arxiv-2611.03165/) | 2026-11-03 | 38 |
+| [LaBraM at Scale: Scaling Data and Models for EEG Pretraining](../../papers/arxiv-2611.03165/) | 2026-11-03 | 39 |
 | [RecIS: Unifying Sparse and Dense Computation for Efficient Recommendation Training](../../papers/arxiv-2610.41457/) | 2026-11-02 | 45 |
 | [Beyond Update Counts: A Control Map for Evaluating Test-Time Model Updates](../../papers/arxiv-2610.36109/) | 2026-10-28 | 44 |
 | [DuplexTune: Coupled-State Replay for Memory-Efficient Mixture-of-Experts Adaptation](../../papers/arxiv-2610.36009/) | 2026-10-28 | 40 |
@@ -140,7 +140,7 @@ description: "Distributed Training & Checkpointing"
 | [Harnessing LLMs as Agents: What Does It Cost?](../../papers/arxiv-2610.02488/) | 2026-10-05 | 39 |
 | [Fisher-Guided Submodular Data Selection for Continual Pre-Training of Large Language Models](../../papers/arxiv-2610.02593/) | 2026-10-05 | 38 |
 | [Fast Polynomial Transcendentals for LLMs](../../papers/arxiv-2610.00049/) | 2026-10-02 | 44 |
-| [Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning](../../papers/arxiv-2606.07631/) | 2026-10-02 | 40 |
+| [Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning](../../papers/arxiv-2606.07631/) | 2026-10-02 | 42 |
 | [TACO: Ternary Absolute-max Column-wise One-sparse Optimizer for LLM Fine-Tuning](../../papers/arxiv-2610.02199/) | 2026-10-01 | 43 |
 | [Match the Distribution, Not the Compute: Post-Training Multi-Token Prediction Heads](../../papers/arxiv-2610.00888/) | 2026-10-01 | 41 |
 | [dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale](../../papers/arxiv-2609.38767/) | 2026-09-30 | 47 |

@@ -5,10 +5,12 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **581** 篇。
+累计收录 **583** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving](../../papers/arxiv-2612.39491/) | 2026-12-24 | 51 |
+| [LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs](../../papers/arxiv-2612.38614/) | 2026-12-24 | 41 |
 | [Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI](../../papers/arxiv-2612.35581/) | 2026-12-23 | 47 |
 | [Two-pass Trajectory Calibration for Post-training Quantization](../../papers/arxiv-2612.37417/) | 2026-12-23 | 46 |
 | [Deploying Qwen3-1.7B on iPhone with Apple Core AI: A Static W8 Implementation and Same-Device Profile Evaluation](../../papers/arxiv-2612.35585/) | 2026-12-23 | 45 |
@@ -471,7 +473,7 @@ description: "Quantization & Low Precision"
 | [Same Request, Different Answer: Quantization Amplifies Cache-Induced Divergence in LLM Serving](../../papers/arxiv-2609.04748/) | 2026-09-07 | 46 |
 | [FlexPosit: Tunable Fractional Precision for LLM Inference Accelerators](../../papers/arxiv-2609.04724/) | 2026-09-07 | 44 |
 | [Budgeting Bytes: A Windowed Storage Roofline and Dual-Budget Architecture Ablations for Storage-Bound LLM Decoding](../../papers/arxiv-2609.04238/) | 2026-09-07 | 44 |
-| [Scale-QLoRA: Code-Invariant Adapter Merging for Native 4-bit Microscaling LLMs](../../papers/arxiv-2609.04526/) | 2026-09-07 | 42 |
+| [Train on the Grid You Ship: Quantization-Aware Scale Training for Exact, Code-Preserving Export of Native 4-bit LLMs](../../papers/arxiv-2609.04526/) | 2026-09-07 | 39 |
 | [Deep Learning-Driven Peptide Classification in Biological Nanopores](../../papers/arxiv-2509.14029/) | 2026-09-07 | 38 |
 | [Steering Under Compression: Dose-Response, Capability Cost, and Failure Asymmetry in Quantized LLMs](../../papers/arxiv-2609.06473/) | 2026-09-06 | 48 |
 | [All for 1-Bit: Towards Genuine 1-Bit Post-Training Quantization for LLMs](../../papers/arxiv-2609.06161/) | 2026-09-05 | 53 |

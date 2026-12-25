@@ -39,7 +39,7 @@ Open-source infrastructure for model serving (vLLM, SGLang) and distributed rein
 ## 元数据
 
 - 作者：Yuan Gao, Junnan Li, Yongzhe Kindred Yi, TianMing Sha, Yanchuan Tang, Anhao Li, Ziqi Liu, Zhaoting Sun, Zeren Yang
-- 发布：2026-12-07；更新：2026-12-22
+- 发布：2026-12-07；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

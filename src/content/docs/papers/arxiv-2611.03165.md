@@ -1,15 +1,15 @@
 ---
 title: "LaBraM at Scale: Scaling Data and Models for EEG Pretraining"
-description: "LaBraM, an early EEG foundation model, demonstrated that large-scale EEG pretraining can yield strong representations for diverse downstream tasks."
+description: "Large-scale self-supervised pretraining has emerged as a central paradigm for EEG foundation models, yet how far a fixed architecture scales across orders of magnitude in data and parameters, and where its gains break down, remains poorly understood."
 ---
 
-**评分：38/100** · AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint
+**评分：39/100** · AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint
 
 [论文原文](https://arxiv.org/abs/2611.03165) · [PDF](https://arxiv.org/pdf/2611.03165)
 
 ## 一句话摘要
 
-LaBraM, an early EEG foundation model, demonstrated that large-scale EEG pretraining can yield strong representations for diverse downstream tasks.
+Large-scale self-supervised pretraining has emerged as a central paradigm for EEG foundation models, yet how far a fixed architecture scales across orders of magnitude in data and parameters, and where its gains break down, remains poorly understood.
 
 ## 为什么值得关注
 
@@ -17,14 +17,14 @@ LaBraM, an early EEG foundation model, demonstrated that large-scale EEG pretrai
 
 ## 摘要原文
 
-LaBraM, an early EEG foundation model, demonstrated that large-scale EEG pretraining can yield strong representations for diverse downstream tasks. Building on this foundation, we expand pretraining data and model capacity while retaining its core encoder and objective. We train ten encoders with 5.8 million to 1.97 billion parameters on three EEG collections spanning 25,067 to 79,910 hours, adapting signal preparation and training to heterogeneous recordings. Across 23 tasks, Atom-L* reaches 59.05% mean balanced accuracy at its best evaluated full fine-tuning (Full-FT) checkpoint, 3.61 percentage points above the strongest baseline EEG foundation model. Quark-G leads linear probing (LP) at 54.33%, a 1.24-point margin. Both also lead average task rank. At the last evaluated checkpoints, larger encoders improve Full-FT more consistently than LP, and stronger LP does not guarantee stronger Full-FT. Preserving patch structure improves LP over average pooling. Data-fraction experiments suggest capacity-dependent saturation, while checkpoint trajectories show that downstream performance can decline as pretraining loss falls. Joint classification with a shared Qwen3 readout reaches 50.50% with Molecule-H and Qwen3-8B; increasing language-model size provides no consistent gain. These results demonstrate the value of scaling LaBraM and the importance of matching pretraining scale to downstream adaptation.
+Large-scale self-supervised pretraining has emerged as a central paradigm for EEG foundation models, yet how far a fixed architecture scales across orders of magnitude in data and parameters, and where its gains break down, remains poorly understood. Holding LaBraM's Transformer encoder and masked neural-token objective fixed, we train ten models (5.8M-1.97B parameters) across three progressively broader corpora (25,067-79,910 hours, over 500 datasets) and evaluate them on 23 tasks against 16 pretrained baselines and three supervised models. Scaling this fixed architecture delivers consistent gains: scaled LaBraM achieves the strongest overall performance in both full fine-tuning (58.02% last checkpoint with Molecule-H; 59.05% along Atom-L's trajectory) and linear probing (54.33% with Quark-G), with margins widening on overlap-free subsets (+3.15 pp FT-9, +3.56 pp LP-9). At the macro level, pretraining loss obeys a Chinchilla-form power law on same-tokenizer Atom endpoints ($R^2 = 0.994$) and closely predicts cross-model Full-FT gains ($R^2 = 0.914$, $\rho = -0.975$). Diagnostic analyses, however, identify three structural factors governing how EEG scale translates into transfer: (i) corpus breadth outweighs raw duration and requires matched capacity ($H_* \propto P^{0.292}$); (ii) in contrast to cross-model alignment, prolonged within-run optimization decouples from downstream transfer and specializes the final layer away from intermediate semantic features; and (iii) readout geometry determines whether frozen scale is accessible, as spatial averaging bottlenecks linear probing. To further investigate scaling, we introduce LLM size as an additional dimension and evaluate unified 23-task EEG-Qwen3 (0.6B-32B) decoding across pretraining data and EEG encoder scales, finding that scaling and preserving EEG representations matter more than enlarging the language backbone.
 
 ## 质量评分
 
 | 维度 | 得分 |
 |---|---:|
 | relevance | 12 |
-| novelty | 5 |
+| novelty | 6 |
 | rigor | 11 |
 | practical impact | 5 |
 | reproducibility | 2 |
@@ -39,7 +39,7 @@ LaBraM, an early EEG foundation model, demonstrated that large-scale EEG pretrai
 ## 元数据
 
 - 作者：Jun-Yu Pan, Ruicheng Yin, Bao-Liang Lu, Dongsheng Li, Wei-Long Zheng, Yansen Wang
-- 发布：2026-11-03；更新：2026-11-03
+- 发布：2026-11-03；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

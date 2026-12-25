@@ -39,7 +39,7 @@ Diffusion large language models (dLLMs) offer capabilities beyond those of autor
 ## 元数据
 
 - 作者：Yu-Yang Qian, Junda Su, Lanxiang Hu, Peiyuan Zhang, Zhijie Deng, Peng Zhao, Hao Zhang
-- 发布：2026-08-07；更新：2026-08-07
+- 发布：2026-08-07；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/hao-ai-lab/d3LLM](https://github.com/hao-ai-lab/d3LLM)
 - 阅读深度：metadata

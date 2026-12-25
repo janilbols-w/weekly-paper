@@ -1,5 +1,5 @@
 ---
-title: "ResBench: Benchmarking LLM-Generated FPGA Designs with Resource Awareness"
+title: "ResBench: A Resource-Aware Benchmark for LLM-Generated FPGA Designs"
 description: "Field-Programmable Gate Arrays (FPGAs) are widely used in modern hardware design, yet writing Hardware Description Language (HDL) code for FPGA implementation remains a complex and time-consuming task."
 ---
 
@@ -39,7 +39,7 @@ Field-Programmable Gate Arrays (FPGAs) are widely used in modern hardware design
 ## 元数据
 
 - 作者：Ce Guo, Tong Zhao
-- 发布：2026-11-17；更新：2026-11-17
+- 发布：2026-11-17；更新：2026-12-24
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata
