@@ -5,10 +5,22 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **583** 篇。
+累计收录 **593** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Extracting a Bit More from Microscaling Formats](../../papers/arxiv-2612.45276/) | 2026-12-29 | 60 |
+| [Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy](../../papers/arxiv-2512.13725/) | 2026-12-29 | 52 |
+| [TetraJet-v2: Accurate NVFP4 Training for Large Language Models with Oscillation Suppression and Outlier Control](../../papers/arxiv-2510.27527/) | 2026-12-29 | 51 |
+| [QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference](../../papers/arxiv-2612.44512/) | 2026-12-29 | 47 |
+| [QRPE: Taming Quantization Errors via Quantization-guided Relative Prompt Evolution](../../papers/arxiv-2612.44586/) | 2026-12-29 | 47 |
+| [STAR: Learning Diverse Robot Skill Abstractions through Rotation-Augmented Vector Quantization](../../papers/arxiv-2506.03863/) | 2026-12-29 | 42 |
+| [Resource-Aware Optimization and Validation of TinyML Models on a Custom Single-Lead ECG Wearable for Arrhythmia Detection and Multi-Class Beat Classification](../../papers/arxiv-2611.28791/) | 2026-12-29 | 42 |
+| [Opt4GPTQ: Co-Optimizing Memory and Computation for 4-bit GPTQ Quantized LLM Inference on Heterogeneous Platforms](../../papers/arxiv-2511.19438/) | 2026-12-29 | 42 |
+| [Small Vectors, Lost Meaning: Why Embedding Compression Reverses Fine-Grained Decisions that Benchmarks Miss](../../papers/arxiv-2612.43014/) | 2026-12-29 | 41 |
+| [Bits Are Cheap, Dimensions Are Not: Compression Hurts Language Models by Erasing Their Own Signal](../../papers/arxiv-2612.43177/) | 2026-12-29 | 39 |
+| [Multi-RADS Synthetic Radiology Report Dataset and Head-to-Head Benchmarking of 41 Open-Weight and Proprietary Language Models](../../papers/arxiv-2601.03232/) | 2026-12-29 | 38 |
+| [Do News-Derived Sentiment Signals Improve Bitcoin Price Forecasting? Evidence from Large Language Models](../../papers/arxiv-2612.42882/) | 2026-12-29 | 38 |
 | [TensorBridge: Bridging Microscaled FP4 Weights to FP8 Tensor Cores for LLM Serving](../../papers/arxiv-2612.39491/) | 2026-12-24 | 51 |
 | [LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs](../../papers/arxiv-2612.38614/) | 2026-12-24 | 41 |
 | [Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI](../../papers/arxiv-2612.35581/) | 2026-12-23 | 47 |
@@ -44,7 +56,7 @@ description: "Quantization & Low Precision"
 | [The Calibration Forward Is Part of the Artifact: Build Nondeterminism and Calibration-Execution Sensitivity in Weight-Only LLM Quantization](../../papers/arxiv-2612.26652/) | 2026-12-17 | 41 |
 | [The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models](../../papers/arxiv-2612.24159/) | 2026-12-16 | 49 |
 | [SALTQ: Saliency-Allocated Low-Bit Trainability for Quantized LLM Fine-Tuning](../../papers/arxiv-2612.24385/) | 2026-12-16 | 45 |
-| [Asymmetric 3D Cross-Layer Autoencoders with Transcendental-Free Companding for Low-Compute LLM Weight Compression](../../papers/arxiv-2612.23087/) | 2026-12-16 | 45 |
+| [Asymmetric 3D Weight Autoencoders with Emergent Micro-Incoherence and Transcendental-Free Companding for LLM Compression](../../papers/arxiv-2612.23087/) | 2026-12-16 | 45 |
 | [Warnan: Large-Scale Nepali Language Adaptation through Continual Pretraining and Instruction Tuning](../../papers/arxiv-2612.23864/) | 2026-12-16 | 44 |
 | [Entropy-Constrained Adaptive Stochastic Quantization](../../papers/arxiv-2608.18147/) | 2026-12-16 | 44 |
 | [Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input](../../papers/arxiv-2612.23074/) | 2026-12-16 | 41 |
@@ -67,7 +79,6 @@ description: "Quantization & Low Precision"
 | [ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding](../../papers/arxiv-2612.11732/) | 2026-12-09 | 45 |
 | [Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization](../../papers/arxiv-2612.14305/) | 2026-12-09 | 42 |
 | [Armint: Efficient INT8 Transformer Training on LineShine's Many-Core Armv9 CPUs](../../papers/arxiv-2612.14517/) | 2026-12-09 | 42 |
-| [Is Bias-Free Architecture Really Free?](../../papers/arxiv-2612.14224/) | 2026-12-09 | 39 |
 | [BiTonic: Unlocking NVFP4 KV Cache for Long-Context LLM Decoding on FP8 Tensor Cores](../../papers/arxiv-2612.13790/) | 2026-12-08 | 48 |
 | [Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving](../../papers/arxiv-2612.12957/) | 2026-12-08 | 45 |
 | [GuardMem: A Risk-Aware Gated Long-Term Memory System for IoT Edge Agents](../../papers/arxiv-2612.12439/) | 2026-12-08 | 44 |
@@ -112,9 +123,8 @@ description: "Quantization & Low Precision"
 | [CMPQ: Compensatory Quantization via Input-Aware Hessian Damping](../../papers/arxiv-2611.39190/) | 2026-11-29 | 41 |
 | [ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models](../../papers/arxiv-2611.39144/) | 2026-11-28 | 55 |
 | [FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language](../../papers/arxiv-2611.38479/) | 2026-11-28 | 44 |
+| [Writeback Freezing: How BF16 Rounding Drives Quantization Rebound in LLM Unlearning](../../papers/arxiv-2611.38614/) | 2026-11-28 | 43 |
 | [Reducing Memory Traffic in FP4 LLM Training](../../papers/arxiv-2611.39032/) | 2026-11-28 | 42 |
-| [BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization](../../papers/arxiv-2611.38614/) | 2026-11-28 | 40 |
-| [FlashProve-Next: Verifiable Inference for Production LLM APIs](../../papers/arxiv-2611.33741/) | 2026-11-25 | 49 |
 | [Any-Rate: Half-Bit Multi-Precision LLM Quantization with Coded Bit-Planes](../../papers/arxiv-2611.34402/) | 2026-11-25 | 46 |
 | [REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering](../../papers/arxiv-2506.08359/) | 2026-11-25 | 45 |
 | [FLIPS: Instance-Fingerprinting for LLMs via Pseudo-random Sequences](../../papers/arxiv-2606.03330/) | 2026-11-25 | 42 |
@@ -358,19 +368,19 @@ description: "Quantization & Low Precision"
 | [GeoFP8: Geometry-Aware FP8 Gradient Compression for Distributed LLM Training](../../papers/arxiv-2607.07494/) | 2026-10-01 | 38 |
 | [QATFactory: A Versatile, Deployment-Aligned Framework for Quantization-aware Training and Distillation of LLMs](../../papers/arxiv-2609.39223/) | 2026-09-30 | 55 |
 | [RATIO: Reasoning Analysis and Token-level Inference Optimization for Quantized Reasoning Models](../../papers/arxiv-2609.39801/) | 2026-09-30 | 53 |
+| [Analysis of Quantized and Efficiently Adapted Protein Language Models](../../papers/arxiv-2610.00665/) | 2026-09-30 | 49 |
 | [BitsMoE: Cost-Aware Bit Allocation in Spectral Space for MoE LLM Quantization](../../papers/arxiv-2606.00079/) | 2026-09-30 | 47 |
 | [GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives](../../papers/arxiv-2609.39601/) | 2026-09-30 | 46 |
-| [Analysis of Quantized and Efficiently Adapted Protein Language Models](../../papers/arxiv-2610.00665/) | 2026-09-30 | 45 |
 | [Understanding Quantization of Optimizer States in LLM Pre-training: Dynamics of State Staleness and Effectiveness of State Resets](../../papers/arxiv-2603.16731/) | 2026-09-30 | 44 |
 | [Multi-Bitwidth Quantization for LLMs Using Additive Codebooks](../../papers/arxiv-2606.12876/) | 2026-09-30 | 44 |
 | [Low-Discrepancy Dither for Quantized Recurrent State Caches](../../papers/arxiv-2609.39185/) | 2026-09-30 | 44 |
 | [XOR-Trellis: Ultra-Low-Complexity Dequantization and Curvature-Aware Hadamard-Free LLM Quantization](../../papers/arxiv-2610.00432/) | 2026-09-30 | 42 |
+| [Beyond Accuracy: Prefix-Invariant Realizations of Low-Precision Fast Matrix Multiplication](../../papers/arxiv-2609.39816/) | 2026-09-30 | 42 |
 | [Which Decisions Low-Bit Quantization Breaks, and How to Predict Them](../../papers/arxiv-2608.06564/) | 2026-09-30 | 41 |
 | [On the Relationship between Model Quantization and Model Inversion Attacks](../../papers/arxiv-2610.00382/) | 2026-09-30 | 41 |
 | [AIR-LLM: Broadcasting AI Weights over Radio for Memory-Free Edge LLM Inference via RF Computing](../../papers/arxiv-2610.00465/) | 2026-09-30 | 41 |
 | [Pushing Toward the Simplex Vertices: A Simple Remedy for Code Collapse in Smoothed Vector Quantization](../../papers/arxiv-2509.22161/) | 2026-09-30 | 40 |
 | [LLM-Guided Ontology-Driven Knowledge Graph Construction from Unstructured Text](../../papers/arxiv-2609.31663/) | 2026-09-30 | 40 |
-| [Beyond Accuracy: Prefix-Invariant Realizations of Low-Precision Fast Matrix Multiplication](../../papers/arxiv-2609.39816/) | 2026-09-30 | 40 |
 | [HiFloat4 Format for Language Model Pre-training on Ascend NPUs](../../papers/arxiv-2604.08826/) | 2026-09-30 | 39 |
 | [Depth Laws for the Precision Floor of Trained Neural Networks: Amplification, Residual Scaling, and a Quantization-Aware Training Paradox](../../papers/arxiv-2609.32060/) | 2026-09-30 | 39 |
 | [Scaling Collider Event Generation with Residual-Quantized Tokens](../../papers/arxiv-2610.00569/) | 2026-09-30 | 38 |
@@ -390,8 +400,8 @@ description: "Quantization & Low Precision"
 | [From Attention Sensitivity to Layer Role: Revisiting Mixed-Precision Quantization of Transformers](../../papers/arxiv-2609.34866/) | 2026-09-28 | 45 |
 | [Latency and accuracy tradeoffs in Spiking Neural Networks](../../papers/arxiv-2609.35260/) | 2026-09-28 | 44 |
 | [Beyond Reconstruction Loss in Post-Training Quantization: Balanced Fitting for Large Vision-Language Models](../../papers/arxiv-2609.34765/) | 2026-09-28 | 44 |
+| [QuantForge: Intervention-Driven Algorithm Discovery for MXFP4 Post-Training Quantization](../../papers/arxiv-2609.34680/) | 2026-09-28 | 43 |
 | [The Right Information Extraction Pipeline Depends on the Document: Accuracy-Energy Trade-offs for Small, Local Models](../../papers/arxiv-2609.31341/) | 2026-09-28 | 42 |
-| [QuantForge: Discovering Residual Decompositions for MXFP4 Post-Training Quantization](../../papers/arxiv-2609.34680/) | 2026-09-28 | 41 |
 | [Towards Understanding LLM-Based Log Anomaly Detection: An Empirical Study of Performance, Efficiency, and Robustness](../../papers/arxiv-2609.31371/) | 2026-09-28 | 40 |
 | [Quantizing Looped Transformers: Feedback Exposure and Calibration Blindness](../../papers/arxiv-2609.30820/) | 2026-09-28 | 40 |
 | [LUMO (Lightweight Unified Multilingual Orchestrator): A Privacy Preserving Offline Voice Assistant](../../papers/arxiv-2609.30692/) | 2026-09-28 | 38 |

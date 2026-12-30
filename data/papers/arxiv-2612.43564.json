@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.43564",
+  "title": "FastLoop: Accelerating Inference of Looped Language Models",
+  "abstract": "Looped language models reuse a block of layers several times per token, which lets a small model match the accuracy of larger ones with a smaller GPU memory footprint. Standard inference, however, runs a token's loops one after another, keeps a separate key-value cache for every loop and processes the prompt at full depth. We present FastLoop, a training-free inference library for looped models, with a CUDA engine and ports to llama.cpp and MLX. FastLoop runs the loops of consecutive tokens in parallel, keeps per-loop caches only for recent tokens and prefills the prompt with a single loop. The parallel decoder is exact: in exact arithmetic, it provably emits the same tokens as sequential decoding, for greedy decoding and top-p sampling alike. The two cache shortcuts are approximations, so we evaluate them on downstream tasks. On Dory1.0-4B, FastLoop decodes more than twice as fast as four-loop decoding at close to one-loop memory, with no significant accuracy loss on reasoning, instruction-following, long-context and agentic benchmarks. With FastLoop, Dory needs about as much memory as Qwen3.5-4B and matches Qwen3.5-9B on AIME 2025 and SWE-bench Verified. The parallel decoder also speeds up Ouro and Huginn. Code: https://github.com/David-Berghaus/fastloop",
+  "url": "https://arxiv.org/abs/2612.43564",
+  "pdf_url": "https://arxiv.org/pdf/2612.43564",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "David Berghaus",
+    "Rafet Sifa",
+    "Volkan Cevher",
+    "Arber Zela"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/David-Berghaus/fastloop",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "cache-offload-memory",
+    "leaf": "Cache, Offload & Memory Management",
+    "leaf_zh": "缓存、换入换出与内存管理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "gpu memory"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: gpu memory",
+    "no quantitative claim in metadata",
+    "code/artifact link detected"
+  ],
+  "summary_en": "Looped language models reuse a block of layers several times per token, which lets a small model match the accuracy of larger ones with a smaller GPU memory footprint.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.43564",
+      "url": "https://arxiv.org/abs/2612.43564"
+    }
+  ]
+}

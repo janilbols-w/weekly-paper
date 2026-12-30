@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2612.45137",
+  "title": "Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving",
+  "abstract": "Within a year, agentic traffic has grown from a minority to most of the tokens served on large language model (LLM) platforms. A client handles each user request by sending several calls to an LLM. Together, these calls form a multi-agent task. A planner call divides the work among parallel worker calls, and a final call combines their outputs. The serving engine, vLLM, stores each call's attention keys and values in GPU memory. These form the key-value (KV) cache. When the KV cache runs out, vLLM preempts a running call and frees its KV cache. vLLM must later recompute the discarded cache, which delays final calls. To address this, prior work modifies the serving engine to reorder calls by priority, but this does not reduce the memory that tasks in flight need. Other work bounds how many agents run at once (admission). However, we found no study comparing per-call priority and admission on multi-agent tasks, whose final call must wait for all worker calls. Our key insight is that where a task waits matters under KV-cache pressure. A task in flight holds KV cache and needs even more for its final call, while one waiting at the client holds none. In this paper, we compare four knobs on unmodified vLLM, including both remedies. We also introduce Cardea, which caps the number of tasks in flight based on the KV cache size and each task's KV footprint, the cache space the task needs. Under bursty arrivals with 2 GiB of KV cache, we compare Cardea with first-come, first-served (FCFS) scheduling. Cardea raises the share of tasks meeting all latency targets by an average of 20.5 percentage points across eight workload seeds. Cardea cuts vLLM's preemptions by 97%, so a task in flight spends up to 39% less time inside vLLM. We will release the code for Cardea and our load generator.",
+  "url": "https://arxiv.org/abs/2612.45137",
+  "pdf_url": "https://arxiv.org/pdf/2612.45137",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Reza Sajjadinasab",
+    "Xiteng Yao",
+    "Martin Herbordt"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.OS",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [
+    "serving-engine"
+  ],
+  "keyword_evidence": [
+    "kv cache",
+    "kv-cache"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 18,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache, kv-cache",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Within a year, agentic traffic has grown from a minority to most of the tokens served on large language model (LLM) platforms.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.45137",
+      "url": "https://arxiv.org/abs/2612.45137"
+    }
+  ]
+}

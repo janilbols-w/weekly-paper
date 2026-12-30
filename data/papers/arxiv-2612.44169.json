@@ -1,0 +1,72 @@
+{
+  "id": "arxiv:2612.44169",
+  "title": "Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill",
+  "abstract": "Prefill-decode (PD) disaggregation eliminates interference between prefill and decode, improving the overall throughput of online serving systems. Meanwhile, executing prefill and decode on heterogeneous hardware to meet SLAs reduces inference cost. For prefill on PCIe-only GPU clusters, pipeline parallelism reduces communication and improves throughput compared with tensor parallelism, but introduces pipeline bubbles. Splitting long prompts into chunks can reduce these bubbles, but overly small chunks lead to queuing under heavy load. Therefore, the chunk size is critical yet difficult to choose under changing traffic. Existing dynamic chunking methods, such as SGLang, model dense self-attention costs and cannot adapt to open-source hybrid models with recurrent state and sparse attention. Moreover, inference engines often couple the execution chunk with recurrent-state checkpointing. Smaller chunks can therefore increase state-cache pressure, evict reusable prefixes, and amplify future recomputation. To this end, we present a two-timescale scheduler that decouples execution granularity from state-persistence granularity. A fast load-aware controller selects the execution chunk, while a slower checkpoint-stride controller manages recurrent-state persistence. We implement our techniques within SGLang on an 8-GPU PCIe cluster serving both dense (Qwen2.5-14B) and MoE (GLM-5.3-Flash) models. Our method outperforms fixed chunk sizes and SGLang's dynamic chunking method.",
+  "url": "https://arxiv.org/abs/2612.44169",
+  "pdf_url": "https://arxiv.org/pdf/2612.44169",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Pengyu Li",
+    "Lei Tong",
+    "Hao Xiang",
+    "Chaoyu Guan",
+    "Hang Yao"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint",
+    "checkpointing"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint, checkpointing",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Prefill-decode (PD) disaggregation eliminates interference between prefill and decode, improving the overall throughput of online serving systems.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.44169",
+      "url": "https://arxiv.org/abs/2612.44169"
+    }
+  ]
+}

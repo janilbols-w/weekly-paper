@@ -5,10 +5,17 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **217** 篇。
+累计收录 **224** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [ResiSpec-CIM: Co-Designing SRAM Compute-in-Memory and 3D Near-Memory Processing for Speculative Inference of Hybrid Linear-Attention and Fine-Grained MoE LLMs](../../papers/arxiv-2612.42243/) | 2026-12-29 | 50 |
+| [TurboDecode: Ultra-Wide Speculative Decoding for Hybrid Recurrent Language Models](../../papers/arxiv-2612.43779/) | 2026-12-29 | 46 |
+| [DSpine2: Scaling Speculative Decoding with Hybrid Linear-Sparse Context and Layer-Wise Propagation](../../papers/arxiv-2612.42290/) | 2026-12-29 | 46 |
+| [Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models](../../papers/arxiv-2612.41959/) | 2026-12-29 | 46 |
+| [The Generalist Edge: Revisiting Speculative Decoding for Looped Transformers](../../papers/arxiv-2612.41996/) | 2026-12-29 | 45 |
+| [Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment](../../papers/arxiv-2612.45238/) | 2026-12-29 | 43 |
+| [Towards Optimal Quality-Speed Trade-off: The Spectral Geometry of Parallel Decoding in Masked Diffusion Language Models](../../papers/arxiv-2612.41789/) | 2026-12-29 | 41 |
 | [Reusing Parallel Drafters Across Models and Tokenizers for Speculative Decoding](../../papers/arxiv-2612.39087/) | 2026-12-24 | 43 |
 | [SNLP: Layer-Parallel Inference via Structured Newton Corrections](../../papers/arxiv-2605.17842/) | 2026-12-24 | 39 |
 | [MARPLE: Large Language Models Are Scalable Robot Policy Learners](../../papers/arxiv-2612.39169/) | 2026-12-24 | 39 |

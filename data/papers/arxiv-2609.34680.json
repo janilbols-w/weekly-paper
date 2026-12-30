@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2609.34680",
-  "title": "QuantForge: Discovering Residual Decompositions for MXFP4 Post-Training Quantization",
-  "abstract": "Four-bit post-training quantization can reduce the memory demands of large language models, but preserving accuracy under strict MXFP4 W4A4 requires coordinating several design choices. Coordinate transforms change block-encoding errors, which in turn affect the residuals propagated through the network. The useful algorithmic decomposition is therefore not fully known before search. LLM-driven program evolution offers a way to explore these choices, but performance scores alone do not explain which design should change next. We introduce QuantForge, a PTQ discovery system that records competing explanations, selects controls that distinguish them, and checks that successor code implements the resulting conclusions. This residual compilation guides program revisions while retaining useful programs even when their original explanations are rejected. Remeasuring the revised program reveals the next error to address. This process discovers HiRes, a fixed MXFP4 quantizer that shapes coordinates, refines legal code assignments, and recovers errors along attention and MLP paths. Each stage acts on residuals measured after the preceding stage has executed. Across seven tasks, HiRes achieves the lowest seven-model Robust Fit (0.09300) and the lowest quantized Fit-7 at 32B. In matched-budget comparisons of LLM-driven program evolution, each with 240 evaluator calls, QuantForge reaches a held-out transfer target in six of eight runs, compared with three each for textual memory and reflection memory, and one for score-only evolution, despite evaluating fewer new programs. These results show that QuantForge improves the discovery of transferable PTQ algorithms by turning controlled evidence into subsequent program changes. We have open-sourced the QuantForge search framework.",
+  "title": "QuantForge: Intervention-Driven Algorithm Discovery for MXFP4 Post-Training Quantization",
+  "abstract": "Post-training quantization (PTQ) lowers LLM memory and compute without retraining, yet 4-bit MXFP4 (W4A4) makes algorithm design far harder: shared scales, weight--activation interactions, and cross-layer drift couple across stages. LLM-driven program search offers a promising way to design such quantizers, but end-to-end perplexity ranks code without showing why an edit failed or what to change next. We propose QuantForge, an LLM-driven framework for automated quantization algorithm discovery. It uses the original BF16 model as a local reference to distinguish competing explanations of quantization errors through controlled experiments. Resulting findings---including those from unsuccessful candidates---become explicit requirements for subsequent revisions, verified on live outputs. Across 48 paired decisions with identical evidence, enforcing findings lifts perplexity-improving revisions from 15/48 to 28/48. Under a matched 60-call GPTQ budget, QuantForge beats four-island OpenEvolve on 3/3 seeds with under half the full evaluations ($14.1\\%$ lower Llama-3.1-8B degradation). Over 81 autonomous rounds from bare GPTQ, QuantForge discovers HiRes, whose one-code activation rounding compensates for weight error and which leads all six held-out 3B--32B models on seven-task degradation.",
   "url": "https://arxiv.org/abs/2609.34680",
   "pdf_url": "https://arxiv.org/pdf/2609.34680",
   "published": "2026-09-28",
-  "updated": "2026-10-28",
+  "updated": "2026-12-29",
   "authors": [
     "Qiulin Shang",
     "Zhoutong Wu",
@@ -35,30 +35,29 @@
   },
   "secondary_tags": [],
   "keyword_evidence": [
-    "quantization",
-    "quantized"
+    "quantization"
   ],
-  "score": 41,
+  "score": 43,
   "score_components": {
-    "relevance": 18,
+    "relevance": 16,
     "novelty": 6,
-    "rigor": 5,
+    "rigor": 9,
     "practical_impact": 7,
     "reproducibility": 2,
     "credibility": 3
   },
   "score_evidence": [
-    "taxonomy keywords: quantization, quantized",
+    "taxonomy keywords: quantization",
     "no quantitative claim in metadata",
     "no code link detected in metadata"
   ],
-  "summary_en": "Four-bit post-training quantization can reduce the memory demands of large language models, but preserving accuracy under strict MXFP4 W4A4 requires coordinating several design choices.",
+  "summary_en": "Post-training quantization (PTQ) lowers LLM memory and compute without retraining, yet 4-bit MXFP4 (W4A4) makes algorithm design far harder: shared scales, weight--activation interactions, and cross-layer drift couple across stages.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-09-30T04:44:58+00:00",
-  "last_seen": "2026-12-29T04:47:29+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
   "featured_weeks": [],
   "source_records": [
     {

@@ -5,10 +5,13 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **214** 篇。
+累计收录 **217** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Checkpoint Jitter in LLM Fine-Tuning: Measurement, Mechanisms, and Reliable Evaluation](../../papers/arxiv-2612.42706/) | 2026-12-29 | 45 |
+| [Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill](../../papers/arxiv-2612.44169/) | 2026-12-29 | 38 |
+| [QwenQPU: A Large Language Model with an Internal Quantum Processing Unit](../../papers/arxiv-2612.44012/) | 2026-12-29 | 38 |
 | [Continuous Authentication via Keystroke Biometrics with TempCharBERT](../../papers/arxiv-2612.39024/) | 2026-12-24 | 41 |
 | [Memory Backdoor Attacks on Neural Networks](../../papers/arxiv-2411.14516/) | 2026-12-23 | 42 |
 | [Removing Shortcuts Is Not Enough: Auditing Graph Reasoning](../../papers/arxiv-2612.36721/) | 2026-12-23 | 41 |

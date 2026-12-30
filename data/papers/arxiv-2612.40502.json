@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.40502",
+  "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+  "abstract": "Long-context LLM inference is bottlenecked by the KV cache. Storing one token's keys and values in bf16 takes 147 KB on Qwen3-4B (36 layers) and 262 KB on Qwen3-32B (64 layers), so a 24 GB GPU runs out of memory at four concurrent 32k-token sequences on Qwen3-4B (two on Llama-3.1-8B) and a 96 GiB GPU at five on Qwen3-32B. We compress all layers' keys and values of a token 64-128x into a single shared 2 KB int4 code and attend to it directly in a fused CUDA kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, reducing logical cache reads by 2.67x relative to bf16. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in 2.3-6.4 hours on one GPU by self-distilled KL healing. Across Qwen3-4B, Llama-3.1-8B-Instruct, and 64-layer Qwen3-32B, the same 2 KB token retains 98.8-100.6% of exact bf16 on 8-task LongBench, matches bf16 on 32k RULER needle retrieval (100.0% across all four tasks including 5-hop variable tracking on Qwen3-32B), and composes with SnapKV to reach 1 KB/token (144x) with the two-pass decoder. On one 24 GB L4, decoding beats FlashDecoding bf16 at matched batches (7.9-9.0x faster than reconstructing K/V per layer) and supports 169 simultaneous 32k sequences on Qwen3-4B and 79 on Llama-3.1-8B (2.96x and 7.84x peak throughput). On one 96 GiB RTX PRO 6000 Blackwell (1.8 TB/s), KVBits scales to 1,064 simultaneous 32k sequences (34.05M tokens, 583.0 tok/s, 56.0x batch) on Qwen3-4B and 336 (10.75M tokens, 160.3 tok/s, 84x batch, 2.87x peak throughput) on Qwen3-32B.",
+  "url": "https://arxiv.org/abs/2612.40502",
+  "pdf_url": "https://arxiv.org/pdf/2612.40502",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Lucian Bicsi"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.DC",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Long-context LLM inference is bottlenecked by the KV cache.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.40502",
+      "url": "https://arxiv.org/abs/2612.40502"
+    }
+  ]
+}

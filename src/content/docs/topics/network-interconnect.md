@@ -19,7 +19,7 @@ description: "Network, RDMA & Interconnect"
 | [L2C2: Enhancing Large-scale Chiplets for Agent Long-Context LLM Inference with Sparse and Distributed Attention](../../papers/arxiv-2611.33691/) | 2026-11-25 | 42 |
 | [Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration](../../papers/arxiv-2611.30191/) | 2026-11-23 | 44 |
 | [ScaleWire: An End-to-End Scale-Up Ethernet Simulation Framework for LLM Systems](../../papers/arxiv-2611.26086/) | 2026-11-19 | 44 |
-| [Programmable Probabilistic Computer with 1,000,000 p-bits](../../papers/arxiv-2606.25313/) | 2026-11-19 | 38 |
+| [A Programmable Probabilistic Computer with 1,000,000 p-bits](../../papers/arxiv-2606.25313/) | 2026-11-19 | 38 |
 | [Benchmarking LLM Inference on Desktop-Scale NVIDIA Grace Blackwell Clusters](../../papers/arxiv-2611.20289/) | 2026-11-15 | 50 |
 | [Scheduling Data to Compute: Hierarchical Data Pipelining for LLM Training on AMD GPUs](../../papers/arxiv-2611.05751/) | 2026-11-05 | 50 |
 | [LLM Fine-Tuning Workloads: Characterization, Challenges, and Opportunities for Serverless AI -- Technical Report](../../papers/arxiv-2610.40983/) | 2026-11-02 | 40 |

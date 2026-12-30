@@ -39,7 +39,7 @@ Does compressing a language model change how it responds to a stereotype, and wo
 ## 元数据
 
 - 作者：Emilio Ferrara
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-12-01；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

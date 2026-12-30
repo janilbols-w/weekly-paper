@@ -1,5 +1,5 @@
 ---
-title: "Programmable Probabilistic Computer with 1,000,000 p-bits"
+title: "A Programmable Probabilistic Computer with 1,000,000 p-bits"
 description: "Many problems in physics and machine learning require sampling the collective states of large numbers of interacting variables."
 ---
 
@@ -39,7 +39,7 @@ Many problems in physics and machine learning require sampling the collective st
 ## 元数据
 
 - 作者：Navid Anjum Aadit, Xiuqi Zhang, Shuvro Chowdhury, Kevin Callahan-Coray, Kyle Lee, Saleh Bunaiyan, Sanjay Seshan, Clayton Thomas, Jason Twigg, Andrew Seawright, Forrest Brewer, Tathagata Srimani, Kerem Y. Camsari
-- 发布：2026-11-19；更新：2026-11-19
+- 发布：2026-11-19；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

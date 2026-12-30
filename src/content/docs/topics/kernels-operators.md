@@ -5,10 +5,12 @@ description: "Kernels & Operator Fusion"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合**
 
-累计收录 **64** 篇。
+累计收录 **66** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning](../../papers/arxiv-2612.42596/) | 2026-12-29 | 45 |
+| [Chiral: A 3.5-Bit Mirrored-Coset Format and Microarchitecture for Low-Bit LLM Inference](../../papers/arxiv-2612.42837/) | 2026-12-29 | 44 |
 | [Lightspeed: Trustworthy Feedback for Agentic Improvement Loops, Tested on CUDA Kernel Optimization](../../papers/arxiv-2612.37458/) | 2026-12-23 | 49 |
 | [ARTISAN: Unlocking LLM Kernel Optimization on Hardware Agents Have Yet to Master](../../papers/arxiv-2612.36066/) | 2026-12-23 | 44 |
 | [Argus: A GPU Tooling Framework for Automating Cross-Layer Performance Analysis](../../papers/arxiv-2609.12299/) | 2026-12-22 | 43 |

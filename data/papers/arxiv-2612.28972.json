@@ -1,0 +1,71 @@
+{
+  "id": "arxiv:2612.28972",
+  "title": "Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing",
+  "abstract": "Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous straggler GPUs. Existing methods balance only the long-term average per-GPU load, mitigating first-order mean skew while overlooking second-order fluctuations. In this study, we first decompose cross-GPU load variance on real serving traces, observing that a large portion of the total imbalance stems from second-order step-to-step fluctuation, i.e., co-activated experts on the same GPU fire together to create a straggler in one step, yet stay idle in another. To fill this gap, we propose the Covariance-Aware Expert Parallel Load Balancing strategy (Cov-EPLB), which directly minimizes total cross-GPU variance through three composable components. First, during model loading, Cov-EPLB predicts expert correlations from checkpoint router weights via the shared cross-layer routing subspace and spreads co-activated experts across GPUs. Second, Cov-EPLB performs online expert swapping without extra memory, tracking co-activation cost and exchanging expert pairs across GPUs when the variance reduction exceeds a statistical noise threshold. Third, when redundant slots are available, Cov-EPLB mitigates single-expert surges via tile-aware in-step dynamic routing and co-activation-aware redundant placement. On 8 NVIDIA B200 GPUs, Cov-EPLB achieves near-oracle performance. This paper presents the full technical report accompanying the vLLM blog post.",
+  "url": "https://arxiv.org/abs/2612.28972",
+  "pdf_url": "https://arxiv.org/pdf/2612.28972",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Ziqi Yin",
+    "Bowen Wang",
+    "Jiachen Shi",
+    "Bin Cui"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "gateway-routing-autoscaling",
+    "leaf": "Gateway, Routing & Autoscaling",
+    "leaf_zh": "Gateway、路由与弹性"
+  },
+  "secondary_tags": [
+    "moe-efficiency"
+  ],
+  "keyword_evidence": [
+    "load balancing"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 7,
+    "rigor": 5,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: load balancing",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Although expert parallelism (EP) scales sparse Mixture-of-Experts (MoE) LLMs across GPUs, it remains bottlenecked by instantaneous straggler GPUs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.28972",
+      "url": "https://arxiv.org/abs/2612.28972"
+    }
+  ]
+}

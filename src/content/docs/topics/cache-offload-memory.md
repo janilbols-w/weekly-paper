@@ -5,10 +5,19 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **236** 篇。
+累计收录 **245** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines](../../papers/arxiv-2612.45300/) | 2026-12-29 | 51 |
+| [LexA: Scaling Language Model Adaptation Beyond GPU Memory](../../papers/arxiv-2612.45385/) | 2026-12-29 | 50 |
+| [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](../../papers/arxiv-2612.44320/) | 2026-12-29 | 48 |
+| [MUSE: Multi-Level Memory with Selective Runtime Injection for Scientific Coding Agents](../../papers/arxiv-2610.38332/) | 2026-12-29 | 46 |
+| [Vulformer: Memory-Adaptive LLM Inference through Joint Buffer Resizing and CPU-GPU Execution](../../papers/arxiv-2612.43328/) | 2026-12-29 | 45 |
+| [Beyond the PCIe Bottleneck: Attaching a KV Cache Memory Pool to the Scale-Up Fabric](../../papers/arxiv-2612.41702/) | 2026-12-29 | 44 |
+| [FastLoop: Accelerating Inference of Looped Language Models](../../papers/arxiv-2612.43564/) | 2026-12-29 | 43 |
+| [Efficient Serving of LLM Agents on MoE Models](../../papers/arxiv-2612.44757/) | 2026-12-29 | 39 |
+| [CompactRaman: Efficient and Accurate Raman Prediction with Tabular Foundation Models](../../papers/arxiv-2612.42847/) | 2026-12-29 | 38 |
 | [Online Task Adaptation through Learned Local Plasticity](../../papers/arxiv-2609.29281/) | 2026-12-24 | 39 |
 | [ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index](../../papers/arxiv-2612.35550/) | 2026-12-23 | 51 |
 | [PACTO: Scalable Learning-Based Coded Task Offloading in D2D-Assisted Edge Computing](../../papers/arxiv-2612.36821/) | 2026-12-23 | 43 |
@@ -27,7 +36,6 @@ description: "Cache, Offload & Memory Management"
 | [MolmoWeb2: Advancing Open Visual Web Agents with Reinforcement Learning](../../papers/arxiv-2612.27067/) | 2026-12-17 | 39 |
 | [Reviving Persistent Memory in the AI Era: Characterization and Guidelines for CXL-PCM](../../papers/arxiv-2612.24477/) | 2026-12-16 | 48 |
 | [A Multi-Node Performance Evaluation of Shared Edge AI Inference](../../papers/arxiv-2612.24451/) | 2026-12-16 | 46 |
-| [Forgetting Is Affordable When Information Is Recoverable: Unbounded-Context Hybrid LLMs with $O(1)$ GPU Memory](../../papers/arxiv-2612.24831/) | 2026-12-16 | 44 |
 | [CNMSearch: Residency-Preserving Whole-Program Compilation for Compute-Near-Memory Systems](../../papers/arxiv-2612.24197/) | 2026-12-16 | 44 |
 | [PACE: PCIe Arbitration for Co-located GPU Execution](../../papers/arxiv-2612.23957/) | 2026-12-16 | 43 |
 | [CoKV: Accelerating Multi-Agent Serving with KV Page Ownership](../../papers/arxiv-2612.23532/) | 2026-12-16 | 42 |
@@ -68,8 +76,8 @@ description: "Cache, Offload & Memory Management"
 | [Emotion-Disentangled Memory Management Framework for LLM Agents](../../papers/arxiv-2612.01725/) | 2026-12-01 | 49 |
 | [The Model Parking Tax: Configuration-Induced Idle Power in GPU LLM Inference Serving](../../papers/arxiv-2605.23918/) | 2026-12-01 | 46 |
 | [A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with PrismLLM](../../papers/arxiv-2605.15617/) | 2026-12-01 | 46 |
+| [TesseraKV: KV Paging via Co-retrieval](../../papers/arxiv-2611.38220/) | 2026-12-01 | 44 |
 | [The Vibe-Check Protocol: Quantifying Cognitive Offloading in AI Programming](../../papers/arxiv-2601.02410/) | 2026-12-01 | 41 |
-| [TesseraKV: KV Paging via Co-retrieval](../../papers/arxiv-2611.38220/) | 2026-12-01 | 39 |
 | [Ambar: Memory Management for Agentic AI Sandboxes at Scale](../../papers/arxiv-2611.35212/) | 2026-11-30 | 52 |
 | [MoSAIC-X: Architecture-Aware Scheduling of Tiled Neural-Network Kernels on GPUs via Solver-Calibrated Priority Search](../../papers/arxiv-2611.35215/) | 2026-11-30 | 45 |
 | [Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G](../../papers/arxiv-2611.37337/) | 2026-11-30 | 44 |
@@ -156,7 +164,7 @@ description: "Cache, Offload & Memory Management"
 | [OrigaMIG: MIG-Aware VM Placement with a Neighborhood-Restricted BILP and Live Migration](../../papers/arxiv-2610.06646/) | 2026-10-06 | 39 |
 | [MercerFlow: Flow Matching in a Kernel-Induced Latent Space for Probabilistic Forecasting](../../papers/arxiv-2610.06039/) | 2026-10-06 | 39 |
 | [INMS: Memory Sharing for Large Language Model based Agents](../../papers/arxiv-2404.09982/) | 2026-10-06 | 39 |
-| [Rethinking Tabular Foundation Models for Data Stream Classification](../../papers/arxiv-2610.05352/) | 2026-10-06 | 38 |
+| [Rethinking Tabular Foundation Models On Data Streams](../../papers/arxiv-2610.05352/) | 2026-10-06 | 38 |
 | [EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures](../../papers/arxiv-2610.03394/) | 2026-10-05 | 47 |
 | [LiteEMG-FM: An Efficient and Deployable Foundation Model for Robust EMG Sensing](../../papers/arxiv-2610.02497/) | 2026-10-05 | 44 |
 | [Morpheus: A Morphology-Aware Neural Tokenizer and Word Embedder for Turkish](../../papers/arxiv-2606.18717/) | 2026-10-05 | 39 |
@@ -175,6 +183,7 @@ description: "Cache, Offload & Memory Management"
 | [SlideDP: Scaling Host-Resident LLM Fine-Tuning Across Multiple GPUs](../../papers/arxiv-2609.34162/) | 2026-09-28 | 41 |
 | [OLED-MoE: Accelerating MoE-Based dLLM Inference via Inter-Iteration Locality-Aware Expert Offloading](../../papers/arxiv-2609.33385/) | 2026-09-27 | 57 |
 | [EfficientAgent: What Makes KV Cache Offloading Work for Concurrent Agents?](../../papers/arxiv-2609.33762/) | 2026-09-27 | 49 |
+| [Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models](../../papers/arxiv-2606.31093/) | 2026-09-25 | 43 |
 | [LOIP:Collaborative Lossless LLM Inference Serving with Offloading-based Pipeline Parallelism on Edge Devices](../../papers/arxiv-2512.21835/) | 2026-09-23 | 52 |
 | [FlashBoB: I/O-Efficient Exact Backward-over-Backward for Softmax Attention](../../papers/arxiv-2609.24089/) | 2026-09-22 | 39 |
 | [Co-occurrence Patterns of LoRA Adapters in Production Diffusion Model Inference Services](../../papers/arxiv-2609.23321/) | 2026-09-20 | 48 |

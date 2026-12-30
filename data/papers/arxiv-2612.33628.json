@@ -1,0 +1,66 @@
+{
+  "id": "arxiv:2612.33628",
+  "title": "Keep What Will Be Read, Merge What Does Not Conflict:Learned KV Cache Compression for Streaming Inference",
+  "abstract": "When text streams into a language model, its KV cache must be compressed before the question is known. A method must decide which tokens stay exact, which others share an entry, and what this entry holds. We let one prediction steer all three: a small scorer predicts how strongly later queries will read each token. The highest-scored tokens stay exact. The others form conflict groups: tokens share an entry, neighbours or not, unless their contents differ and both will be read. The same prediction weights them inside the entry. On frozen Qwen3-8B and Llama-3.1-8B at 8x compression, KL to the full cache is 51-78% lower than with learned cuts (DMC-style), fixed runs (NCA-style) or learned eviction (KVzap), and no task score is significantly lower. At 16x, our method still recalls more facts than they do at 8x, though its task score is lower. KL stays lower from 4x to 16x and up to 128K tokens. With our scorer and merger in every layout, conflict groups lower KL by 10-26% at 8K tokens and raise retrieval recall by 1.7-11.4 points at 16x. The 8x gains repeat on 760 new questions. Pass rules were fixed in advance; unmet ones are reported.",
+  "url": "https://arxiv.org/abs/2612.33628",
+  "pdf_url": "https://arxiv.org/pdf/2612.33628",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Yanxi Xu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "When text streams into a language model, its KV cache must be compressed before the question is known.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.33628",
+      "url": "https://arxiv.org/abs/2612.33628"
+    }
+  ]
+}

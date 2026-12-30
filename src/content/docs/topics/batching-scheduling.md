@@ -5,10 +5,11 @@ description: "Batching & Request Scheduling"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > Batching 与请求调度**
 
-累计收录 **14** 篇。
+累计收录 **15** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Will It Flip? Single-Run Detection of Answer Flips in Greedy LLM Inference](../../papers/arxiv-2612.41823/) | 2026-12-29 | 42 |
 | [Urgency: Slack-Based Request Scheduling for LLM Serving with Heterogeneous Latency SLOs](../../papers/arxiv-2612.33869/) | 2026-12-22 | 46 |
 | [Stage-Wise Deterministic Inference for Vision-Language-Action Models](../../papers/arxiv-2612.20552/) | 2026-12-15 | 42 |
 | [ShadowSched: Optimizing LLM Scheduling Continually with In-Production Shadow Simulation](../../papers/arxiv-2612.14428/) | 2026-12-10 | 39 |

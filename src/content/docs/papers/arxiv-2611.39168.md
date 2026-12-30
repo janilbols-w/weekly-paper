@@ -39,7 +39,7 @@ Watermarks for autoregressive language models are typically applied one token at
 ## 元数据
 
 - 作者：Omer Luxembourg, Dor Tsur, Haim H. Permuter
-- 发布：2026-12-01；更新：2026-12-01
+- 发布：2026-12-01；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/omerlux/TIDEmark](https://github.com/omerlux/TIDEmark)
 - 阅读深度：metadata

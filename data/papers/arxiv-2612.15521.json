@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2612.15521",
+  "title": "ServiceDebt: Mitigating Load-State Aliasing for Prefix-Cached Distributed LLM Inference Service",
+  "abstract": "Prefix caching reduces redundant prefill computation in distributed large language model (LLM) inference services, yet routers must balance cache locality against concurrent in-flight interference. Under continuous batching, routers summarizing worker load with coarse scalars suffer from load-state aliasing, mapping distinct execution states onto nearly identical values. Under matched remaining-token pressure, raising background concurrency from one to four requests increases probe time-to-first-token (TTFT) by $68\\%$ ($176.3$ to $295.8$~ms). Moreover, aggregate pressure and concurrency alone cannot capture how active batches drain across upcoming iterations. We therefore propose ServiceDebt, which decouples idle cache-dependent base cost from execution-induced service debt---estimated from aggregate pressure, concurrency, remaining-work distribution, and request age---paired with an out-of-distribution fallback guard. Evaluated on vLLM against scalar token-pressure routing, ServiceDebt lowers Qwen3-8B interference-estimation mean absolute error from $175.0$ to $27.3$~ms, and reduces closed-loop p95 TTFT by $8.7\\%$ and p95 end-to-end latency by up to $28.5\\%$. Integrated with the prefix-aware router Preble-E2, ServiceDebt further cuts its p99 TTFT by $7.2\\%$ and raises $300$-ms TTFT service-level objective attainment to $78.2\\%$ (versus $69.3\\%$ under token pressure).",
+  "url": "https://arxiv.org/abs/2612.15521",
+  "pdf_url": "https://arxiv.org/pdf/2612.15521",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Dihong Luo",
+    "Chaocan Xiang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "prefix caching"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: prefix caching",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Prefix caching reduces redundant prefill computation in distributed large language model (LLM) inference services, yet routers must balance cache locality against concurrent in-flight interference.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.15521",
+      "url": "https://arxiv.org/abs/2612.15521"
+    }
+  ]
+}

@@ -39,7 +39,7 @@ Diffusion language models (dLLMs), such as LLaDA and Dream, have become competit
 ## 元数据
 
 - 作者：Xiaocheng Lu, Shuhan Guo, Ziyue Ma, Jie Zhang, Jian Liu, Jingcai Guo, Haoxuan Che, Song Guo
-- 发布：2026-09-23；更新：2026-11-10
+- 发布：2026-09-23；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

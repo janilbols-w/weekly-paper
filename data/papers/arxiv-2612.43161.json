@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.43161",
+  "title": "BitAllot: Output-Aware Bit Allotment for Efficient Bit-Serial DNN Acceleration",
+  "abstract": "Bit-serial accelerators exploit the bit-level sparsity of quantized weights in deep neural networks by skipping zero-bit computations. However, irregular non-zero bit counts cause workload imbalance across a processing element (PE) array and limit speed-up. To balance the workload, prior work bounds the number of power-of-two terms, but typically either prunes terms regardless of their effect on the output or relies on costly retraining. We propose BitAllot, an algorithm-hardware co-design that allots a shared budget of terms within each weight group. Without retraining, BitAllot selects terms to minimize layer output error and completes within minutes on a single GPU. Its bit-serial accelerator accepts the budget as a run-time parameter, with all PEs spending the same number of cycles on every group. Experimental results show that BitAllot speeds up zero-bit-skipping bit-serial execution by 2.4$\\times$ to 3.2$\\times$ with at most 1 percentage point of accuracy loss. A 12 nm post-layout implementation achieves 14.1 TOPS/W and 1352 GOPS/mm$^2$ at 0.70 V and 600 MHz, 1.2$\\times$ to 7.8$\\times$ and 1.2$\\times$ to 13.1$\\times$ those of state-of-the-art bit-serial accelerators, respectively.",
+  "url": "https://arxiv.org/abs/2612.43161",
+  "pdf_url": "https://arxiv.org/pdf/2612.43161",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Ang Li",
+    "Chang Gao"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "eess.IV"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "compression-sparsity-distillation",
+    "leaf": "Compression, Sparsity & Distillation",
+    "leaf_zh": "压缩、稀疏与蒸馏"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "sparsity"
+  ],
+  "score": 39,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: sparsity",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Bit-serial accelerators exploit the bit-level sparsity of quantized weights in deep neural networks by skipping zero-bit computations.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.43161",
+      "url": "https://arxiv.org/abs/2612.43161"
+    }
+  ]
+}

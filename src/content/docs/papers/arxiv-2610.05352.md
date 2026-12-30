@@ -1,5 +1,5 @@
 ---
-title: "Rethinking Tabular Foundation Models for Data Stream Classification"
+title: "Rethinking Tabular Foundation Models On Data Streams"
 description: "Tabular foundation models (TFMs) outperform established machine learning models on tabular benchmarks through in-context learning."
 ---
 
@@ -39,7 +39,7 @@ Tabular foundation models (TFMs) outperform established machine learning models 
 ## 元数据
 
 - 作者：Nilesh Verma, Daniel Nowak-Assis, Afonso Louren\c{c}o, Albert Bifet, Bernhard Pfahringer, Maroua Bahri, Nick Jin Sean Lim
-- 发布：2026-10-06；更新：2026-12-24
+- 发布：2026-10-06；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

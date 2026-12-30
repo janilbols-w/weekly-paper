@@ -39,7 +39,7 @@ As LLM agents are deployed in long-horizon sessions, context accumulation drives
 ## 元数据
 
 - 作者：Buqiang Xu, Zirui Xue, Dianmou Chen, Chenyang Fu, Chiyu Wu, Caiying Huang, Chen Jiang, Jizhan Fang, Xinle Deng, Yijun Chen, Yunzhi Yao, Xuehai Wang, Jin Shang, Gong Yu, Ningyu Zhang
-- 发布：2026-08-31；更新：2026-08-31
+- 发布：2026-08-31；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/zjunlp/RSI](https://github.com/zjunlp/RSI)
 - 阅读深度：metadata

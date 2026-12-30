@@ -1,0 +1,66 @@
+{
+  "id": "arxiv:2612.43396",
+  "title": "Plait: Keeping LLM Inference Alive Across Accelerator Vendors and Pipeline Layouts",
+  "abstract": "Can a language model keep generating for the same request when a worker fails and the spare accelerator comes from a different vendor? Plait pairs a remote checkpoint of the input stage with a local undo image on the sampling stage. Both refer to the last token published to the scheduler. A replacement can restore attention and recurrent state by layer, even if the pipeline boundary moves. We killed the NVIDIA RTX 3090 worker after token 12 in a two-host BF16 Qwen3.5-35B-A3B pipeline. A T-Head Zhenwu 810E took over its eight layers. In a separate run it also took four layers from the surviving accelerator, changing the split from 8/32 to 12/28. The original request resumed with a single-token step in both layouts. At the original split, all three protected runs matched all 28 token IDs from uninterrupted generation. Warm prefix replay and restart both finished but first differed at token 16 in all six controls. Median time from the kill signal to the next token was 4.71 s with state transfer, 4.74 s with replay and 33.26 s with restart. Before the fault, the median of the per-run mean token gaps rose from 96 ms with replay to 396 ms with synchronous protection. The result demonstrates continuity on one greedy workload at a substantial cost during normal decoding.",
+  "url": "https://arxiv.org/abs/2612.43396",
+  "pdf_url": "https://arxiv.org/pdf/2612.43396",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Huanbing Lu (Alibaba Group)"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "hardware-edge",
+    "leaf": "Hardware-aware & Edge Inference",
+    "leaf_zh": "硬件感知与边缘推理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "accelerator"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 7,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: accelerator",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Can a language model keep generating for the same request when a worker fails and the spare accelerator comes from a different vendor?",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.43396",
+      "url": "https://arxiv.org/abs/2612.43396"
+    }
+  ]
+}

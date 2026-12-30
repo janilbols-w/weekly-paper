@@ -1,0 +1,81 @@
+{
+  "id": "arxiv:2612.41966",
+  "title": "Minimizing Queueing Externality for Prefill Routing in Disaggregated LLM Serving",
+  "abstract": "In disaggregated LLM serving, prefill routing selects a prefill instance per request, trading cache affinity against load balance to minimize total Time To First Token (TTFT). Existing policies incur high TTFT, primarily from long queueing time. This queueing time arises because every request acts as both a victim and a culprit of queueing delay. Once routed, a request waits behind the backlog left by earlier decisions, while its uncached tokens enlarge that backlog and delay later requests, creating a queueing externality. These policies, however, treat each request only as a victim, ignoring this externality. We present QuadDrift, a parameter-free prefill routing policy that treats each request as a culprit to minimize its modeled queueing externality. Specifically, QuadDrift selects the instance where the sum of squared backlogs increases the least, without predicting future arrivals. We prove that QuadDrift is throughput-optimal under a given cache state. Compared with baselines at their best per-workload settings, QuadDrift reduces P90 TTFT by up to 92.6% on GPU testbeds and serves 1.23x higher load or meets a 2.9x tighter SLO. In production across hundreds of GPUs, QuadDrift reduces P50, P90, and P99 TTFT by 28%, 49%, and 42% relative to the previous router.",
+  "url": "https://arxiv.org/abs/2612.41966",
+  "pdf_url": "https://arxiv.org/pdf/2612.41966",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Zhenzheng Li (JD.com",
+    "Inc)",
+    "Lianchen Jia (JD.com",
+    "Inc)",
+    "Shaoyuan Huang (JD.com",
+    "Inc)",
+    "Jiazuo Yu (Dalian University of Technology)",
+    "Lian Liu (JD.com",
+    "Inc)",
+    "Yudian Zhang (Peking University)",
+    "Peng Du (JD.com",
+    "Inc)",
+    "Wen Hu (JD.com",
+    "Inc)"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "serving-platform",
+    "group": "Serving Platforms",
+    "group_zh": "服务平台",
+    "leaf_id": "serving-engine",
+    "leaf": "Serving Engines & Runtimes",
+    "leaf_zh": "Serving Engine 与 Runtime"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "llm serving"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: llm serving",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "In disaggregated LLM serving, prefill routing selects a prefill instance per request, trading cache affinity against load balance to minimize total Time To First Token (TTFT).",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [
+    "2026-W53"
+  ],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.41966",
+      "url": "https://arxiv.org/abs/2612.41966"
+    }
+  ]
+}

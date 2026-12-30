@@ -5,10 +5,25 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **413** 篇。
+累计收录 **427** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Shallow-Recompute, Deep-Offload: The Telescoping Value Law and Contiguous Split Architecture for Multi-Tier LLM Prefix Caching](../../papers/arxiv-2612.43473/) | 2026-12-29 | 49 |
+| [SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](../../papers/arxiv-2612.41824/) | 2026-12-29 | 47 |
+| [Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents](../../papers/arxiv-2612.44916/) | 2026-12-29 | 46 |
+| [Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving](../../papers/arxiv-2612.45137/) | 2026-12-29 | 45 |
+| [Selective and Hybrid-State Communication for Latent Multi-Agent Systems](../../papers/arxiv-2610.37779/) | 2026-12-29 | 44 |
+| [Cross-Channel Resource Sharing for Diffusion LLM Inference on GPU-PNM Systems](../../papers/arxiv-2612.41744/) | 2026-12-29 | 44 |
+| [Who Moved My Decode Memory? Recovering Lost KV Cache in Disaggregated LLM Serving](../../papers/arxiv-2612.41918/) | 2026-12-29 | 43 |
+| [The Convexity Law of Prefix Caching: The Price of Prefix-Closure, Throughput-Tail-Latency Tradeoffs, and Competitive Eviction](../../papers/arxiv-2612.43476/) | 2026-12-29 | 43 |
+| [The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache](../../papers/arxiv-2612.40502/) | 2026-12-29 | 43 |
+| [PinForge-QuasiQuant: GPU-Native DC-Centered Hadamard Lloyd-Max KV-Cache, Live 4K-16K transformers.Cache, and 36/36-Win Vector Compression](../../papers/arxiv-2612.42842/) | 2026-12-29 | 43 |
+| [LoopIn: Closed-Loop Latent Reasoning with Frozen Large Language Models](../../papers/arxiv-2612.42720/) | 2026-12-29 | 42 |
+| [Characterizing and Exploiting Dispatch Regimes in Heterogeneous On-Device LLM Inference](../../papers/arxiv-2612.44062/) | 2026-12-29 | 42 |
+| [HAPC: History-Aware Probe Correction for Query-Agnostic KV Cache Compression](../../papers/arxiv-2612.42997/) | 2026-12-29 | 41 |
+| [ServiceDebt: Mitigating Load-State Aliasing for Prefix-Cached Distributed LLM Inference Service](../../papers/arxiv-2612.15521/) | 2026-12-29 | 39 |
+| [Keep What Will Be Read, Merge What Does Not Conflict:Learned KV Cache Compression for Streaming Inference](../../papers/arxiv-2612.33628/) | 2026-12-29 | 39 |
 | [Beyond Fixed Budgets: Efficient KV Cache Eviction via Adaptive Top-p (ATP)](../../papers/arxiv-2612.38937/) | 2026-12-24 | 44 |
 | [Multi-Layer Scheduling for MoE-Based LLM Reasoning](../../papers/arxiv-2602.21626/) | 2026-12-24 | 43 |
 | [Atrium: Toward Oracle-Level KV Cache Management](../../papers/arxiv-2612.38356/) | 2026-12-24 | 43 |
@@ -298,7 +313,6 @@ description: "Attention & KV Cache"
 | [Prefill-Free Cross-Family KV Cache Transfer for Heterogeneous Multi-Agent LLMs](../../papers/arxiv-2609.32259/) | 2026-09-26 | 41 |
 | [AgentReplay: Token-Wise Trace Replay Is Essential for Fair Serving System Performance Benchmarking](../../papers/arxiv-2609.32283/) | 2026-09-26 | 41 |
 | [When Fancy Eviction Fails: Rethinking Cache Replacement For LLM Prefix Reuse](../../papers/arxiv-2609.28870/) | 2026-09-25 | 42 |
-| [Omni-Flow: A Unified Workflow Orchestration and Distributed KV Cache Sharing Framework for Multimodal Inference](../../papers/arxiv-2606.31093/) | 2026-09-25 | 40 |
 | [MILO: Efficient Many-shot In-Context Learning with Block-wise Low-rank Compression](../../papers/arxiv-2609.29913/) | 2026-09-24 | 47 |
 | [Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs](../../papers/arxiv-2609.29382/) | 2026-09-24 | 38 |
 | [Canopy: Exploiting Piecewise Smooth Tree Priors for Multi-Fidelity Bandits](../../papers/arxiv-2609.30017/) | 2026-09-24 | 38 |
@@ -385,7 +399,7 @@ description: "Attention & KV Cache"
 | [Discovering KV Cache Eviction Policies via LLM-Guided Program Evolution](../../papers/arxiv-2608.14555/) | 2026-08-18 | 41 |
 | [Bounded-State Restoration: Decoupling Local Restore Capacity from External LLM State](../../papers/arxiv-2608.17826/) | 2026-08-18 | 41 |
 | [Beyond Capacity: Scalable MoE LLM Inference via High-Bandwidth Flash with Direct GPU and HBM Paths](../../papers/arxiv-2608.14333/) | 2026-08-17 | 46 |
-| [Pallas: A Proactive KV Cache Migration Framework for LLM Inference in AI-RAN](../../papers/arxiv-2608.16477/) | 2026-08-17 | 40 |
+| [Pallas: Proactive KV-Cache Migration for Low-Latency LLM Serving across Handovers in AI-RAN](../../papers/arxiv-2608.16477/) | 2026-08-17 | 42 |
 | [Q-First: Most of Attention Needs Only the Query in Disaggregated LLM Decoding](../../papers/arxiv-2608.15473/) | 2026-08-16 | 42 |
 | [KV-Rescue: Recovering Reasoning Language Model KV Eviction Loss via Stepwise Interleaving](../../papers/arxiv-2608.15797/) | 2026-08-16 | 39 |
 | [Aborted but Not Forgotten: KV-Cache Retention Breaks Rollback Consistency in Language Agents](../../papers/arxiv-2608.15939/) | 2026-08-16 | 39 |

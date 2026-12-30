@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2611.38614",
-  "title": "BFloat16 Writeback Freezing Makes LLM Unlearning Fragile to Wide-Gap Four-Bit Quantization",
-  "abstract": "Four-bit post-training quantization can make an unlearned language model recall text it was trained to forget, a failure we call rebound. A major driver under default settings is a silent trainer precision choice: five of seven public unlearning codebases, run on a single GPU, keep weights only in BFloat16 and write updates back with round-to-nearest (RN). RN discards any update below half the local number spacing even with full-precision optimizer states, so our default MUSE and OpenUnlearning runs leave 83% to 95% of weights unchanged. The updates that land concentrate on near-zero weights, which wide-gap four-bit quantizers and magnitude pruning erase, while finer-grained quantizers rebound less. Replacing only writeback with unbiased stochastic rounding (SR) adds zero weight memory over the same fused kernel and spreads updates across magnitudes so their average effect survives compression. On MUSE-News with Llama-2-7B, SR cuts Epoch 10 verbatim memorization from 30.21 to 0.09 under four-bit floating-point quantization (99.7%) and from 19.01 to 0.21 under per-channel GPTQ (98.9%). In separate early-stop experiments across three seeds, SR reduces rebound from 24.25 to 1.94 percentage points under four-bit floating point (92.0%) and from 9.35 to 0.28 under per-channel GPTQ (97.0%). Arithmetic bounds, 1B to 8B replications, and localized 27B freezing checks support a practical audit rule: measure trained-layer weight movement before jointly tuning writeback precision, learning rate, and stopping point against compressed performance.",
+  "title": "Writeback Freezing: How BF16 Rounding Drives Quantization Rebound in LLM Unlearning",
+  "abstract": "A language model can appear to forget copyrighted or private text, only to reproduce it after four-bit quantization or pruning. We trace this rebound to a hidden storage bottleneck: by default, five of seven audited single-GPU unlearning pipelines round every weight update to the nearest BFloat16 value. Small steps on large weights are rounded away, so surviving edits collect near zero, where pruning and four-bit formats erase them together. We derive the exact freezing cutoff, which grows with the learning rate, and prove that pruning at least as many weights as lie at or below it in each pruned tensor returns each pruned tensor exactly to its pruned initial value. Across five models and 200 exports, nearest rounding undoes up to 38.13 points of forgetting under NF4, 19.05 under group-128 GPTQ and 61.02 under FP4. At each model's worst FP4 rate, stochastic rounding (no extra memory) keeps every format within 2.23 points. On MUSE-News with early stopping, this single switch cuts FP4 rebound by 91.7%. Clamping full-precision edits near zero recreates most of a 7B model's FP4 rebound. The repair also preserves learned refusals after compression. Our deterministic alternative, SubULP-8, carries one extra byte per weight. On a 1.24B model it saves 5.81 GiB and runs 1.16 times as fast as mixed-precision training with FP32 parameters.",
   "url": "https://arxiv.org/abs/2611.38614",
   "pdf_url": "https://arxiv.org/pdf/2611.38614",
   "published": "2026-11-28",
-  "updated": "2026-12-08",
+  "updated": "2026-12-29",
   "authors": [
     "Weiye Yuan",
     "Xue Yuan"
@@ -34,29 +34,30 @@
   },
   "secondary_tags": [],
   "keyword_evidence": [
+    "fp4",
     "quantization"
   ],
-  "score": 40,
+  "score": 43,
   "score_components": {
-    "relevance": 16,
+    "relevance": 18,
     "novelty": 5,
-    "rigor": 7,
-    "practical_impact": 7,
+    "rigor": 5,
+    "practical_impact": 10,
     "reproducibility": 2,
     "credibility": 3
   },
   "score_evidence": [
-    "taxonomy keywords: quantization",
-    "no quantitative claim in metadata",
+    "taxonomy keywords: fp4, quantization",
+    "quantitative claim detected",
     "no code link detected in metadata"
   ],
-  "summary_en": "Four-bit post-training quantization can make an unlearned language model recall text it was trained to forget, a failure we call rebound.",
+  "summary_en": "A language model can appear to forget copyrighted or private text, only to reproduce it after four-bit quantization or pruning.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-12-02T04:43:53+00:00",
-  "last_seen": "2026-12-29T04:47:29+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
   "featured_weeks": [],
   "source_records": [
     {

@@ -1,0 +1,66 @@
+{
+  "id": "arxiv:2612.43237",
+  "title": "WIDE: In-Cache Decompression for High-Bandwidth Weight Delivery in LLM Decoding",
+  "abstract": "Weight compression reduces DRAM traffic but can shift the bandwidth bottleneck to the matrix engine. In the two-codebook configuration we study for AQLM-based LLM inference, 128 bits of indices expand into 1,024 bits of FP16 weights. We present WIDE (Weight delivery via In-cache Decompression Engines), a distributed weight delivery engine for heterogeneous computing systems. Four groups of last-level cache banks use bit-parallel digital compute-in-memory (DCIM) to reconstruct weights for a separate matrix accelerator. Each lane starts the addition of two codewords at the SRAM sense interface and propagates carries locally. An offline compiler pairs output rows so that the banks feed two output columns over fixed paths. Only completed outputs need reordering. With a behavioral SRAM interface, the three-stage RTL sustains 64 FP16 weights per cycle, twice the rate of the single-column Vortex lookup-first path. Across five prompt lengths, WIDE outperforms Vortex's automatic schedule in cycle simulations at batch sizes 8-16 and trails it at 1-7. At batch 16 with 1,024 prompt tokens and equal MAC counts, the modeled decode speedups are 1.70x on Llama 2 7B and 1.80x on Mistral 7B. For Llama 2, modeled energy per step falls by 14.04%.",
+  "url": "https://arxiv.org/abs/2612.43237",
+  "pdf_url": "https://arxiv.org/pdf/2612.43237",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Yufei Liu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "hardware-edge",
+    "leaf": "Hardware-aware & Edge Inference",
+    "leaf_zh": "硬件感知与边缘推理"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "accelerator"
+  ],
+  "score": 42,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 5,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: accelerator",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Weight compression reduces DRAM traffic but can shift the bandwidth bottleneck to the matrix engine.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.43237",
+      "url": "https://arxiv.org/abs/2612.43237"
+    }
+  ]
+}

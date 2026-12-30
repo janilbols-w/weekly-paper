@@ -1,5 +1,5 @@
 ---
-title: "SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving"
+title: "WicketKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving"
 description: "Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT)."
 ---
 
@@ -17,7 +17,7 @@ Large language model serving systems use tiered key-value (KV) caches to reduce 
 
 ## 摘要原文
 
-Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blocking read can still fetch pages the server discards. Even pages fetched in time may be evicted from DRAM before use. Hit rates and aggregate read amplification mask this distinction. On a Mooncake workload dominated by transfer discards, stopping slow reads yields higher goodput than prioritizing ready requests. The opposite holds when evictions dominate on a second workload. This reversal motivates us to develop SluiceKV , a control plane that coordinates storage I/O and GPU admission for requests with different TTFT targets. In SluiceKV , its Page Lifecycle Ledger distinguishes transfer discards from evictions before use. SluiceKV considers advancing ready requests only after observing such evictions. It limits these promotions based on urgent request's wait times. When a read threatens a deadline and recomputation appears faster, StreamRelease coordinates early stopping across tensor-parallel ranks. The ranks retain the longest contiguous prefix they all confirm. SluiceKV splits background writes so reads can proceed between chunks. We evaluate SluiceKV on three models. With Llama 3.1 8B on a SATA SSD, SluiceKV raises mean TTFT target attainment from 91.46% under SGLang's native write-through policy to 94.38%. Disk read volume falls by 37.4%. Write volume increases, as does the 95th percentile of each request's longest inter-token gap.
+Large language model serving systems use tiered key-value (KV) caches to reduce time to first token (TTFT). Fetching KV state from an SSD can be slower than recomputation. A prefetch timeout lets SGLang recompute missing KV state, but a blocking read can still fetch pages the server discards. Even pages fetched in time may be evicted from DRAM before use. Hit rates and aggregate read amplification mask this distinction. On a Mooncake workload dominated by transfer discards, stopping slow reads yields higher goodput than prioritizing ready requests. The opposite holds when evictions dominate on a second workload. This reversal motivates us to develop WicketKV, a control plane that coordinates storage I/O and GPU admission for requests with different TTFT targets. In WicketKV, its Page Lifecycle Ledger distinguishes transfer discards from evictions before use. WicketKV considers advancing ready requests only after observing such evictions. It limits these promotions based on urgent request's wait times. When a read threatens a deadline and recomputation appears faster, StreamRelease coordinates early stopping across tensor-parallel ranks. The ranks retain the longest contiguous prefix they all confirm. WicketKV splits background writes so reads can proceed between chunks. We evaluate WicketKV on three models. With Llama 3.1 8B on a SATA SSD, WicketKV raises mean TTFT target attainment from 91.46% under SGLang's native write-through policy to 94.38%. Disk read volume falls by 37.4%. Write volume increases, as does the 95th percentile of each request's longest inter-token gap.
 
 ## 质量评分
 
@@ -39,7 +39,7 @@ Large language model serving systems use tiered key-value (KV) caches to reduce 
 ## 元数据
 
 - 作者：Zhuofan Zhao, Yang Xu, Hongli Xu, Yonghai Gong
-- 发布：2026-12-24；更新：2026-12-24
+- 发布：2026-12-24；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

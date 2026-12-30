@@ -5,13 +5,16 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **223** 篇。
+累计收录 **226** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Minimizing Queueing Externality for Prefill Routing in Disaggregated LLM Serving](../../papers/arxiv-2612.41966/) | 2026-12-29 | 46 |
+| [Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels](../../papers/arxiv-2612.41668/) | 2026-12-29 | 42 |
+| [Nyx: Sub-Second Non-Interactive Homomorphic LLM Inference on a Single GPU](../../papers/arxiv-2612.41522/) | 2026-12-29 | 40 |
 | [Characterizing and Optimizing LLM Serving on Chiplet GPUs](../../papers/arxiv-2612.39729/) | 2026-12-24 | 48 |
+| [WicketKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](../../papers/arxiv-2612.39579/) | 2026-12-24 | 43 |
 | [Understanding and Preventing KV Capacity Driven Metastability in Agentic LLM Serving](../../papers/arxiv-2612.38927/) | 2026-12-24 | 43 |
-| [SluiceKV: Coordinating KV Cache I/O and GPU Admission in LLM Serving](../../papers/arxiv-2612.39579/) | 2026-12-24 | 43 |
 | [HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure](../../papers/arxiv-2612.39128/) | 2026-12-24 | 42 |
 | [When Does Waiting Save Energy in Interactive LLM Serving?](../../papers/arxiv-2612.36686/) | 2026-12-23 | 43 |
 | [MonoKV: A SuperPOD-Native Unified KVCache Pool for Efficient LLM Serving](../../papers/arxiv-2612.31925/) | 2026-12-22 | 48 |

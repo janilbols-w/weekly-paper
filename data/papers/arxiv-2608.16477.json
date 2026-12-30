@@ -1,11 +1,11 @@
 {
   "id": "arxiv:2608.16477",
-  "title": "Pallas: A Proactive KV Cache Migration Framework for LLM Inference in AI-RAN",
-  "abstract": "AI-RAN brings large language model (LLM) serving close to mobile users, but cellular handover can separate an active request from its inference state: the user attaches to a target base station (gNB) while the large and growing key-value (KV) cache remains at the source. Retaining inference at the source preserves service continuity but persistently increases inter-token latency (ITL), whereas recovering the state at the target restores serving locality but requires KV-cache transfer, recomputation, or a combination of both only after handover, directly prolonging service interruption time (SIT). This work presents Pallas, a \\textit{proactive} KV-cache migration framework that prepares the inference state at the predicted target before handover, in parallel with ongoing source-side inference and token delivery. At the preparation trigger, Pallas partitions the token sequence into a stable historical prefix and an evolving suffix. The target reconstructs the prefix through local prefill, while the source streams the KV blocks generated for the suffix. At handover, the target assembles both portions into an up-to-date KV cache and resumes decoding locally, leaving only unfinished preparation to contribute to SIT. An online scheduler selects the \\textit{prefetching window}, which determines how early preparation begins before handover, based on mobility predictions and runtime telemetry. Across three LLMs and $100$--$500~\\mathrm{Mbps}$ inter-gNB links, our vLLM-based prototype reduces average SIT by factors of $2.28$--$89.68$ over target-side recovery approaches and lowers average ITL by $16.0\\%$--$50.0\\%$ compared with source-side forwarding.",
+  "title": "Pallas: Proactive KV-Cache Migration for Low-Latency LLM Serving across Handovers in AI-RAN",
+  "abstract": "AI-RAN brings large language model (LLM) serving close to mobile users, but cellular handover separates an active request from its inference state: the user attaches to a target base station (gNB) while the large and growing key-value (KV) cache remains at the source. Retaining inference at the source preserves service continuity but persistently increases inter-token latency (ITL), whereas existing target-side recovery approaches restore serving locality but follow a reactive strategy that starts KV-cache transfer, recomputation, or a combination of both only after handover, directly prolonging service interruption time (SIT). This work presents Pallas, a proactive KV-cache migration framework that prepares the inference state at the predicted target within a proper prefetching window before handover, in parallel with ongoing source-side decoding and token delivery. At the preparation trigger, Pallas partitions the token sequence into a stable historical prefix and an evolving suffix. The target reconstructs the prefix through local prefill, while the source streams the KV blocks generated for the suffix. Once both portions are available, the target assembles an up-to-date KV cache and resumes decoding locally, with only unfinished preparation after handover delaying service resumption. To determine when preparation should begin, Pallas employs an online scheduler that performs a bounded cost-based search over candidate windows using mobility predictions and runtime rates, balancing predicted SIT against premature preparation overhead. Across three LLMs and $100$--$500~\\mathrm{Mbps}$ inter-gNB links, our vLLM-based prototype reduces average SIT by factors of $2.28$--$89.68$ relative to target-side recovery methods and lowers ITL by $16.0\\%$--$50.0\\%$ compared with source-side forwarding.",
   "url": "https://arxiv.org/abs/2608.16477",
   "pdf_url": "https://arxiv.org/pdf/2608.16477",
   "published": "2026-08-17",
-  "updated": "2026-08-19",
+  "updated": "2026-12-29",
   "authors": [
     "Tianhang Ding",
     "Jianchun Liu",
@@ -32,17 +32,19 @@
     "leaf": "Attention & KV Cache",
     "leaf_zh": "Attention 与 KV Cache"
   },
-  "secondary_tags": [],
+  "secondary_tags": [
+    "serving-engine"
+  ],
   "keyword_evidence": [
     "kv cache",
     "kv-cache"
   ],
-  "score": 40,
+  "score": 42,
   "score_components": {
     "relevance": 18,
     "novelty": 5,
     "rigor": 5,
-    "practical_impact": 7,
+    "practical_impact": 9,
     "reproducibility": 2,
     "credibility": 3
   },
@@ -51,13 +53,13 @@
     "no quantitative claim in metadata",
     "no code link detected in metadata"
   ],
-  "summary_en": "AI-RAN brings large language model (LLM) serving close to mobile users, but cellular handover can separate an active request from its inference state: the user attaches to a target base station (gNB) while the large and growing key-value (KV) cache remains at the source.",
+  "summary_en": "AI-RAN brings large language model (LLM) serving close to mobile users, but cellular handover separates an active request from its inference state: the user attaches to a target base station (gNB) while the large and growing key-value (KV) cache remains at the source.",
   "summary_zh": "",
   "why_it_matters_zh": "",
   "limitations_zh": "",
   "reading_depth": "metadata",
   "first_seen": "2026-08-18T04:45:47+00:00",
-  "last_seen": "2026-12-29T04:47:29+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
   "featured_weeks": [],
   "source_records": [
     {

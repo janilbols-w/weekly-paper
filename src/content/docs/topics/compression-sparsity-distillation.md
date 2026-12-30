@@ -5,10 +5,32 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **1041** 篇。
+累计收录 **1062** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](../../papers/arxiv-2612.41482/) | 2026-12-29 | 51 |
+| [LSTrans: Efficient Knowledge Transfer for Lightweight and Automated ECG Classification](../../papers/arxiv-2607.10784/) | 2026-12-29 | 50 |
+| [Scaling Attention via Feature Sparsity](../../papers/arxiv-2603.22300/) | 2026-12-29 | 49 |
+| [Loop-Aware Compression for Looped Mixture-of-Experts: Pass-Stratified Expert Pruning and L2-Anchored Differentiable GGUF Block-Scale Distillation](../../papers/arxiv-2612.43567/) | 2026-12-29 | 49 |
+| [In Search of Lost Consistency in Dataset Distillation](../../papers/arxiv-2612.43762/) | 2026-12-29 | 47 |
+| [Fine-grained Token Allocation Via Operation Pruning for Efficient MLLMs](../../papers/arxiv-2507.02909/) | 2026-12-29 | 47 |
+| [Weight-Generative Distillation for Efficient Semantic Filtering](../../papers/arxiv-2612.43837/) | 2026-12-29 | 46 |
+| [The Speed--Accuracy--Diversity Trilemma in Diffusion Language Models](../../papers/arxiv-2612.41707/) | 2026-12-29 | 46 |
+| [CacheAdapter: Accelerating Diffusion Transformers via Step-Level Feature Distillation](../../papers/arxiv-2612.43732/) | 2026-12-29 | 45 |
+| [RICA: Retrospectively Informed Credit Attribution for Agentic Reinforcement Learning](../../papers/arxiv-2612.42666/) | 2026-12-29 | 44 |
+| [Chain-based Distillation for Effective Initialization of Variable-Sized Small Language Models](../../papers/arxiv-2605.07783/) | 2026-12-29 | 44 |
+| [Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It](../../papers/arxiv-2612.44510/) | 2026-12-29 | 43 |
+| [What Matters When Distilling a Chest X-Ray Foundation Model into Compact Students? Transformer-to-Mamba and Transformer-to-CNN Distillation under Teacher-Familiar and Unseen Cohorts](../../papers/arxiv-2612.35144/) | 2026-12-29 | 43 |
+| [One RL to See Them All: Visual Triple Unified Reinforcement Learning](../../papers/arxiv-2505.18129/) | 2026-12-29 | 42 |
+| [Inheriting Generalizable Knowledge from LLMs to Diverse Vertical Tasks](../../papers/arxiv-2612.42686/) | 2026-12-29 | 42 |
+| [Folding Pretrained Tabular Foundation Models](../../papers/arxiv-2612.42556/) | 2026-12-29 | 42 |
+| [Tailoring Teaching to Aptitude: Direction-Adaptive Self-Distillation for LLM Reasoning](../../papers/arxiv-2605.22263/) | 2026-12-29 | 41 |
+| [Noise-tolerant Interest-Chain Distillation from Heterogeneous Evidence for LLM-based Recommendation Systems](../../papers/arxiv-2612.42006/) | 2026-12-29 | 41 |
+| [CroTab: Cross-Rendering Self-Distillation for Robust Table Reasoning](../../papers/arxiv-2612.43552/) | 2026-12-29 | 41 |
+| [BitAllot: Output-Aware Bit Allotment for Efficient Bit-Serial DNN Acceleration](../../papers/arxiv-2612.43161/) | 2026-12-29 | 39 |
+| [Share Early, Train Sparse: A Recipe for Better Ensembles](../../papers/arxiv-2505.17909/) | 2026-12-29 | 38 |
+| [Put the Gold Labels on the Shortcut-Breaking Data: Label Allocation for Robust Distillation from LLM Teachers](../../papers/arxiv-2612.42458/) | 2026-12-29 | 38 |
 | [Raster-200k: Exposing and Bridging the Modality Gap in Visually-Rendered Question Answering](../../papers/arxiv-2612.38821/) | 2026-12-24 | 46 |
 | [CONTRA-KD: Continuous Trajectory Alignment for Knowledge Distillation](../../papers/arxiv-2612.38488/) | 2026-12-24 | 44 |
 | [Multilingual Financial Embeddings via Multi-Stage Ensemble Distillation: A Controlled Study](../../papers/arxiv-2612.38621/) | 2026-12-24 | 42 |
@@ -80,7 +102,6 @@ description: "Compression, Sparsity & Distillation"
 | [Contrastive Reinforced Policy Optimization via Privileged Self-Distillation](../../papers/arxiv-2607.28026/) | 2026-12-15 | 43 |
 | [Why Use Rollouts Only Once? Encore: Efficient On-Policy Distillation with Anchored Rollout Reuse](../../papers/arxiv-2612.20324/) | 2026-12-15 | 42 |
 | [The Cost of Pruning Looped Language Models](../../papers/arxiv-2612.20448/) | 2026-12-15 | 42 |
-| [MARL-CD: Cooperative Multi-Agent Reinforcement Learning for Causal Discovery](../../papers/arxiv-2612.21466/) | 2026-12-15 | 42 |
 | [Delay-Aware Online Distillation Scheduling for Continual Adaptation of Edge LLMs](../../papers/arxiv-2612.19665/) | 2026-12-15 | 41 |
 | [Selective Partial Sum Reuse for Bit-Sliced Matrix Multiplication](../../papers/arxiv-2612.22645/) | 2026-12-15 | 40 |
 | [EROW: Scrubbing-Resilient On-Device Watermarking for Classification and Language Models](../../papers/arxiv-2612.20735/) | 2026-12-15 | 40 |
@@ -424,7 +445,7 @@ description: "Compression, Sparsity & Distillation"
 | [Honeyed Words, Hidden Daggers: Benchmarking and Training LLMs to See Through Mock Politeness](../../papers/arxiv-2610.26059/) | 2026-10-20 | 38 |
 | [A failure of Imagination: VLMs fail to use visual representations for text, but self-distillation can help](../../papers/arxiv-2610.25470/) | 2026-10-20 | 38 |
 | [SETAREH Transform: A Sorting-Assisted Haar-Wavelet Sparsification Method for Approximate Inner-Product Computation](../../papers/arxiv-2610.23338/) | 2026-10-19 | 48 |
-| [Learning Agentic Time Series Forecasting via Trajectory Distillation and Memory-Based Reinforcement Learning](../../papers/arxiv-2602.13802/) | 2026-10-19 | 46 |
+| [Cast-R1: Learning Agentic Time Series Forecasting via Trajectory Distillation and Memory-Based Reinforcement Learning](../../papers/arxiv-2602.13802/) | 2026-10-19 | 46 |
 | [Prune the Leaky Neurons: Mitigating Private Data Leakage in Fine-Tuned LLMs via Joint-Embedding-Guided Pruning](../../papers/arxiv-2610.22792/) | 2026-10-19 | 42 |
 | [Predicting Privileged Information Effectiveness for On-Policy Self-Distillation](../../papers/arxiv-2610.22512/) | 2026-10-19 | 42 |
 | [Prism Attention: Proposal-Refined Index Sharing Mechanism for Efficient LLMs Inference](../../papers/arxiv-2610.22985/) | 2026-10-19 | 41 |

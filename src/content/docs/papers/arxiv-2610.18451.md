@@ -5,7 +5,7 @@ description: "Large-scale expert parallelism (EP) has become the standard deploy
 
 **评分：43/100** · LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理
 
-[论文原文](http://arxiv.org/abs/2610.18451v1) · [PDF](https://arxiv.org/pdf/2610.18451v1)
+[论文原文](https://arxiv.org/abs/2610.18451) · [PDF](https://arxiv.org/pdf/2610.18451)
 
 ## 一句话摘要
 
@@ -39,7 +39,7 @@ Large-scale expert parallelism (EP) has become the standard deployment configura
 ## 元数据
 
 - 作者：Yunfei Feng, Jingkai He, Shiqi Liu, Cheng Zhang, Dong Du, Erhu Feng
-- 发布：2026-10-13；更新：2026-10-13
-- 来源：arXiv；Venue：未确认
+- 发布：2026-10-13；更新：2026-12-29
+- 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

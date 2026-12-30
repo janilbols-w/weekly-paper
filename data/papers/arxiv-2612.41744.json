@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.41744",
+  "title": "Cross-Channel Resource Sharing for Diffusion LLM Inference on GPU-PNM Systems",
+  "abstract": "Diffusion large language models (dLLMs) process varying numbers of tokens across denoising steps and requests, shifting batched GEMM and per-request attention between compute- and memory-intensive regimes. This creates an opportunity to exploit the GPU's substantial compute capacity and the high internal memory bandwidth of processing-near-memory (PNM). However, conventional PNM binds compute to memory banks or channels. Prior systems therefore either separate GPU access and PNM computation by channel or use data replication or additional memory-access paths, making adaptation across steps and user requests difficult or costly. To address these challenges, we present Resource-Decoupled Operator-Aware Dataflow (ROAD), a channel-granular framework for dLLM inference on a platform with a GPU and hybrid-bonded PNM. ROAD keeps weight and KV-cache partitions in their assigned channels, while two independent networks on the logic die forward work to idle processing elements and route GPU traffic to available die-to-die links. Its operator-aware dataflow partitions batched GEMM and per-request attention, and a lightweight runtime mapper selects channel modes and one- or two-stage plans using workload shape, input locations, and communication costs. Across four dLLM decoding methods and three datasets, ROAD achieves geometric-mean speedups of $1.86\\times$, $1.56\\times$, and $1.36\\times$ and energy-efficiency gains of $1.45\\times$, $1.28\\times$, and $1.05\\times$ over GPU-only, Duplex-like, and H$^2$-LLM-like mappings, respectively.",
+  "url": "https://arxiv.org/abs/2612.41744",
+  "pdf_url": "https://arxiv.org/pdf/2612.41744",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Tenghao Zhao",
+    "Linye Wei",
+    "Weikai Xu",
+    "Yunhe Wang",
+    "Meng Li"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv-cache"
+  ],
+  "score": 44,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 13,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv-cache",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Diffusion large language models (dLLMs) process varying numbers of tokens across denoising steps and requests, shifting batched GEMM and per-request attention between compute- and memory-intensive regimes.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.41744",
+      "url": "https://arxiv.org/abs/2612.41744"
+    }
+  ]
+}

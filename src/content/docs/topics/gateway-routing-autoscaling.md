@@ -9,6 +9,7 @@ description: "Gateway, Routing & Autoscaling"
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing](../../papers/arxiv-2612.28972/) | 2026-12-29 | 42 |
 | [A note on conditional PAC-efficient reasoning in large language model routing](../../papers/arxiv-2512.03057/) | 2026-12-22 | 38 |
 | [Libra: Unleashing GPU Heterogeneity for High-Performance Sparse Matrix Multiplication](../../papers/arxiv-2506.22714/) | 2026-12-17 | 47 |
 | [Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving](../../papers/arxiv-2612.23026/) | 2026-12-16 | 45 |
@@ -64,7 +65,6 @@ description: "Gateway, Routing & Autoscaling"
 | [ABLE: Representing and Mapping LLMs via Attribution-Based Large-model Embedding](../../papers/arxiv-2606.07524/) | 2026-09-01 | 39 |
 | [VPP: Virtual Pipeline Parallelism for Efficient Chunked Prefill in Long-Context LLM Inference](../../papers/arxiv-2608.26523/) | 2026-08-27 | 43 |
 | [OpScale: Operator-level Provisioning and Autoscaling for LLM Serving](../../papers/arxiv-2608.13499/) | 2026-08-13 | 47 |
-| [Reconcile Once, Write Anytime: A Trust-Tiered Librarian and a Multi-Agent Writer for Drift-Free, Point-in-Time Research](../../papers/arxiv-2608.12984/) | 2026-08-13 | 45 |
 | [LLM Router: Rethinking Routing with Prefill Activations](../../papers/arxiv-2603.20895/) | 2026-08-13 | 44 |
 | [User-Assisted Collaborative Distributed Inference for Efficient QoS-Aware Autoscaling](../../papers/arxiv-2608.11840/) | 2026-08-12 | 45 |
 | [LLMRouter: Unified Infrastructure for Developing, Evaluating, and Deploying LLM Routers](../../papers/arxiv-2608.06867/) | 2026-08-10 | 40 |

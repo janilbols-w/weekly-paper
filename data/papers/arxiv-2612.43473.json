@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.43473",
+  "title": "Shallow-Recompute, Deep-Offload: The Telescoping Value Law and Contiguous Split Architecture for Multi-Tier LLM Prefix Caching",
+  "abstract": "Multi-tier KV-cache hierarchies (HBM, DRAM/RDMA, NVMe SSDs) extend prefix reuse across multi-turn LLM workloads, yet uniform offloading baselines (Blind-PC+PC) treat shallow and deep blocks identically. Under depth-linear prefill cost c(d) = alpha + beta*d, we prove two multi-tier pathologies: (i) unbounded negative utility of blind Tier-2 offloading (Theorem 1, collapsing to -49.52% and -30.78% NetLSR on Mooncake NVMe and -34.5 pp below HBM-only on chutes 604M); and (ii) failure of uncapped single-tier Landlord in HBM (Theorem 2), which over-protects Tier-2-backed blocks by Omega(c_max/tau_r) (verified up to 94.6x). We resolve both via the Exact K-Tier Telescoping Value Decomposition c(b) = sum_{m=1}^K v_m(b), v_m(b) = (min(c(b), tau_m) - tau_{m-1})_+, establishing Inverted Tier Specialization. Unlike single-tier gap-tolerant caching, multi-tier depth splitting enables Contiguous Depth-Split (ContigSplit): HBM remains 100% stock prefix-closed while Tier-2 serves a single contiguous deep segment [s_2, e_2) in parallel with GPU shallow recomputation [h_1, s_2), requiring zero custom attention kernels. We prove zero-MSA offline equivalence OPT_{PC,ContigSplit} = OPT_{GT,GT} on equal-length alternating chains with write-payback and capacity-starvation bounds (Theorem 3), exact discrete minimax overlap dominance (Theorem 4), and abstract K-tier HBM-inserting demand-paging bounds with Ski-Rental write gating (Theorem 5). Across 4 production traces (1.26B blocks), ContigSplit-APL beats Blind-PC+PC by +10.35 to +53.49 pp NetLSR while cutting logical SSD writes by 87.8%-99.5%; in 1,400 closed-loop runs, ContigSplit-LRU cuts burst SLA exceedance to 0/20 and raises in-window throughput by +43.1%-54.7%; and an RTX 5060 + NVMe prototype on Qwen2.5-7B confirms wall-clock overlap (343.8 ms vs. 382.8 ms full-NVMe and 5170.7 ms full-GPU at L=8192).",
+  "url": "https://arxiv.org/abs/2612.43473",
+  "pdf_url": "https://arxiv.org/pdf/2612.43473",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Yuyang Zhang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC",
+    "cs.PF"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "kv-cache",
+    "prefix caching"
+  ],
+  "score": 49,
+  "score_components": {
+    "relevance": 18,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv-cache, prefix caching",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Multi-tier KV-cache hierarchies (HBM, DRAM/RDMA, NVMe SSDs) extend prefix reuse across multi-turn LLM workloads, yet uniform offloading baselines (Blind-PC+PC) treat shallow and deep blocks identically.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.43473",
+      "url": "https://arxiv.org/abs/2612.43473"
+    }
+  ]
+}

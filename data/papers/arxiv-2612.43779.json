@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.43779",
+  "title": "TurboDecode: Ultra-Wide Speculative Decoding for Hybrid Recurrent Language Models",
+  "abstract": "Wide speculative verification (K >> 1) is straightforward on KV-cache Transformers, where rollback decrements a length pointer, but breaks on hybrid matrix-state decoders such as Gated DeltaNet (GDN), where naive state-history storage requires O(Kd^2) memory and exceeds single-GPU HBM above K=1,000. We establish a general rollback principle for rank-r affine matrix-state recurrences: caching the O(rd) post-projection update factors already computed during forward verification decouples every matrix entry on commit with zero cross-element reductions (CompactGDN, 5.75x faster commit than SGLang's ReplaySSM on GDN). For ultra-wide widths (K 1,000 verification feasible on hybrid recurrent decoders for the first time; a secondary drafting study compares intra-step Q-FORK splicing against inter-step switching across drafter widths. On one NVIDIA B200 in high-reuse coding regimes (>= 40% output overlap), TurboDecode reaches 10,323 tok/s mean decode on 300-issue SWE-bench Lite (29.9x vs. K=1) on Qwen3.6-35B-A3B and 15,039 tok/s mean end-to-end throughput (48.8x) on Qwen4-35B-A3B, with unit-test parity verified on Qwen3.6 (n=122) and CanItEdit (n=105), 93.0% AST-identity on Qwen4 SWE-Lite, and exact non-greedy rejection sampling (12,808 tok/s E2E at T=0.6, 13,916 tok/s at T=0.8). Code, kernels, and evaluation harnesses are released alongside this report.",
+  "url": "https://arxiv.org/abs/2612.43779",
+  "pdf_url": "https://arxiv.org/pdf/2612.43779",
+  "published": "2026-12-29",
+  "updated": "2026-12-29",
+  "authors": [
+    "Jesse Clark",
+    "Li Wan",
+    "Wentao Lu"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "speculative-decoding",
+    "leaf": "Speculative Decoding",
+    "leaf_zh": "推测解码"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "speculative decoding"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: speculative decoding",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Wide speculative verification (K >> 1) is straightforward on KV-cache Transformers, where rollback decrements a length pointer, but breaks on hybrid matrix-state decoders such as Gated DeltaNet (GDN), where naive state-history storage requires O(Kd^2) memory and exceeds single-GPU HBM above K=1,000.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-30T04:35:55+00:00",
+  "last_seen": "2026-12-30T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.43779",
+      "url": "https://arxiv.org/abs/2612.43779"
+    }
+  ]
+}

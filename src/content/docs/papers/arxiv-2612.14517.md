@@ -17,7 +17,7 @@ The Armv9-based LX2 CPUs in the LineShine supercomputer accelerate INT8 matrix o
 
 ## 摘要原文
 
-The Armv9-based LX2 CPUs in the LineShine supercomputer accelerate INT8 matrix operations, but system support for coordinating quantized computation, hierarchical memory, and distributed updates remains limited. We present Armint, an INT8 Transformer training system for Armv9 CPUs. It fuses matrix multiplication on the Scalable Matrix Extension (SME) with blockwise dequantization. Its runtime dynamically places tensors across HBM and DDR based on tensor lifetimes and access patterns. It pipelines gradient synchronization, parameter updates, and INT8 weight distribution across parameter groups. Across three Transformer models, Armint achieves single-die training speedups of 4.37--5.17$\times$ over FP32 and 1.98--2.55$\times$ over BF16 and maintains training quality comparable to FP32.
+The Armv9-based LX2 CPUs in the LineShine supercomputer accelerate INT8 matrix operations, but system support for coordinating quantized computation, hierarchical memory, and distributed updates remains limited. We present Armint, an INT8 Transformer training system for Armv9 CPUs. It fuses matrix multiplication on the Scalable Matrix Extension (SME) with blockwise dequantization. It dynamically manages tensor placement across HBM and DDR, overlapping prefetches with computation. It pipelines gradient synchronization, parameter updates, and INT8 weight distribution across parameter groups. Across three Transformer models, Armint achieves single-die speedups of 4.36--5.19$\times$ over FP32 and 1.90--2.45$\times$ over BF16. INT8 training maintains quality comparable to FP32.
 
 ## 质量评分
 
@@ -39,7 +39,7 @@ The Armv9-based LX2 CPUs in the LineShine supercomputer accelerate INT8 matrix o
 ## 元数据
 
 - 作者：Zheng Zhou, Xiyong Wu, Jinxiao Zhang, Yunpu Xu, Xiongchuan Tan, Xihan Huang, Haohuan Fu
-- 发布：2026-12-09；更新：2026-12-10
+- 发布：2026-12-09；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

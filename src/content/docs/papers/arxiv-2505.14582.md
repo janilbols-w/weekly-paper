@@ -39,7 +39,7 @@ Long chain-of-thought (Long-CoT) reasoning improves accuracy in LLMs, yet its ve
 ## 元数据
 
 - 作者：Jiahao Yuan, Shangziqi Zhao, Jinyang Wu, Zhenglin Wang, Zhiqing Cui, Hanqing Wang
-- 发布：2026-12-22；更新：2026-12-22
+- 发布：2026-12-22；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

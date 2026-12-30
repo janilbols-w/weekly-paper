@@ -39,7 +39,7 @@ Running large language model (LLM) agents in production gets expensive fast. A f
 ## 元数据
 
 - 作者：Vivek Kumar Singh, Preeti Priyam, Gautam Bhowmick
-- 发布：2026-09-26；更新：2026-09-30
+- 发布：2026-09-26；更新：2026-12-29
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/vsingh45/par-entbench](https://github.com/vsingh45/par-entbench)
 - 阅读深度：metadata
