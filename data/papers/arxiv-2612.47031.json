@@ -1,0 +1,66 @@
+{
+  "id": "arxiv:2612.47031",
+  "title": "Task-Based double-precision linear algebra on Tenstorrent Blackhole",
+  "abstract": "Accelerators designed for machine learning often have no double-precision (fp64) units. In this paper, we study how to use four Tenstorrent Blackhole chips for linear algebra with fp64-level accuracy, with the StarPU task-based runtime system. We present a StarPU driver for these chips, the first published one to our knowledge, which copies data directly between them over their Ethernet links. On top of it, we build Cholesky, LU and QR factorizations, in which the CPU factorizes the diagonal blocks and the panels in fp64, and the chips compute the matrix products. As the matrix units of the chips have a low precision, but are exact on small integers, we emulate the fp64 products with an existing method of mixed-precision numerical linear algebra, the Ozaki scheme II, which replaces each of them by several exact products of matrices of small integers, and combines their results. The task model lets several products share the conversions to these integers, and overlaps the work of the CPU with that of the chips. The Cholesky factorization of a matrix of order $n=65\\,536$ runs at 15.1\\,TFlop/s, 18 times faster than OpenBLAS on the 8 cores of the host, with a relative error of $4\\cdot10^{-15}$, whereas the LU and QR factorizations are 12 and 19 times faster than OpenBLAS at $n=32\\,768$. An ablation study shows which optimizations matter: together, they make the Cholesky factorization 3.2 times faster than our first version. With our implementations and on our machine, emulation is also 1.2 to 9.4 times faster than the usual mixed-precision approach, an fp32 factorization followed by iterative refinement, and its time does not depend on the condition number. Last, we evaluate sparse matrix products, a conjugate gradient and a sparse Cholesky factorization, for which the chips perform well on large three-dimensional problems.",
+  "url": "https://arxiv.org/abs/2612.47031",
+  "pdf_url": "https://arxiv.org/pdf/2612.47031",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "authors": [
+    "Camille Coti"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "low precision"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: low precision",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Accelerators designed for machine learning often have no double-precision (fp64) units.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-31T04:35:55+00:00",
+  "last_seen": "2026-12-31T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.47031",
+      "url": "https://arxiv.org/abs/2612.47031"
+    }
+  ]
+}

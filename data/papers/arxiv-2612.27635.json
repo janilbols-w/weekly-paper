@@ -1,0 +1,67 @@
+{
+  "id": "arxiv:2612.27635",
+  "title": "Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance",
+  "abstract": "Quantization error in language models is usually treated as noise to be made small. We show that part of it is a signal of known form, and use it as a probe. Rotary position embeddings (RoPE) turn each key by an angle that grows with its position, but the quantizer rounds the key on a grid that does not turn. A quarter-turn of a rotary pair only swaps its two axes and flips a sign, so if the grid treats both axes alike, the rounding error repeats every quarter-turn. We prove that only every fourth harmonic of the rotation can then reach the output, whatever the network computes in between. The rule holds for any weights and gives the probe two dials and a switch. The rotation rate sets the frequencies at which the error appears in the output, the start angle sets its phase, and a grid that turns with the keys switches it off. In six language models from 1B to 7B parameters, when we slow one rotary pair, the twelve largest changes in the average 4-bit output spectrum fall exactly on the twelve computed frequencies. The same rules hold for 2-, 4- and 8-bit keys. The fast rotary pairs leave peaks at their own frequencies, and the logits reveal whether the quantizer treats its two axes alike. With one full-precision gradient, the same geometry forecasts, before the quantized model is run, where 4-bit keys change the answer (mean AUC 0.94 on inputs whose answer changes, against 0.51 for the size of the key error). An error that is usually minimized can thus serve as a built-in test signal for how a component acts on the output.",
+  "url": "https://arxiv.org/abs/2612.27635",
+  "pdf_url": "https://arxiv.org/pdf/2612.27635",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "authors": [
+    "Zhenyu Feng"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "quantization",
+    "quantized"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 18,
+    "novelty": 5,
+    "rigor": 5,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: quantization, quantized",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Quantization error in language models is usually treated as noise to be made small.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-31T04:35:55+00:00",
+  "last_seen": "2026-12-31T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.27635",
+      "url": "https://arxiv.org/abs/2612.27635"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.45730",
+  "title": "What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites",
+  "abstract": "A held-out loss can fall because a language model uses its context better, or because its expectations before it sees any context improve. A loss curve alone cannot tell the two apart, because the loss sums both contributions. We separate them by scoring each held-out token twice, once given its context and once under the model's own contextual marginal distribution, its next-token prediction averaged over reference contexts. The difference between the two surprisals, contextual information gain (CIG), is the pointwise mutual information between context and token under the model. We measure both terms on 790 public checkpoints from seven model families (14M to 12B parameters) and 206 held-out texts, and we judge every trend against each model's own checkpoint-to-checkpoint noise. Where learning rate and data mixture are documented to be constant, the loss is still falling at 173 times the Chinchilla-optimal budget. At matched training tokens, larger models improve faster per doubling on all four model-size ladders (same data, different sizes). An additive scaling form, by contrast, predicts no dependence on size. Late in training, only the 70M and 160M Pythia models degrade. Models learn the unconditional term early, since it supplies 40 to 54% of the fall in loss in the first thousand steps of twelve Pythia runs. Afterwards, against a reference that covers the evaluated vocabulary, it supplies under 3% in thirteen of fifteen runs. Against a small reference the same term appears to drift, yet this drift is a systematic error of the estimate, proportional to the share of evaluated tokens that the reference lacks. Finally, articles that predate the training corpus hold a per-token advantage over later articles, which we locate in the unconditional term. It appears within a thousand steps at every model size, and token counts without any model reproduce it.",
+  "url": "https://arxiv.org/abs/2612.45730",
+  "pdf_url": "https://arxiv.org/pdf/2612.45730",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "authors": [
+    "Anton Kovalev",
+    "Raphael Anaadumba",
+    "Nazim A. Belabbaci",
+    "Mohammad Arif Ul Alam"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "distributed-training-checkpoint",
+    "leaf": "Distributed Training & Checkpointing",
+    "leaf_zh": "分布式训练与 Checkpoint"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "checkpoint"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 8,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: checkpoint",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "A held-out loss can fall because a language model uses its context better, or because its expectations before it sees any context improve.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-31T04:35:55+00:00",
+  "last_seen": "2026-12-31T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.45730",
+      "url": "https://arxiv.org/abs/2612.45730"
+    }
+  ]
+}

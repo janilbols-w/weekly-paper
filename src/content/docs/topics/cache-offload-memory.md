@@ -74,7 +74,7 @@ description: "Cache, Offload & Memory Management"
 | [Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?](../../papers/arxiv-2612.03585/) | 2026-12-02 | 40 |
 | [Analysis and Optimized CXL-Attached Memory Allocation for Long-Context LLM Fine-Tuning](../../papers/arxiv-2507.03305/) | 2026-12-01 | 50 |
 | [Emotion-Disentangled Memory Management Framework for LLM Agents](../../papers/arxiv-2612.01725/) | 2026-12-01 | 49 |
-| [The Model Parking Tax: Configuration-Induced Idle Power in GPU LLM Inference Serving](../../papers/arxiv-2605.23918/) | 2026-12-01 | 46 |
+| [The Model Parking Tax: Configuration-Induced Idle Power in GPU LLM Inference Serving](../../papers/arxiv-2605.23918/) | 2026-12-01 | 47 |
 | [A Few GPUs, A Whole Lotta Scale: Faithful LLM Training Emulation with PrismLLM](../../papers/arxiv-2605.15617/) | 2026-12-01 | 46 |
 | [TesseraKV: KV Paging via Co-retrieval](../../papers/arxiv-2611.38220/) | 2026-12-01 | 44 |
 | [The Vibe-Check Protocol: Quantifying Cognitive Offloading in AI Programming](../../papers/arxiv-2601.02410/) | 2026-12-01 | 41 |

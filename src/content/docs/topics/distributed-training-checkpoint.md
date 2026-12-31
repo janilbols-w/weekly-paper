@@ -5,10 +5,11 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **217** 篇。
+累计收录 **218** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites](../../papers/arxiv-2612.45730/) | 2026-12-30 | 38 |
 | [Checkpoint Jitter in LLM Fine-Tuning: Measurement, Mechanisms, and Reliable Evaluation](../../papers/arxiv-2612.42706/) | 2026-12-29 | 45 |
 | [Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill](../../papers/arxiv-2612.44169/) | 2026-12-29 | 38 |
 | [QwenQPU: A Large Language Model with an Internal Quantum Processing Unit](../../papers/arxiv-2612.44012/) | 2026-12-29 | 38 |

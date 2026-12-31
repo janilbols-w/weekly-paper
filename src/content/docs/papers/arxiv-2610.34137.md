@@ -39,7 +39,7 @@ Reinforcement learning with verifiable rewards (RLVR) enables large language mod
 ## 元数据
 
 - 作者：Wenhang Shi, Yiren Chen, Zhe Zhao, Jinhao Dong, Wei Lu, Xiaoyong Du
-- 发布：2026-10-27；更新：2026-10-27
+- 发布：2026-10-27；更新：2026-12-30
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Eric8932/SEPO](https://github.com/Eric8932/SEPO)
 - 阅读深度：metadata

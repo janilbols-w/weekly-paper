@@ -39,7 +39,7 @@ Block-diffusion (BD) language models have recently emerged as a promising paradi
 ## 元数据
 
 - 作者：Haibo Feng, Ruiqi Liang, Dongyang Jin, Huanyu Wang, Jianguo Li, Hanyang Peng, Shiqi Yu
-- 发布：2026-12-07；更新：2026-12-07
+- 发布：2026-12-07；更新：2026-12-30
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/Fenghaibo-git/ReAnchor](https://github.com/Fenghaibo-git/ReAnchor)
 - 阅读深度：metadata

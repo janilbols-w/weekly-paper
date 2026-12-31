@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.46622",
+  "title": "KV Cache Compression Composes in Stored Memory but Not in Peak: An Empirical Study of Quantization and Token Eviction on Edge Hardware",
+  "abstract": "The key-value (KV) cache is the primary memory bottleneck in autoregressive LLM inference, and two compression families address it: quantization (reducing per-entry bit-width) and token eviction (removing less important entries). Their savings are widely assumed to compose. We test that assumption on four open-weight models spanning two KV head counts and three layer counts - Llama 3.1-8B, Mistral-7B, Qwen3-8B and GLM-4-9B - measuring peak memory and throughput on all four and output quality on two, on Apple M1 Max with MLX. Our central methodological finding is that a compression ratio must be measured rather than inferred from bit-width. The 3-bit quantizer we evaluate is credited with ~5x stored compression; measured, the implementation available to us achieves 1.12-1.78x, and most of what its cache holds is a Johnson-Lindenstrauss sketch the runtime never reads. Its own byte accounting raised an exception on every call, so nothing could have caught this. We release the tool that measures what a cache stores and what it allocates. Substantively, token eviction reduces peak memory by up to 40% at 4K context, but that saving falls to 17% on GLM-4's 2-KV-head geometry and reverses at short contexts. Eviction's quality cost is steeply budget-dependent: at a 64-token budget both evictors drive GSM8K to 0.0%, while at the 256-token budget our memory results use, no difference from baseline is resolvable on Llama and Mistral loses a measurable 19-21 points on GSM8K. Finally, the two families compose in stored memory (29.56x at 4K) but not in peak memory, where a cache doing both is 6% worse than eviction alone - once eviction has run, the tokens quantization would have compressed best are already gone.",
+  "url": "https://arxiv.org/abs/2612.46622",
+  "pdf_url": "https://arxiv.org/pdf/2612.46622",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "authors": [
+    "Seongwoo Choi"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR",
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [
+    "quantization-low-precision"
+  ],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 49,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 5,
+    "rigor": 9,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "The key-value (KV) cache is the primary memory bottleneck in autoregressive LLM inference, and two compression families address it: quantization (reducing per-entry bit-width) and token eviction (removing less important entries).",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-31T04:35:55+00:00",
+  "last_seen": "2026-12-31T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.46622",
+      "url": "https://arxiv.org/abs/2612.46622"
+    }
+  ]
+}

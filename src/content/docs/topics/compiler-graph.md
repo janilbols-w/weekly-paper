@@ -5,10 +5,11 @@ description: "Compiler & Graph Optimization"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化**
 
-累计收录 **174** 篇。
+累计收录 **175** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Temperature-Conditional GFlowNets via Convex Doob Potentials](../../papers/arxiv-2612.46556/) | 2026-12-30 | 41 |
 | [Multi-Agent Reinforcement Learning for MLIR Compiler Optimization](../../papers/arxiv-2612.32670/) | 2026-12-22 | 46 |
 | [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](../../papers/arxiv-2612.34655/) | 2026-12-22 | 42 |
 | [TrustRTL: Trustworthy RTL Code Generation Through Domain-Specific LLM Unlearning](../../papers/arxiv-2612.32734/) | 2026-12-22 | 41 |

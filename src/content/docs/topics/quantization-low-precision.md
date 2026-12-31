@@ -5,10 +5,15 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **593** 篇。
+累计收录 **598** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395](../../papers/arxiv-2612.46549/) | 2026-12-30 | 47 |
+| [Initialisation Determines the Basin: Efficient Codebook Optimisation for Extreme LLM Quantization](../../papers/arxiv-2604.08118/) | 2026-12-30 | 47 |
+| [Task-Based double-precision linear algebra on Tenstorrent Blackhole](../../papers/arxiv-2612.47031/) | 2026-12-30 | 40 |
+| [Sol-Attn2: Unifying Attention Sparsification and Quantization for Efficient Video Generation](../../papers/arxiv-2612.45446/) | 2026-12-30 | 40 |
+| [Predictable Output Harmonics When Key Quantization Breaks RoPE Shift Invariance](../../papers/arxiv-2612.27635/) | 2026-12-30 | 38 |
 | [Extracting a Bit More from Microscaling Formats](../../papers/arxiv-2612.45276/) | 2026-12-29 | 60 |
 | [Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy](../../papers/arxiv-2512.13725/) | 2026-12-29 | 52 |
 | [TetraJet-v2: Accurate NVFP4 Training for Large Language Models with Oscillation Suppression and Outlier Control](../../papers/arxiv-2510.27527/) | 2026-12-29 | 51 |

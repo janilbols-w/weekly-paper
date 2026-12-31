@@ -1,0 +1,74 @@
+{
+  "id": "arxiv:2612.45497",
+  "title": "Where Conversations Wait: Return-Aware KV Cache Placement for LLM Serving in LEO Networks",
+  "abstract": "With limited ground gateway connectivity, low Earth orbit satellites could run large language models for users beyond terrestrial coverage. Follow-ups can reuse the key-value (KV) cache from earlier turns. After a satellite handover, a follow-up may reach one satellite while its cache remains on another. Migrating the KV cache at every handover can move it repeatedly before reuse, consuming inter-satellite bandwidth. Fetching it on follow-up arrival increases the time to first token (TTFT). To address this issue, we propose Return-Aware State Placement (RASP), which decides when and where to move the idle cache. RASP estimates return times from observed pauses and maps them to access windows. Using load forecasts, it selects the predicted access satellite or a one-hop neighbor. If that satellite lacks the cache, RASP initiates a direct transfer at turn end, skipping placement on intermediate access satellites. In trace-driven simulations of a Starlink-like constellation, RASP transfers 58.0% and 10.2% less idle-cache data than migration at every handover under periodic re-selection and sticky handover, respectively. It raises service-level objective attainment from 85.08% to 99.15% and from 85.84% to 99.08%. Compared with fetching on arrival, turn-end placement lowers median follow-up TTFT but increases P75-P95 TTFT and idle-cache traffic.",
+  "url": "https://arxiv.org/abs/2612.45497",
+  "pdf_url": "https://arxiv.org/pdf/2612.45497",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "authors": [
+    "Shuyang Li",
+    "Qiang Wu",
+    "Ran Wang",
+    "Jie Hao",
+    "Hao Liu",
+    "Hongke Zhang",
+    "Jiawen Kang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.NI"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [
+    "serving-engine"
+  ],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 38,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 7,
+    "rigor": 5,
+    "practical_impact": 5,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "With limited ground gateway connectivity, low Earth orbit satellites could run large language models for users beyond terrestrial coverage.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-31T04:35:55+00:00",
+  "last_seen": "2026-12-31T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.45497",
+      "url": "https://arxiv.org/abs/2612.45497"
+    }
+  ]
+}

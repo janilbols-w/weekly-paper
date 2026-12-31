@@ -5,10 +5,17 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **427** 篇。
+累计收录 **433** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [KV Cache Compression Composes in Stored Memory but Not in Peak: An Empirical Study of Quantization and Token Eviction on Edge Hardware](../../papers/arxiv-2612.46622/) | 2026-12-30 | 49 |
+| [CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference](../../papers/arxiv-2612.45583/) | 2026-12-30 | 45 |
+| [BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression](../../papers/arxiv-2612.45573/) | 2026-12-30 | 45 |
+| [ARISE: AI-RAN Infrastructure Sharing and Elastic Orchestration](../../papers/arxiv-2612.47152/) | 2026-12-30 | 43 |
+| [ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090](../../papers/arxiv-2612.47041/) | 2026-12-30 | 41 |
+| [MemGist: Towards Autonomous Hybrid Memory for Large Language Models](../../papers/arxiv-2612.45943/) | 2026-12-30 | 41 |
+| [Where Conversations Wait: Return-Aware KV Cache Placement for LLM Serving in LEO Networks](../../papers/arxiv-2612.45497/) | 2026-12-30 | 38 |
 | [Shallow-Recompute, Deep-Offload: The Telescoping Value Law and Contiguous Split Architecture for Multi-Tier LLM Prefix Caching](../../papers/arxiv-2612.43473/) | 2026-12-29 | 49 |
 | [SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing](../../papers/arxiv-2612.41824/) | 2026-12-29 | 47 |
 | [Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents](../../papers/arxiv-2612.44916/) | 2026-12-29 | 46 |
@@ -72,7 +79,6 @@ description: "Attention & KV Cache"
 | [Gordian: Cutting the Knot to Upcycle Transformers into Position-Free Long-Context Hybrids](../../papers/arxiv-2612.18111/) | 2026-12-14 | 39 |
 | [KVCC: Compiling KV Cache Optimizations into Production Inference Engines](../../papers/arxiv-2612.16243/) | 2026-12-10 | 48 |
 | [Joint KV Cache Scheduling and Resource Allocation for Collaborative LLM Inference in Wireless Edge Networks](../../papers/arxiv-2612.16402/) | 2026-12-10 | 48 |
-| [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](../../papers/arxiv-2612.17080/) | 2026-12-10 | 47 |
 | [Async Attention](../../papers/arxiv-2612.13771/) | 2026-12-10 | 44 |
 | [MosaicKV: Serving Long-Context LLMs with Dynamic Two-D KV Cache Sparsity](../../papers/arxiv-2607.00760/) | 2026-12-10 | 43 |
 | [Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving](../../papers/arxiv-2612.16206/) | 2026-12-10 | 41 |
@@ -321,7 +327,7 @@ description: "Attention & KV Cache"
 | [The KV Cache Working Set: Online Capacity Planning for LLM Inference Systems](../../papers/arxiv-2609.27746/) | 2026-09-23 | 42 |
 | [LatentPort: Beyond KV Cache - Cross-Model Transfer of Recurrent Memory in Hybrid Language Models: A 4B-to-9B Hybrid-State Handoff Without Target Prefix Replay](../../papers/arxiv-2609.25053/) | 2026-09-23 | 39 |
 | [Compressing Long Context into Answer-Aligned Memory Embeddings for LLM Inference](../../papers/arxiv-2609.25537/) | 2026-09-22 | 49 |
-| [CompKV: Compensation-Aware KV Selection for Long-Context LLM Inference](../../papers/arxiv-2609.26300/) | 2026-09-22 | 44 |
+| [CompKV: Compensation-Aware KV Selection for Long-Context LLM Inference](../../papers/arxiv-2609.26300/) | 2026-09-22 | 48 |
 | [StepKV: Step-Aware KV Cache Compression for LLM Agents](../../papers/arxiv-2609.22158/) | 2026-09-22 | 41 |
 | [Who Pays for the KV Cache? Attributing Shared AI Inference Spend Across Kubernetes and LLM Provider Bills](../../papers/arxiv-2609.24991/) | 2026-09-21 | 52 |
 | [TierKV: Long-Context On-Device LLMs via Predictive Multi-Tier KV Caching](../../papers/arxiv-2609.21172/) | 2026-09-21 | 43 |

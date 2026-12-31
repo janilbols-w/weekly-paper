@@ -39,7 +39,7 @@ Muon is increasingly used for language-model pretraining, yet its large-step dyn
 ## 元数据
 
 - 作者：Yanzhe Chen, Qifang Zhao, Xiaoxiao Xu, Fanghui Liu
-- 发布：2026-11-24；更新：2026-11-24
+- 发布：2026-11-24；更新：2026-12-30
 - 来源：arXiv RSS；Venue：未确认
 - 代码：[https://github.com/cyzebra/Muon-Sublates-the-Edge-of-Stability-in-LLM-Pretraining](https://github.com/cyzebra/Muon-Sublates-the-Edge-of-Stability-in-LLM-Pretraining)
 - 阅读深度：metadata

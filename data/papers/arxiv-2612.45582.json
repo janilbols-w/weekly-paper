@@ -1,0 +1,73 @@
+{
+  "id": "arxiv:2612.45582",
+  "title": "VigenFlow: A Full-Stack DiT Framework for Ryzen AI NPUs",
+  "abstract": "We present VigenFlow, a full-stack dataflow framework that accelerates diffusion transformer (DiT) models for image generation and editing on AMD Ryzen AI NPUs. The framework combines four complementary techniques. ChunkAttn multicasts keys and values across compute tiles while keeping the online softmax state local to each tile. The bandwidth-efficient GEMM kernel (ATB-PR) keeps selected weight tiles on chip for reuse across token blocks. FlowCNN accelerates the variational autoencoder by forming convolution inputs on chip and fusing elementwise operations with convolution. Through dataflow-runtime co-design, we adapt data transfers and attention masks to the output and reference image sizes without recompiling compatible kernels. For four-step 1024 x 1024 generation with 256-token prompts, VigenFlow achieves end-to-end (E2E) speedups of 1.47x on FLUX.2-klein-4B (6.84 s) and 1.25x on FLUX.1-schnell (18.2 s) over the AMD Ryzen AI Software 1.8 NPU baseline. VigenFlow also runs FLUX.2-klein-4B with 512-token prompts (7.44 s) and Z-Image-Turbo (17.04 s), both unavailable in the tested demo. Across the three models, VigenFlow achieves 3.93-5.39x E2E speedups over the integrated GPU and, at the best power efficiency setting, achieves 3.12-4.17x the energy efficiency of the integrated GPU. For FLUX.2-klein-4B editing with 1024 x 1024 input and output images, we measured an E2E latency of 17.71 s.",
+  "url": "https://arxiv.org/abs/2612.45582",
+  "pdf_url": "https://arxiv.org/pdf/2612.45582",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "authors": [
+    "Yazhe Zhang (Clemson University)",
+    "Shouyu Du (Clemson University)",
+    "Zhenyu Xu (Clemson University)",
+    "Miaoxiang Yu (Clemson University)",
+    "Dingjiang Yan (Clemson University)",
+    "Zhiheng Ni (Clemson University)",
+    "Qing Yang (University of Rhode Island)",
+    "Tao Wei (Clemson University)"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AR"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "ai-infrastructure",
+    "domain": "AI Infrastructure",
+    "domain_zh": "AI 基础设施",
+    "group_id": "training-datacenter",
+    "group": "Training & Datacenter Infrastructure",
+    "group_zh": "训练与数据中心基础设施",
+    "leaf_id": "energy-cost-thermal",
+    "leaf": "Energy, Cost & Thermal Efficiency",
+    "leaf_zh": "能耗、成本与散热"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "energy efficiency"
+  ],
+  "score": 43,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 14,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: energy efficiency",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "We present VigenFlow, a full-stack dataflow framework that accelerates diffusion transformer (DiT) models for image generation and editing on AMD Ryzen AI NPUs.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-31T04:35:55+00:00",
+  "last_seen": "2026-12-31T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.45582",
+      "url": "https://arxiv.org/abs/2612.45582"
+    }
+  ]
+}

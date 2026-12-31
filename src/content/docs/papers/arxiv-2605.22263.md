@@ -39,7 +39,7 @@ On-policy self-distillation (OPSD) is an emerging LLM post-training paradigm in 
 ## 元数据
 
 - 作者：Hongbin Zhang, Kehai Chen, Youcheng Pan, Yang Xiang, Jinpeng Wang, Min Zhang
-- 发布：2026-12-29；更新：2026-12-29
+- 发布：2026-12-29；更新：2026-12-30
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

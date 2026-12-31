@@ -5,10 +5,16 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **1062** 篇。
+累计收录 **1067** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](../../papers/arxiv-2612.46404/) | 2026-12-30 | 43 |
+| [PREVENT: Preventing Premature Handoff in Service Agents](../../papers/arxiv-2612.45922/) | 2026-12-30 | 41 |
+| [ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation](../../papers/arxiv-2612.45908/) | 2026-12-30 | 40 |
+| [From Weight Sharing to Circuit Reuse: Enabling Silent Serial Computation in Looped Transformers](../../papers/arxiv-2612.46180/) | 2026-12-30 | 40 |
+| [What Survives Preemption? Validating LLM Post-Training Recovery Across Accelerators](../../papers/arxiv-2612.45686/) | 2026-12-30 | 38 |
+| [SLIM-Q: Empirical Analysis of Tied-Embedding Compression, Vocabulary Pruning, and Asymmetric Quantization for Edge SLMs](../../papers/arxiv-2612.46551/) | 2026-12-30 | 38 |
 | [ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill](../../papers/arxiv-2612.41482/) | 2026-12-29 | 51 |
 | [LSTrans: Efficient Knowledge Transfer for Lightweight and Automated ECG Classification](../../papers/arxiv-2607.10784/) | 2026-12-29 | 50 |
 | [Scaling Attention via Feature Sparsity](../../papers/arxiv-2603.22300/) | 2026-12-29 | 49 |
@@ -800,7 +806,6 @@ description: "Compression, Sparsity & Distillation"
 | [ForeSight: Enhancing Risk Monitoring via Early Safety Signal Distillation](../../papers/arxiv-2609.13737/) | 2026-09-12 | 47 |
 | [LayerRoute: Adaptive Layer-Skipping with LoRA-Preserved Quality for Efficient LLM Inference](../../papers/arxiv-2609.13682/) | 2026-09-12 | 40 |
 | [Optimizing AI Inference Across the Deployment Stack](../../papers/arxiv-2609.10550/) | 2026-09-11 | 46 |
-| [Longitudinal Risk Prediction in Mammography with Privileged History Distillation](../../papers/arxiv-2603.15814/) | 2026-09-11 | 45 |
 | [LLMAR: A Tuning-Free Recommendation Framework for Sparse and Text-Rich Industrial Domains](../../papers/arxiv-2604.16379/) | 2026-09-11 | 44 |
 | [A Recipe for Long-Context Reasoning in Large Language Models via On-Policy Optimization and Distillation](../../papers/arxiv-2605.12227/) | 2026-09-11 | 41 |
 | [On-Policy Distillation for Vision-Language Model Adaptation, an Effective Paradigm on Low-Quality Multimodal Data](../../papers/arxiv-2609.10321/) | 2026-09-10 | 49 |

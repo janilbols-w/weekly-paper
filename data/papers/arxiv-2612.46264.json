@@ -1,0 +1,70 @@
+{
+  "id": "arxiv:2612.46264",
+  "title": "CapsuleGQA: Group-Adaptive Attention Decoding on Multi-HBM Arm SME Servers",
+  "abstract": "Grouped-query attention (GQA) decoding is the core computational stage of large language model (LLM) inference serving. Generating each token requires rescanning the growing key-value (KV) cache, placing high demands on memory bandwidth and matrix computation efficiency. Servers equipped with the Arm Scalable Matrix Extension (SME) and multiple high-bandwidth memory (HBM) domains combine high bandwidth with outer-product compute capability to accelerate decoding. However, existing implementations use fixed tile layouts that leave many SME tiles idle under narrow query groups. Whole-request scheduling also leaves many cores idle at low concurrency and causes load imbalance across HBM domains under variable request lengths. We propose CapsuleGQA, a GQA decoding framework for multi-HBM Arm SME servers that co-designs group-adaptive intra-core computation with multi-domain hierarchical scheduling. CapsuleGQA packs consecutive keys and values into KV capsules matched to both outer products. It adapts intra-core tile layouts and online softmax computation to query group width, reducing redundant outer products and separate transposes. At capsule granularity, a hierarchical scheduler then coordinates inter-domain data placement with intra-domain task assignment to preserve local HBM accesses and many-core load balance. On a 592-core Arm SME server with 16 HBM domains, CapsuleGQA achieves speedups of $1.211\\times$ to $18.249\\times$ over the current SOTA baseline across 20 GQA decoding workloads.",
+  "url": "https://arxiv.org/abs/2612.46264",
+  "pdf_url": "https://arxiv.org/pdf/2612.46264",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "authors": [
+    "Chenyang Huang",
+    "Hang Cao",
+    "Hualun Zhu",
+    "Qinghua Yu",
+    "Yi He"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "serving-distributed",
+    "group": "Serving & Distributed Inference",
+    "group_zh": "Serving 与分布式推理",
+    "leaf_id": "batching-scheduling",
+    "leaf": "Batching & Request Scheduling",
+    "leaf_zh": "Batching 与请求调度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "request scheduling"
+  ],
+  "score": 41,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 9,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: request scheduling",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Grouped-query attention (GQA) decoding is the core computational stage of large language model (LLM) inference serving.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2026-12-31T04:35:55+00:00",
+  "last_seen": "2026-12-31T04:35:55+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.46264",
+      "url": "https://arxiv.org/abs/2612.46264"
+    }
+  ]
+}
