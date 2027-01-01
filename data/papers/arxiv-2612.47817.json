@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.47817",
+  "title": "CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments",
+  "abstract": "A central challenge in recursive self-improvement (RSI) is providing reliable feedback when language models generate their own training problems. When verification requires an answer key, a model is limited to problems it already knows how to solve. We introduce CREST (Continuous Reference-free Environment Self-Training), a self-training framework built on self-generated, continuously scored optimization environments requiring no stronger teacher, reference solutions, or external document corpus. The key insight is that a model can specify how to measure an improvement before it can demonstrate one. A proposer writes each problem, a feasible baseline, and an executable verifier that checks constraints and scores candidate solutions. In our first instantiation, CREST-Frozen, the proposer stays fixed while the solver learns through reinforcement learning (RL) to beat these baselines, promoting its own discoveries into progressively harder targets. Empirically, CREST-Frozen improves Qwen3-8B across external optimization and coding benchmarks, lifting AlgoTune speedups past Qwen3-Coder-30B-A3B-Instruct, more than tripling valid CUDA kernel generation on KernelBench-40, and transferring to discrete pass/fail coding on APPS and LiveCodeBench (+7.4 percentage points), whereas RL on human-authored APPS problems degrades every other benchmark we tested below the base model. Controlled ablations further show that dropping reference solutions yields 2.8x as many active training tasks, and that crediting only strict improvements over the baseline prevents the degradation seen under unthresholded group-relative rewards on hidden optimization tasks. CREST therefore offers a practical, teacher-free and reference-free path toward scaling self-training without external training corpora.",
+  "url": "https://arxiv.org/abs/2612.47817",
+  "pdf_url": "https://arxiv.org/pdf/2612.47817",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "authors": [
+    "Kevin Phuong"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "kernels-operators",
+    "leaf": "Kernels & Operator Fusion",
+    "leaf_zh": "Kernel 与算子融合"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "cuda kernel",
+    "kernel generation"
+  ],
+  "score": 47,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 7,
+    "rigor": 11,
+    "practical_impact": 10,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: cuda kernel, kernel generation",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "A central challenge in recursive self-improvement (RSI) is providing reliable feedback when language models generate their own training problems.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2027-01-01T04:38:17+00:00",
+  "last_seen": "2027-01-01T04:38:17+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.47817",
+      "url": "https://arxiv.org/abs/2612.47817"
+    }
+  ]
+}

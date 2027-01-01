@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.48059",
+  "title": "The Precision Trap in Continual Low-Precision Adaptation",
+  "abstract": "Orthogonal continual learning protects prior tasks by keeping new weight updates orthogonal to a protected activation subspace. That guarantee holds before rounding, yet breaks on deployed hardware: on production bf16 and FP8 grids, typical continual updates are tens to hundreds of times smaller than one unit in the last place (ULP). Folding sub-ULP updates onto the base weight grid forces a two-sided precision trap: we prove this tradeoff for coarse rounding rules and confirm it across 858 linear layers from four open-weight language models and on AdamW LoRA updates. Nearest rounding zeroes updates with magnitude below half a grid step at a rate set by a parameter-free curve, whereas unbiased stochastic rounding (SR) preserves the expected update only by jumping to adjacent grid points and injecting variance into the protected subspace. Block-correlated rounding across independent full-rank blocks still leaks error into the protected subspace whenever the block width is at most the subspace rank. Evaluating with fp32 activations removes bf16 activation noise: over 100 synthetic steps, FP8 master exports inflate output Kullback-Leibler (KL) divergence to 9.7-12.4x the unfolded fp32 baseline under SR and up to 15.7x under error feedback or dithering. To escape base-grid folding, we freeze quantized base weights, keep updates in an unfolded fp32 bank of fixed rank, and consolidate tasks via low-rank QR singular value decomposition (QR-SVD). At rank 16, this bank holds protected-subspace leakage near $10^{-15}$, adds ~1.2% serving memory over adapted bf16 linear weights, and preserves continual plasticity (https://github.com/i-svoboda/precision-trap).",
+  "url": "https://arxiv.org/abs/2612.48059",
+  "pdf_url": "https://arxiv.org/pdf/2612.48059",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "authors": [
+    "Igor Svoboda"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/i-svoboda/precision-trap",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "quantization-low-precision",
+    "leaf": "Quantization & Low Precision",
+    "leaf_zh": "量化与低精度"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "fp8",
+    "quantized"
+  ],
+  "score": 46,
+  "score_components": {
+    "relevance": 14,
+    "novelty": 5,
+    "rigor": 7,
+    "practical_impact": 10,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: fp8, quantized",
+    "quantitative claim detected",
+    "code/artifact link detected"
+  ],
+  "summary_en": "Orthogonal continual learning protects prior tasks by keeping new weight updates orthogonal to a protected activation subspace.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2027-01-01T04:38:17+00:00",
+  "last_seen": "2027-01-01T04:38:17+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.48059",
+      "url": "https://arxiv.org/abs/2612.48059"
+    }
+  ]
+}

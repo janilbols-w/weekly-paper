@@ -1,0 +1,69 @@
+{
+  "id": "arxiv:2612.49068",
+  "title": "CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models",
+  "abstract": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement. However, in blockwise generation, waiting for each block to finish all $T$ refinement steps before starting the next limits decoding speed, while shortcuts that skip steps or alter the sampler can compromise generation quality. We find that a block's interim predicted token sequence often matches its final output well before step $T$, even as its continuous state continues to evolve. We propose a training-free, algorithmically lossless cross-block self-speculative trajectory pipeline, CD-Spec, that uses these interim predictions as provisional prefixes to advance the active block and a cascade of future blocks together in one packed forward pass. For models where earlier blocks influence later ones solely through committed discrete tokens, confirming provisional prefixes lets downstream blocks directly retain their completed steps along native serial trajectories. When interim predictions shift, mid-flight hot-swap redirects downstream blocks to the updated prefix, while a bounded Vault caches detached trajectories and restores them if an earlier prefix recurs. To avoid wide-block compute saturation, a marginal-cost gate limits speculative depth using profiled GPU step latency. Across six configurations of four models from three families (Lafa, LLaCO, and Sigma) and four benchmarks, our pipeline achieves $1.50\\times$--$4.94\\times$ average decoding speedup without altering the native sampling rule.",
+  "url": "https://arxiv.org/abs/2612.49068",
+  "pdf_url": "https://arxiv.org/pdf/2612.49068",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "authors": [
+    "Keyi Li",
+    "Ziao Xiao",
+    "Yufei Ma"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL",
+    "cs.LG"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "model-algorithm",
+    "group": "Model & Algorithm Efficiency",
+    "group_zh": "模型与算法效率",
+    "leaf_id": "speculative-decoding",
+    "leaf": "Speculative Decoding",
+    "leaf_zh": "推测解码"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "speculative decoding"
+  ],
+  "score": 45,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 11,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: speculative decoding",
+    "no quantitative claim in metadata",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Continuous diffusion and flow language models (CDLMs) achieve strong reasoning, coding, and instruction-following performance through iterative bidirectional refinement.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2027-01-01T04:38:17+00:00",
+  "last_seen": "2027-01-01T04:38:17+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.49068",
+      "url": "https://arxiv.org/abs/2612.49068"
+    }
+  ]
+}

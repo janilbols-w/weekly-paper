@@ -5,10 +5,15 @@ description: "Compiler & Graph Optimization"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 编译器与计算图优化**
 
-累计收录 **175** 篇。
+累计收录 **179** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SketchFactory: A Unified Framework for Learning and Evaluating Sketch-to-Code Generation](../../papers/arxiv-2612.47949/) | 2026-12-31 | 43 |
+| [ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models](../../papers/arxiv-2612.47350/) | 2026-12-31 | 42 |
+| [Impossible Requests: Eliciting Library Hallucinations in Python Code](../../papers/arxiv-2612.47694/) | 2026-12-31 | 41 |
+| [Supporting Tokens First: Dirichlet Prior-Guided Decoding for Diffusion Language Models](../../papers/arxiv-2612.48493/) | 2026-12-31 | 40 |
+| [Cache Once, Adapt Loops in Looped Diffusion Language Models](../../papers/arxiv-2612.48709/) | 2026-12-31 | 40 |
 | [Temperature-Conditional GFlowNets via Convex Doob Potentials](../../papers/arxiv-2612.46556/) | 2026-12-30 | 41 |
 | [Multi-Agent Reinforcement Learning for MLIR Compiler Optimization](../../papers/arxiv-2612.32670/) | 2026-12-22 | 46 |
 | [Beyond Code Generation: Evaluating LLM Agents' Software Engineering Capabilities via Board Game Digitization](../../papers/arxiv-2612.34655/) | 2026-12-22 | 42 |
@@ -72,7 +77,6 @@ description: "Compiler & Graph Optimization"
 | [Accelerated Execution of Bayesian Neural Networks using a Single Probabilistic Forward Pass and Code Generation](../../papers/arxiv-2511.23440/) | 2026-10-19 | 45 |
 | [A Theoretical Analysis of Test-Driven Code Generation](../../papers/arxiv-2602.06098/) | 2026-10-19 | 42 |
 | [ScoutRoute: Efficient Mixture-of-Experts Routing Using Internal Language Model Signals](../../papers/arxiv-2610.23443/) | 2026-10-19 | 40 |
-| [SEVerA: Verified Synthesis of Self-Evolving Agents](../../papers/arxiv-2603.25111/) | 2026-10-16 | 38 |
 | [Commit Locally, Exit Globally: Coordinating Adaptive Sampling and Early Exit in Diffusion Language Models](../../papers/arxiv-2607.28166/) | 2026-10-15 | 38 |
 | [ReaDy: Recurrent States as Dynamic Context for Speculative Drafting in Hybrid Linear Attention Large Language Models](../../papers/arxiv-2610.20503/) | 2026-10-14 | 47 |
 | [DivAlgo: A systematic evaluation of algorithmic diversity for code generation models](../../papers/arxiv-2610.19157/) | 2026-10-13 | 45 |

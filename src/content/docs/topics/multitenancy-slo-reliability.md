@@ -5,10 +5,11 @@ description: "Multi-tenancy, SLO & Reliability"
 
 三级分类：**AI 基础设施 > 服务平台 > 多租户、SLO 与可靠性**
 
-累计收录 **53** 篇。
+累计收录 **54** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Viability Is Not Enough: Performance-Bounded Residual Safety Contracts for Cooperative Autonomous Storage](../../papers/arxiv-2612.47810/) | 2026-12-31 | 39 |
 | [Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources](../../papers/arxiv-2612.45601/) | 2026-12-30 | 48 |
 | [Compass: SLO-aware Query Planner for Compound AI Serving at Scale](../../papers/arxiv-2504.16397/) | 2026-12-23 | 48 |
 | [ElasticSched: SLO-Aware Spatio-Temporal Scheduling for Concurrent Edge GPU Inference](../../papers/arxiv-2612.32288/) | 2026-12-22 | 46 |

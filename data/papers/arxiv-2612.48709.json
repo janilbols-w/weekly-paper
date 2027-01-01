@@ -1,0 +1,79 @@
+{
+  "id": "arxiv:2612.48709",
+  "title": "Cache Once, Adapt Loops in Looped Diffusion Language Models",
+  "abstract": "Looped diffusion language models run a shared block of layers for several loops within each denoising step. Their default decoder restarts the loops at every step and keeps a cache for every loop, although consecutive steps differ by only a few tokens. We find that the remedy of autoregressive looped models, fewer loops reading the deepest cache, fails here: tokens restarted from noise gain much less from that cache than tokens continuing from the previous step, and may even be harmed. We therefore propose COAL (Cache Once, Adapt Loops), a training-free decoder that carries loop states across steps, keeps one cache copy per layer, and adds loops only when the states have not settled, judged by their change or by the surprisal of newly committed tokens. For models converted from autoregressive ones, whose committed tokens encode the next token, COAL instead caches the first two loops without carrying states. A short probe of three model properties configures COAL for a new model. Across the evaluated Basil and ALoDLM settings on mathematical reasoning and code generation, pooled accuracy differences range from -0.9 to +0.5 points; on language modeling with LDLM, per-token loss changes by at most 0.003. COAL reduces sequential layers on both block-wise families and KV storage on all three. Code is available at https://github.com/CodeFernVoyager/COAL.",
+  "url": "https://arxiv.org/abs/2612.48709",
+  "pdf_url": "https://arxiv.org/pdf/2612.48709",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "authors": [
+    "Qi Lu",
+    "Wenrui Zhu",
+    "Yiran Zhu",
+    "Zilin Li",
+    "Xuran Wang",
+    "Chuhan Song",
+    "Yucheng Zhao",
+    "Wei Yang",
+    "Wencheng Ye",
+    "Yinqiao Lu",
+    "Xiaopeng Tan",
+    "David Yuanda Gan",
+    "Zitao Su",
+    "Yuhua Jiang"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.CL"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "https://github.com/CodeFernVoyager/COAL",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "compiler-graph",
+    "leaf": "Compiler & Graph Optimization",
+    "leaf_zh": "编译器与计算图优化"
+  },
+  "secondary_tags": [],
+  "keyword_evidence": [
+    "code generation"
+  ],
+  "score": 40,
+  "score_components": {
+    "relevance": 12,
+    "novelty": 6,
+    "rigor": 7,
+    "practical_impact": 5,
+    "reproducibility": 7,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: code generation",
+    "no quantitative claim in metadata",
+    "code/artifact link detected"
+  ],
+  "summary_en": "Looped diffusion language models run a shared block of layers for several loops within each denoising step.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2027-01-01T04:38:17+00:00",
+  "last_seen": "2027-01-01T04:38:17+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.48709",
+      "url": "https://arxiv.org/abs/2612.48709"
+    }
+  ]
+}

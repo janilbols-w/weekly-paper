@@ -5,10 +5,12 @@ description: "Distributed Training & Checkpointing"
 
 三级分类：**AI 基础设施 > 训练与数据中心基础设施 > 分布式训练与 Checkpoint**
 
-累计收录 **218** 篇。
+累计收录 **220** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Transferless Transfer Learning: Zero-Gradient Cross-Architecture Skill Compilation in Weight Space](../../papers/arxiv-2612.47920/) | 2026-12-31 | 41 |
+| [SailDSE: Selective and Adaptive Intervention with LLMs for Hardware Design Space Exploration](../../papers/arxiv-2612.47315/) | 2026-12-31 | 40 |
 | [What Does a Training Token Buy? Contextual Information Gain Beyond Perplexity Across Open Model Suites](../../papers/arxiv-2612.45730/) | 2026-12-30 | 38 |
 | [Checkpoint Jitter in LLM Fine-Tuning: Measurement, Mechanisms, and Reliable Evaluation](../../papers/arxiv-2612.42706/) | 2026-12-29 | 45 |
 | [Revisiting Execution and Persistence Granularity for Hybrid LLM Prefill](../../papers/arxiv-2612.44169/) | 2026-12-29 | 38 |

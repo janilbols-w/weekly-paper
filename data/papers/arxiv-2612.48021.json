@@ -1,0 +1,68 @@
+{
+  "id": "arxiv:2612.48021",
+  "title": "Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving",
+  "abstract": "Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays. In prefill-decode (PD) disaggregated clusters with distributed DRAM and SSD key-value (KV) cache pools, routing and retention are coupled: routing determines where KV state is produced and fetched, while retention determines future prefix accessibility. Optimizing them separately causes hotspot queueing under session affinity, excessive cross-node transfers under load balancing, or premature demotion of active sessions under recency-based eviction. We jointly optimize prefill routing and tiered KV retention to maximize sustainable throughput under a tail time-to-first-token (TTFT) service-level objective (SLO). Both decisions share a structural TTFT cost model accounting for queueing backlog, wait-load overlap, multi-channel link contention, recomputation fallback, and online quantile calibration. We combine single-authority soft-holder residency and hazard-conditioned expected-savings-per-token retention with two routing policies: deadline-bounded minimum-work routing (DB-MinWork) and Erlang-C congestion-priced routing (CP-Route). Discrete-event simulations of 3- and 8-instance prefill pools using synthetic workloads and real Claude Code sessions from AgentX show that our closed-loop policies improve sustainable throughput by 1.33x-1.82x over least-loaded shared-pool dispatch, 1.49x-2.50x over sticky local caching, and 1.12x-1.26x over greedy minimum-TTFT routing. Ablations show that token hit rate (92-94%) poorly predicts tiered-pool capacity, reuse-value retention drives most throughput gains, DB-MinWork reduces cross-node KV reads by 41-54% versus CP-Route (44-60% versus minimum-TTFT), and online quality monitoring with LRU fallback protects against degraded revisit metadata.",
+  "url": "https://arxiv.org/abs/2612.48021",
+  "pdf_url": "https://arxiv.org/pdf/2612.48021",
+  "published": "2026-12-31",
+  "updated": "2026-12-31",
+  "authors": [
+    "Chaofan Ling"
+  ],
+  "source": "arXiv RSS",
+  "source_type": "preprint",
+  "categories": [
+    "cs.DC"
+  ],
+  "doi": "",
+  "venue": "",
+  "journal_ref": "",
+  "comment": "",
+  "code_url": "",
+  "primary_category": {
+    "domain_id": "efficient-inference",
+    "domain": "LLM Efficient Inference",
+    "domain_zh": "LLM 高效推理",
+    "group_id": "runtime-memory",
+    "group": "Runtime & Memory Efficiency",
+    "group_zh": "Runtime 与内存效率",
+    "leaf_id": "attention-kv-cache",
+    "leaf": "Attention & KV Cache",
+    "leaf_zh": "Attention 与 KV Cache"
+  },
+  "secondary_tags": [
+    "serving-engine"
+  ],
+  "keyword_evidence": [
+    "kv cache"
+  ],
+  "score": 48,
+  "score_components": {
+    "relevance": 16,
+    "novelty": 6,
+    "rigor": 9,
+    "practical_impact": 12,
+    "reproducibility": 2,
+    "credibility": 3
+  },
+  "score_evidence": [
+    "taxonomy keywords: kv cache",
+    "quantitative claim detected",
+    "no code link detected in metadata"
+  ],
+  "summary_en": "Multi-turn agentic workloads send long, prefix-reusable prompts separated by heavy-tailed tool execution delays.",
+  "summary_zh": "",
+  "why_it_matters_zh": "",
+  "limitations_zh": "",
+  "reading_depth": "metadata",
+  "first_seen": "2027-01-01T04:38:17+00:00",
+  "last_seen": "2027-01-01T04:38:17+00:00",
+  "featured_weeks": [],
+  "source_records": [
+    {
+      "source": "arXiv RSS",
+      "id": "2612.48021",
+      "url": "https://arxiv.org/abs/2612.48021"
+    }
+  ]
+}

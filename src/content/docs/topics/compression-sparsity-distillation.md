@@ -5,10 +5,17 @@ description: "Compression, Sparsity & Distillation"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 压缩、稀疏与蒸馏**
 
-累计收录 **1067** 篇。
+累计收录 **1074** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [SLA: Beyond Sparsity in Diffusion Transformers via Fine-Tunable Sparse-Linear Attention](../../papers/arxiv-2509.24006/) | 2026-12-31 | 49 |
+| [Learning from Failures: Verified Edit Distillation for Diffusion Language Models](../../papers/arxiv-2612.48324/) | 2026-12-31 | 46 |
+| [PolicyAlign: Direct Policy-Based Safety Alignment for Large Language Models](../../papers/arxiv-2606.25442/) | 2026-12-31 | 43 |
+| [ReTempo: Deadline-Aware RAG Serving with Shared Retrieval over Evolving Knowledge Bases](../../papers/arxiv-2612.47942/) | 2026-12-31 | 41 |
+| [Flow Map Credit Assignment for Diffusion Reinforcement Learning](../../papers/arxiv-2612.48168/) | 2026-12-31 | 41 |
+| [Dory2.0 4B: A Looped Language Model That Teaches Itself](../../papers/arxiv-2612.47240/) | 2026-12-31 | 41 |
+| [Prune in Token Space, Recover in Logit Space: Residual Visual Compression for Efficient Diffusion VLMs](../../papers/arxiv-2612.48193/) | 2026-12-31 | 38 |
 | [Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models](../../papers/arxiv-2612.46404/) | 2026-12-30 | 43 |
 | [PREVENT: Preventing Premature Handoff in Service Agents](../../papers/arxiv-2612.45922/) | 2026-12-30 | 41 |
 | [ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation](../../papers/arxiv-2612.45908/) | 2026-12-30 | 40 |
@@ -500,10 +507,10 @@ description: "Compression, Sparsity & Distillation"
 | [Find the Fungible: Variable-Resolution Tokenization that Compacts Semantics with a Granularity Dial as a VLM "Catalyst"](../../papers/arxiv-2610.18690/) | 2026-10-13 | 38 |
 | [Proactive Agentic Orchestration](../../papers/arxiv-2610.13485/) | 2026-10-12 | 46 |
 | [COFFEQA: Counterfactual-Guided Few-Shot Distillation for LLM Question Answering](../../papers/arxiv-2610.12837/) | 2026-10-12 | 44 |
-| [BoundaryEvo: Data-Model Co-Evolution at the Capability Boundary for Long-Chain Reasoning Distillation](../../papers/arxiv-2610.13285/) | 2026-10-12 | 44 |
 | [X-AVDD: Cross-Attentive Audio-Visual Dataset Distillation](../../papers/arxiv-2610.13687/) | 2026-10-12 | 43 |
 | [TernaryLLM: Ternarized Large Language Model](../../papers/arxiv-2406.07177/) | 2026-10-12 | 43 |
 | [Learning Incompressible 3D Flows from Sparse Samples: A Set Transformer Approach to Divergence-Free Kernel Fitting](../../papers/arxiv-2610.16645/) | 2026-10-12 | 42 |
+| [BoundaryEvo: Data-Model Co-Evolution at the Capability Boundary for Long-Chain Reasoning Distillation](../../papers/arxiv-2610.13285/) | 2026-10-12 | 42 |
 | [Zebra3D: Efficient Hybrid Foundation Models For Scalable 3D Reconstruction](../../papers/arxiv-2610.12727/) | 2026-10-12 | 40 |
 | [PreSTO: Predictive Subtree Prefetching for Fast LLM Power Sampling](../../papers/arxiv-2610.13171/) | 2026-10-12 | 40 |
 | [Defence against the dark arts of distillation: Unsupervised discovery of subliminal learning](../../papers/arxiv-2610.13536/) | 2026-10-12 | 40 |

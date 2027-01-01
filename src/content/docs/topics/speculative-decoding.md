@@ -5,10 +5,12 @@ description: "Speculative Decoding"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 推测解码**
 
-累计收录 **227** 篇。
+累计收录 **229** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models](../../papers/arxiv-2612.49068/) | 2026-12-31 | 45 |
+| [Block Recurrent Full-Bandwidth Transformer](../../papers/arxiv-2612.47666/) | 2026-12-31 | 44 |
 | [When Mismatches Overlap: Concurrent Verification for Speculative Decoding](../../papers/arxiv-2612.46503/) | 2026-12-30 | 46 |
 | [EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots](../../papers/arxiv-2612.47105/) | 2026-12-30 | 42 |
 | [Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding](../../papers/arxiv-2612.47059/) | 2026-12-30 | 41 |

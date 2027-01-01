@@ -5,10 +5,15 @@ description: "Attention & KV Cache"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Attention 与 KV Cache**
 
-累计收录 **433** 篇。
+累计收录 **438** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [WaveFit: Wave-Aware Split Selection for INT4 KV-Cache Decode Attention](../../papers/arxiv-2612.48034/) | 2026-12-31 | 55 |
+| [MambaMolt: Low-Rank Recurrent State Truncation with Iterative SVD Update for Memory-Efficient Hybrid Mamba Inference](../../papers/arxiv-2612.48579/) | 2026-12-31 | 50 |
+| [Closed-Loop Routing and Reuse-Value KV Cache Management for Disaggregated Agentic LLM Serving](../../papers/arxiv-2612.48021/) | 2026-12-31 | 48 |
+| [PhysCache: Training-Free Physics-Aware KV Cache Compression for Spatiotemporal Forecasting](../../papers/arxiv-2612.48432/) | 2026-12-31 | 45 |
+| [Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets](../../papers/arxiv-2612.47674/) | 2026-12-31 | 39 |
 | [KV Cache Compression Composes in Stored Memory but Not in Peak: An Empirical Study of Quantization and Token Eviction on Edge Hardware](../../papers/arxiv-2612.46622/) | 2026-12-30 | 49 |
 | [CacheSplice: An Efficient Self-Speculative System for Long-Context Large Language Model Inference](../../papers/arxiv-2612.45583/) | 2026-12-30 | 45 |
 | [BRACE-KV: Risk-Controlled Budget Selection for KV-Cache Compression](../../papers/arxiv-2612.45573/) | 2026-12-30 | 45 |

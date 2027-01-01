@@ -9,6 +9,7 @@ description: "Observability & Benchmarking"
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [What Must an Agent Know Before Switching Tools? Certified Recovery after Partial Batch Execution](../../papers/arxiv-2612.47799/) | 2026-12-31 | 39 |
 | [Physics-Based Scientific Machine Learning Framework for Attenuation-Aware X-ray Fluorescence Tomography](../../papers/arxiv-2612.35573/) | 2026-12-23 | 38 |
 | [What Are We Measuring? Trivial Baselines and the Observability Ceiling in Video-Based Mind Wandering Detection](../../papers/arxiv-2612.24386/) | 2026-12-16 | 42 |
 | [Graph-Neural Multi-Agent Coordination for Distributed Access-Point Selection in Cell-Free Massive MIMO](../../papers/arxiv-2602.17954/) | 2026-12-16 | 42 |
@@ -20,7 +21,6 @@ description: "Observability & Benchmarking"
 | [A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement](../../papers/arxiv-2612.05702/) | 2026-12-03 | 44 |
 | [USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education](../../papers/arxiv-2612.06141/) | 2026-12-03 | 43 |
 | [An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs](../../papers/arxiv-2612.03698/) | 2026-12-02 | 39 |
-| [DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City](../../papers/arxiv-2611.39889/) | 2026-12-01 | 41 |
 | [Adaptive Sequence Modeling for Progressive Emergency Medical Service Protocol Prediction Under Streaming Information](../../papers/arxiv-2611.38357/) | 2026-12-01 | 40 |
 | [Do Time-Series Foundation Models Generalize Across Load? A Leakage-Safe Current-Signature Benchmark for Broken-Rotor-Bar Diagnosis](../../papers/arxiv-2611.39203/) | 2026-11-29 | 49 |
 | [Omokage: Understanding How Agents Develop and Optimize HPC Kernels on GPUs](../../papers/arxiv-2611.39217/) | 2026-11-29 | 38 |

@@ -5,10 +5,11 @@ description: "Kernels & Operator Fusion"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > Kernel 与算子融合**
 
-累计收录 **68** 篇。
+累计收录 **69** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [CREST: Self-Evolving LLMs via Reference-Solution-Free Optimization Environments](../../papers/arxiv-2612.47817/) | 2026-12-31 | 47 |
 | [Moodist: GPU Collectives as CPU-Driven Compiled Plans](../../papers/arxiv-2612.45769/) | 2026-12-30 | 46 |
 | [KernelBenchX: A Comprehensive Benchmark for Evaluating LLM-Generated GPU Kernels](../../papers/arxiv-2605.04956/) | 2026-12-30 | 45 |
 | [SUPACODER: A Biren GPU Kernel Agent with Execution-Feedback Reinforcement Learning](../../papers/arxiv-2612.42596/) | 2026-12-29 | 45 |

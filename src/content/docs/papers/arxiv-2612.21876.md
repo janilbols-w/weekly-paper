@@ -39,7 +39,7 @@ Speculative decoding (SD) accelerates LLM inference by using a draft model to ge
 ## 元数据
 
 - 作者：Leiquan Zheng, Yuan Liu
-- 发布：2026-12-15；更新：2026-12-15
+- 发布：2026-12-15；更新：2026-12-31
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

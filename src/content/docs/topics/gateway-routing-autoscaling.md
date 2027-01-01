@@ -5,10 +5,11 @@ description: "Gateway, Routing & Autoscaling"
 
 三级分类：**AI 基础设施 > 服务平台 > Gateway、路由与弹性**
 
-累计收录 **62** 篇。
+累计收录 **63** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Lightweight Deep Learning for Wind Power Forecasting: An Efficient Decoupled Spatio-Temporal Adaptive Network](../../papers/arxiv-2612.47737/) | 2026-12-31 | 43 |
 | [Cov-EPLB: Covariance-Aware Expert Parallel Load Balancing](../../papers/arxiv-2612.28972/) | 2026-12-29 | 42 |
 | [A note on conditional PAC-efficient reasoning in large language model routing](../../papers/arxiv-2512.03057/) | 2026-12-22 | 38 |
 | [Libra: Unleashing GPU Heterogeneity for High-Performance Sparse Matrix Multiplication](../../papers/arxiv-2506.22714/) | 2026-12-17 | 47 |

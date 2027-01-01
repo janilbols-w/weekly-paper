@@ -39,7 +39,7 @@ Speculative decoding accelerates large language model inference by pairing a lig
 ## 元数据
 
 - 作者：Jikai Wang, Mingliang Zhang, Haolin Chu, Zixv Jiang, Tianyu Liu, Jiacheng Li, Jianchao Tan, Fengcun Li, Jiaqi Zhang, Kefeng Zhang, Yuchen Xie, Xunliang Cai
-- 发布：2026-12-30；更新：2026-12-30
+- 发布：2026-12-30；更新：2026-12-31
 - 来源：arXiv RSS；Venue：未确认
 - 代码：未发现
 - 阅读深度：metadata

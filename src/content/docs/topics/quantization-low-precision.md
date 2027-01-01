@@ -5,10 +5,16 @@ description: "Quantization & Low Precision"
 
 三级分类：**LLM 高效推理 > 模型与算法效率 > 量化与低精度**
 
-累计收录 **598** 篇。
+累计收录 **604** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs](../../papers/arxiv-2612.48743/) | 2026-12-31 | 47 |
+| [The Precision Trap in Continual Low-Precision Adaptation](../../papers/arxiv-2612.48059/) | 2026-12-31 | 46 |
+| [NeoNTT: Unifying Spatial and NTT-Based Convolution for Quantized CNNs](../../papers/arxiv-2612.47642/) | 2026-12-31 | 42 |
+| [Universal 8 KB Codebooks for On-the-Fly Edge LLM Weight Synthesis](../../papers/arxiv-2612.48589/) | 2026-12-31 | 40 |
+| [Simeron Recall pairs dual-plane retrieval with encrypted and one-bit memory](../../papers/arxiv-2612.48768/) | 2026-12-31 | 40 |
+| [The Fourth State: Signed-Zero Ternary for Stable LLM Quantization (and More)](../../papers/arxiv-2508.05905/) | 2026-12-31 | 39 |
 | [Tandem: A Unified-Memory Dual-Engine Inference System for MiniMax-H3-Image on AMD Ryzen AI MAX+ 395](../../papers/arxiv-2612.46549/) | 2026-12-30 | 47 |
 | [Initialisation Determines the Basin: Efficient Codebook Optimisation for Extreme LLM Quantization](../../papers/arxiv-2604.08118/) | 2026-12-30 | 47 |
 | [Task-Based double-precision linear algebra on Tenstorrent Blackhole](../../papers/arxiv-2612.47031/) | 2026-12-30 | 40 |

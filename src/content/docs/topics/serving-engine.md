@@ -5,10 +5,13 @@ description: "Serving Engines & Runtimes"
 
 三级分类：**AI 基础设施 > 服务平台 > Serving Engine 与 Runtime**
 
-累计收录 **227** 篇。
+累计收录 **230** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [GenNova: Compute--State Disaggregation for Efficient LLM Serving](../../papers/arxiv-2612.47964/) | 2026-12-31 | 48 |
+| [DeltaServe: Host-Agnostic Co-Serving of Inference and Fine-Tuning for LLMs](../../papers/arxiv-2607.28848/) | 2026-12-31 | 45 |
+| [Toward Reliable RAN and Unthrottled LLM Serving for AI-and-RAN](../../papers/arxiv-2612.47705/) | 2026-12-31 | 44 |
 | [Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving](../../papers/arxiv-2612.46239/) | 2026-12-30 | 42 |
 | [Minimizing Queueing Externality for Prefill Routing in Disaggregated LLM Serving](../../papers/arxiv-2612.41966/) | 2026-12-29 | 46 |
 | [Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels](../../papers/arxiv-2612.41668/) | 2026-12-29 | 42 |

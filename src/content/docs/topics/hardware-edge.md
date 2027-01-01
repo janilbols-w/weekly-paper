@@ -5,10 +5,11 @@ description: "Hardware-aware & Edge Inference"
 
 三级分类：**LLM 高效推理 > Serving 与分布式推理 > 硬件感知与边缘推理**
 
-累计收录 **166** 篇。
+累计收录 **167** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [Toward Panel-Scale AI Systems](../../papers/arxiv-2612.48458/) | 2026-12-31 | 39 |
 | [umt: Allocation-Aware RDMA Transport and Zero-Staging Characterization for Unified-Memory Accelerator SoCs](../../papers/arxiv-2612.44428/) | 2026-12-29 | 48 |
 | [HuffEdge: A Resource-Efficient FPGA Accelerator for Memory-Bound LLM Inference via Entropy-Aware Quantization and Huffman Coding](../../papers/arxiv-2612.42346/) | 2026-12-29 | 48 |
 | [WIDE: In-Cache Decompression for High-Bandwidth Weight Delivery in LLM Decoding](../../papers/arxiv-2612.43237/) | 2026-12-29 | 42 |

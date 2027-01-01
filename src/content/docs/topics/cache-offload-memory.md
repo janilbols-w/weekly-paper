@@ -5,10 +5,12 @@ description: "Cache, Offload & Memory Management"
 
 三级分类：**LLM 高效推理 > Runtime 与内存效率 > 缓存、换入换出与内存管理**
 
-累计收录 **245** 篇。
+累计收录 **247** 篇。
 
 | 论文 | 时间 | 评分 |
 |---|---|---:|
+| [GhostCake: Your GPU Doesn't Need the Recurrent State](../../papers/arxiv-2612.47987/) | 2026-12-31 | 45 |
+| [Token Arbitrage: Asymmetric Test-Time Scaling for an Efficient Agentic Serving System](../../papers/arxiv-2612.48596/) | 2026-12-31 | 40 |
 | [FastRSI Technical Report: Fast, Non-Intrusive Recursive Self-Improvement on Production Inference Engines](../../papers/arxiv-2612.45300/) | 2026-12-29 | 51 |
 | [LexA: Scaling Language Model Adaptation Beyond GPU Memory](../../papers/arxiv-2612.45385/) | 2026-12-29 | 50 |
 | [DyG-LA: Dynamic Graph Learning via Linear Attention and Recurrent Matrix States](../../papers/arxiv-2612.44320/) | 2026-12-29 | 48 |
