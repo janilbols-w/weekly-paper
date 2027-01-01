@@ -9,6 +9,7 @@ description: "LLM 高效推理与 AI Infra 会议日历及独立精选"
 |---|---|---|---|---|
 | [ACL 2027](./acl-2027/) | 2027-08-17 — 2027-08-22 | LLM / NLP / ACL Family | 京都，日本（混合举办） | <span class="event-status event-status--upcoming"><span aria-hidden="true">🟡</span> 即将举行</span> |
 | [NVIDIA GTC 2027](./nvidia-gtc-2027/) | 2027-03-15 — 2027-03-18 | Industry / NVIDIA | San Jose, California, United States | <span class="event-status event-status--upcoming"><span aria-hidden="true">🟡</span> 即将举行</span> |
+| [摩尔线程 MDC 2026](./musa-mdc-2026/) | 2026-12-29 — 2026-12-30 | Industry / Moore Threads / MUSA | 北京，中国 | <span class="event-status event-status--archived"><span aria-hidden="true">⚪</span> 已归档</span> |
 | [Ray Forward 2026](./ray-forward-2026/) | 2026-12-19 — 2026-12-19 | Industry / Ray / PyTorch Foundation | 中国北京 · 蚂蚁 T 空间 | <span class="event-status event-status--archived"><span aria-hidden="true">⚪</span> 已归档</span> |
 | [NeurIPS 2026](./neurips-2026/) | 2026-12-06 — 2026-12-13 | Machine Learning / NeurIPS | Sydney, Australia / Atlanta, United States / Paris, France | <span class="event-status event-status--active"><span aria-hidden="true">🟢</span> 进行中</span> |
 | [SC26](./sc26/) | 2026-11-15 — 2026-11-20 | Architecture / HPC / ACM SIGHPC / IEEE Computer Society | Chicago, Illinois, United States | <span class="event-status event-status--archived"><span aria-hidden="true">⚪</span> 已归档</span> |
